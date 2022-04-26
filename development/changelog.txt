@@ -1,0 +1,30 @@
+===========================
+		   1.0.1
+===========================
+
+[Tweaked]
+Station Under Attack Notifications
+- Can now Click to Select Station under assault
+- Can now Double-Click to Go To Station under assault
+- Notification will only ping if Agressor is of type Military
+
+===========================
+		   1.0.2
+===========================
+
+[Tweaked]
+- New icon for Station Under Attack notification
+- New icon for System Lost/Conquered notification
+- Notifies when a System is conquered/lost. May still not notify if System has colonised planets. Working on it...
+- Station under attack notification will only trigger once per combat scenario when enemy fleet power is higher than station fleet power.
+
+[Fixed]
+- Juggernauts will no longer cause an alert notification when under attack
+- To reduce notification spam, only when Enemy Fleet Power is greater or equals to Station fleet power will it fire a notification
+
+[Added]
+- Added experimental notification when player encounters the Ether Drake
+
+===========================
+		   1.0.3 - TO BE RELEASED
+===========================

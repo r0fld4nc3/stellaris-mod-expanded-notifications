@@ -1,0 +1,13 @@
+spriteTypes = {
+    spriteType = {
+        name = "GFX_station_under_attack"
+        texturefile = "gfx/interface/icons/message/message_emergency_measure.dds"
+    }
+}
+
+spriteTypes = {
+    spriteType = {
+        name = "GFX_system_lost"
+        texturefile = "gfx/interface/icons/message/message_system_lost.dds"
+    }
+}
