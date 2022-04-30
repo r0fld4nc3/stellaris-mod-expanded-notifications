@@ -22,7 +22,7 @@ As I play and develop more, I wish to add more Quality of Life notifications.
 - Click to Select Station
 -  Double-Click to Go To Station
 
-#### 2.System Lost
+#### 2. System Lost
 - Warning Notification Sound
 - Notification Icon (Yellow Surrender Flag . Says which System was lost and to whom)
 - Red Arrow Ping on Galaxy Map
@@ -31,6 +31,10 @@ As I play and develop more, I wish to add more Quality of Life notifications.
 ### Current Localisation Support
 - English
 - [Japanese](https://steamcommunity.com/sharedfiles/filedetails/?id=2728132809)
+
+## Planned Upcoming Features
+- Notification: "Mid Game" time is reached. (Optional)
+- Notification: "End Game" time is reached. (Optional)
 
 ## Notes
 The mod is unfortunately **NOT** Ironman compatible, [however you may follow this guide](https://steamcommunity.com/sharedfiles/filedetails/?id=2719382752)!
