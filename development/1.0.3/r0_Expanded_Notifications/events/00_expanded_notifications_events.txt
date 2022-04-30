@@ -192,7 +192,6 @@ fleet_event = {
 	}
 }
 
-######################################
 # Called on on_space_battle_lost
 # This = owner of fleet 1 (loser)
 # From = owner of fleet 2 (winner)
@@ -242,4 +241,595 @@ country_event = {
 		}
 	}
 }
-######################################
+
+country_event = {
+	id = expanded_notifs.6
+	hide_window = no
+	is_triggered_only = yes
+	title = START_GAME_CHOOSE_MID_GAME_REACHED_MESSAGE_TITLE
+	desc = {
+		text = START_GAME_CHOOSE_MID_GAME_REACHED_MESSAGE_MESSAGE
+	}
+	picture = GFX_evt_clocks
+
+	trigger = {
+		is_ai = no
+	}
+
+	option = {
+		name = START_GAME_CHOOSE_MID_GAME_REACHED_MESSAGE_OPTION.0
+
+		set_country_flag = show_mid_end_time_notifs # Show Both
+
+		if = {
+			limit = {
+				has_country_flag = show_mid_not_end_time_notifs # Show Only Mid
+			}
+			remove_country_flag = show_mid_not_end_time_notifs # Show Only Mid
+		}
+
+		if = {
+			limit = {
+				has_country_flag = show_not_mid_end_time_notifs # Show Only End
+			}
+			remove_country_flag = show_not_mid_end_time_notifs # Show Only End
+		}
+
+		if = {
+			limit = {
+				has_country_flag = show_not_mid_not_end_time_notifs # Show None
+			}
+			remove_country_flag = show_not_mid_not_end_time_notifs # Show None
+		}
+	}
+
+	option = {
+		name = START_GAME_CHOOSE_MID_GAME_REACHED_MESSAGE_OPTION.1
+
+		set_country_flag = show_mid_not_end_time_notifs # Show Only Mid
+
+		if = {
+			limit = {
+				has_country_flag = show_mid_end_time_notifs # Show Both
+			}
+			remove_country_flag = show_mid_end_time_notifs # Show Both
+		}
+
+		if = {
+			limit = {
+				has_country_flag = show_not_mid_end_time_notifs # Show Only End
+			}
+			remove_country_flag = show_not_mid_end_time_notifs # Show Only End
+		}
+
+		if = {
+			limit = {
+				has_country_flag = show_not_mid_not_end_time_notifs # Show None
+			}
+			remove_country_flag = show_not_mid_not_end_time_notifs # Show None
+		}
+	}
+
+	option = {
+		name = START_GAME_CHOOSE_MID_GAME_REACHED_MESSAGE_OPTION.2
+
+		set_country_flag = show_not_mid_end_time_notifs # Show Only End
+		
+		if = {
+			limit = {
+				has_country_flag = show_mid_end_time_notifs # Show Both
+			}
+			remove_country_flag = show_mid_end_time_notifs # Show Both
+		}
+
+		if = {
+			limit = {
+				has_country_flag = show_mid_not_end_time_notifs # Show Only Mid
+			}
+			remove_country_flag = show_mid_not_end_time_notifs # Show Only Mid
+		}
+
+		if = {
+			limit = {
+				has_country_flag = show_not_mid_not_end_time_notifs # Show None
+			}
+			remove_country_flag = show_not_mid_not_end_time_notifs # Show None
+		}
+	}
+
+	option = {
+		name = START_GAME_CHOOSE_MID_GAME_REACHED_MESSAGE_OPTION.3
+
+		set_country_flag = show_not_mid_not_end_time_notifs # Show None
+
+		if = {
+			limit = {
+				has_country_flag = show_mid_end_time_notifs # Show Both
+			}
+			remove_country_flag = show_mid_end_time_notifs # Show Both
+		}
+
+		if = {
+			limit = {
+				has_country_flag = show_mid_not_end_time_notifs # Show Only Mid
+			}
+			remove_country_flag = show_mid_not_end_time_notifs # Show Only Mid
+		}
+
+		if = {
+			limit = {
+				has_country_flag = show_not_mid_end_time_notifs # Show Only End
+			}
+			remove_country_flag = show_not_mid_end_time_notifs # Show Only End
+		}
+	}
+
+}
+
+# Mid Game Pulse Notification
+# this = country
+country_event = {
+	id = expanded_notifs.7
+	hide_window = no
+	is_triggered_only = yes
+	title = MID_GAME_ALERT_TITLE.0
+	picture = GFX_evt_clocks
+
+	trigger = {
+		is_ai = no
+		NOT = {
+			has_country_flag = has_shown_mid_game_alert
+		}
+		OR = {
+			has_country_flag = show_mid_end_time_notifs
+			has_country_flag = show_mid_not_end_time_notifs
+		}
+	}
+
+	# ////////////////////////////////////////
+	# Setup Descriptions.
+	# ////////////////////////////////////////
+
+	# Not Gestalt | Not Spiritualist
+	desc = {
+		text = MID_GAME_ALERT_MESSAGE.0
+		trigger = {
+			this = {
+				NAND = {
+					has_ethic = ethic_gestalt_consciousness
+					has_ethic = ethic_spiritualist
+					has_ethic = ethic_fanatic_spiritualist
+				}
+			}
+		}
+	}
+	
+	# Not Gestalt | Spiritualist
+	desc = {
+		text = MID_GAME_ALERT_MESSAGE.1
+		trigger = {
+			this = {
+				AND = {
+					OR = {
+						has_ethic = ethic_spiritualist
+						has_ethic = ethic_fanatic_spiritualist
+					}
+					NOT = {
+						has_ethic = ethic_gestalt_consciousness
+					}
+				}
+			}
+		}
+	}
+
+	# Is Gestalt | Not Devouring Swarm | Not Machine Exterminator
+	desc = {
+		text = MID_GAME_ALERT_MESSAGE.2
+		trigger = {
+			this = {
+				AND = {
+					has_ethic = ethic_gestalt_consciousness
+					NAND = {
+						has_civic = civic_hive_devouring_swarm
+						has_civic = civic_machine_terminator
+					}
+				}
+			}
+		}
+	}
+
+	# Is Gestalt | Devouring Swarm | Not Machine Exterminator
+	desc = {
+		text = MID_GAME_ALERT_MESSAGE.3
+		trigger = {
+			this = {
+				AND = {
+					has_ethic = ethic_gestalt_consciousness
+					has_civic = civic_hive_devouring_swarm
+					NOT = {
+						has_civic = civic_machine_terminator
+					}
+				}
+			}
+		}
+	}
+
+	# Is Gestalt | Not Devouring Swarm | Machine Exterminator
+	desc = {
+		text = MID_GAME_ALERT_MESSAGE.4
+		trigger = {
+			this = {
+				AND = {
+					has_ethic = ethic_gestalt_consciousness
+					has_civic = civic_machine_terminator
+					NOT = {
+						has_civic = civic_hive_devouring_swarm
+					}
+				}
+			}
+		}
+	}
+
+	# ////////////////////////////////////////
+	# Setup Options for different ethics
+	# ////////////////////////////////////////
+
+	option = {
+		name = MID_GAME_ALERT_OPTION.0 # A sign of passing times...
+		set_country_flag = has_shown_mid_game_alert
+
+		# Small token to show unified society.
+		add_monthly_resource_mult = {
+			resource = unity
+			value = @tier3unityreward
+			min = 30
+			max = 60
+		}
+	}
+
+	# Add Option if:
+	# Pacifist
+	option = {
+		name = MID_GAME_ALERT_OPTION.1 # Pacifist Message
+		set_country_flag = has_shown_mid_game_alert
+		trigger = {
+			this = {
+				OR = {
+					has_ethic = ethic_pacifist
+					has_ethic = ethic_fanatic_pacifist
+				}
+			}
+		}
+
+		# Small token to show unified society.
+		add_monthly_resource_mult = {
+			resource = unity
+			value = @tier3unityreward
+			min = 30
+			max = 60
+		}
+	}
+
+	# Add Option if:
+	# Spiritualist
+	option = {
+		name = MID_GAME_ALERT_OPTION.2 # Spiritualist Message
+		set_country_flag = has_shown_mid_game_alert
+		trigger = {
+			this = {
+				OR = {
+					has_ethic = ethic_spiritualist
+					has_ethic = ethic_fanatic_spiritualist
+				}
+			}
+		}
+
+		# Small token to show unified society.
+		add_monthly_resource_mult = {
+			resource = unity
+			value = @tier3unityreward
+			min = 30
+			max = 60
+		}
+	}
+
+	# Add Option if:
+	# Gestalt Consciousness | Not Devouring | Not Exterminator
+	option = {
+		name = MID_GAME_ALERT_OPTION.3 # Gestalt Consciousness | Not Devouring | Not Exterminator Message
+		set_country_flag = has_shown_mid_game_alert
+		trigger = {
+			has_ethic = ethic_gestalt_consciousness
+			NAND = {
+				has_civic = civic_hive_devouring_swarm
+				has_civic = civic_machine_terminator
+			}
+		}
+
+		# Small token to show unified society.
+		add_monthly_resource_mult = {
+			resource = unity
+			value = @tier3unityreward
+			min = 30
+			max = 60
+		}
+	}
+
+	# Add Option if:
+	# Gestalt Consciousness | Devouring | Not Exterminator
+	option = {
+		name = MID_GAME_ALERT_OPTION.4 # Gestalt Consciousness | Devouring | Not Exterminator Message
+		set_country_flag = has_shown_mid_game_alert
+		trigger = {
+			has_ethic = ethic_gestalt_consciousness
+			has_civic = civic_hive_devouring_swarm
+			NOT = {
+				has_civic = civic_machine_terminator
+			}
+		}
+
+		# Small token to show unified society.
+		add_monthly_resource_mult = {
+			resource = unity
+			value = @tier3unityreward
+			min = 30
+			max = 60
+		}
+	}
+
+	# Add Option if:
+	# Gestalt Consciousness | Not Devouring | Exterminator
+	option = {
+		name = MID_GAME_ALERT_OPTION.5 # Gestalt Consciousness | Not Devouring | Exterminator Message
+		set_country_flag = has_shown_mid_game_alert
+		trigger = {
+			has_ethic = ethic_gestalt_consciousness
+			has_civic = civic_machine_terminator
+			NOT = {
+				has_civic = civic_hive_devouring_swarm
+			}
+		}
+
+		# Small token to show unified society.
+		add_monthly_resource_mult = {
+			resource = unity
+			value = @tier3unityreward
+			min = 30
+			max = 60
+		}
+	}
+}
+
+# End Game Pulse Notification
+# this = country
+country_event = {
+	id = expanded_notifs.8
+	hide_window = no
+	is_triggered_only = yes
+	title = END_GAME_ALERT_TITLE.0
+	picture = GFX_evt_clocks
+
+	trigger = {
+		is_ai = no
+		NOT = {
+			has_country_flag = has_shown_end_game_alert
+		}
+		OR = {
+			has_country_flag = show_mid_end_time_notifs
+			has_country_flag = show_not_mid_end_time_notifs
+		}
+	}
+
+	# ////////////////////////////////////////
+	# Setup Descriptions.
+	# ////////////////////////////////////////
+
+	# Not Gestalt | Not Spiritualist
+	desc = {
+		text = END_GAME_ALERT_MESSAGE.0
+		trigger = {
+			this = {
+				NAND = {
+					has_ethic = ethic_gestalt_consciousness
+					has_ethic = ethic_spiritualist
+					has_ethic = ethic_fanatic_spiritualist
+				}
+			}
+		}
+	}
+	
+	# Not Gestalt | Spiritualist
+	desc = {
+		text = END_GAME_ALERT_MESSAGE.1
+		trigger = {
+			this = {
+				AND = {
+					OR = {
+						has_ethic = ethic_spiritualist
+						has_ethic = ethic_fanatic_spiritualist
+					}
+					NOT = {
+						has_ethic = ethic_gestalt_consciousness
+					}
+				}
+			}
+		}
+	}
+
+	# Is Gestalt | Not Devouring Swarm | Not Machine Exterminator
+	desc = {
+		text = END_GAME_ALERT_MESSAGE.2
+		trigger = {
+			this = {
+				AND = {
+					has_ethic = ethic_gestalt_consciousness
+					NAND = {
+						has_civic = civic_hive_devouring_swarm
+						has_civic = civic_machine_terminator
+					}
+				}
+			}
+		}
+	}
+
+	# Is Gestalt | Devouring Swarm | Not Machine Exterminator
+	desc = {
+		text = END_GAME_ALERT_MESSAGE.3
+		trigger = {
+			this = {
+				AND = {
+					has_ethic = ethic_gestalt_consciousness
+					has_civic = civic_hive_devouring_swarm
+					NOT = {
+						has_civic = civic_machine_terminator
+					}
+				}
+			}
+		}
+	}
+
+	# Is Gestalt | Not Devouring Swarm | Machine Exterminator
+	desc = {
+		text = END_GAME_ALERT_MESSAGE.4
+		trigger = {
+			this = {
+				AND = {
+					has_ethic = ethic_gestalt_consciousness
+					has_civic = civic_machine_terminator
+					NOT = {
+						has_civic = civic_hive_devouring_swarm
+					}
+				}
+			}
+		}
+	}
+
+	# ////////////////////////////////////////
+	# Setup Options for different ethics
+	# ////////////////////////////////////////
+
+	option = {
+		name = END_GAME_ALERT_OPTION.0 # A sign of passing times...
+		set_country_flag = has_shown_end_game_alert
+
+		# Small token to show unified society.
+		add_monthly_resource_mult = {
+			resource = unity
+			value = @tier3unityreward
+			min = 30
+			max = 60
+		}
+	}
+
+	# Add Option if:
+	# Pacifist
+	option = {
+		name = END_GAME_ALERT_OPTION.1 # Pacifist Message
+		set_country_flag = has_shown_end_game_alert
+		trigger = {
+			this = {
+				OR = {
+					has_ethic = ethic_pacifist
+					has_ethic = ethic_fanatic_pacifist
+				}
+			}
+		}
+
+		# Small token to show unified society.
+		add_monthly_resource_mult = {
+			resource = unity
+			value = @tier3unityreward
+			min = 30
+			max = 60
+		}
+	}
+
+	# Add Option if:
+	# Spiritualist
+	option = {
+		name = END_GAME_ALERT_OPTION.2 # Spiritualist Message
+		set_country_flag = has_shown_end_game_alert
+		trigger = {
+			this = {
+				OR = {
+					has_ethic = ethic_spiritualist
+					has_ethic = ethic_fanatic_spiritualist
+				}
+			}
+		}
+
+		# Small token to show unified society.
+		add_monthly_resource_mult = {
+			resource = unity
+			value = @tier3unityreward
+			min = 30
+			max = 60
+		}
+	}
+
+	# Add Option if:
+	# Gestalt Consciousness | Not Devouring | Not Exterminator
+	option = {
+		name = END_GAME_ALERT_OPTION.3 # Gestalt Consciousness | Not Devouring | Not Exterminator Message
+		set_country_flag = has_shown_end_game_alert
+		trigger = {
+			has_ethic = ethic_gestalt_consciousness
+			NAND = {
+				has_civic = civic_hive_devouring_swarm
+				has_civic = civic_machine_terminator
+			}
+		}
+
+		# Small token to show unified society.
+		add_monthly_resource_mult = {
+			resource = unity
+			value = @tier3unityreward
+			min = 30
+			max = 60
+		}
+	}
+
+	# Add Option if:
+	# Gestalt Consciousness | Devouring | Not Exterminator
+	option = {
+		name = END_GAME_ALERT_OPTION.4 # Gestalt Consciousness | Devouring | Not Exterminator Message
+		set_country_flag = has_shown_end_game_alert
+		trigger = {
+			has_ethic = ethic_gestalt_consciousness
+			has_civic = civic_hive_devouring_swarm
+			NOT = {
+				has_civic = civic_machine_terminator
+			}
+		}
+
+		# Small token to show unified society.
+		add_monthly_resource_mult = {
+			resource = unity
+			value = @tier3unityreward
+			min = 30
+			max = 60
+		}
+	}
+
+	# Add Option if:
+	# Gestalt Consciousness | Not Devouring | Exterminator
+	option = {
+		name = END_GAME_ALERT_OPTION.5 # Gestalt Consciousness | Not Devouring | Exterminator Message
+		set_country_flag = has_shown_end_game_alert
+		trigger = {
+			has_ethic = ethic_gestalt_consciousness
+			has_civic = civic_machine_terminator
+			NOT = {
+				has_civic = civic_hive_devouring_swarm
+			}
+		}
+
+		# Small token to show unified society.
+		add_monthly_resource_mult = {
+			resource = unity
+			value = @tier3unityreward
+			min = 30
+			max = 60
+		}
+	}
+}

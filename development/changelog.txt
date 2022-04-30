@@ -28,3 +28,9 @@ Station Under Attack Notifications
 ===========================
 		   1.0.3 - TO BE RELEASED
 ===========================
+
+[Added]
+- Start Screen Options for Mid & End Game Alerts.
+- Mid Game Alert Window.
+- End Game Alert Window.
+- Individual Options for specific ethics and civics.

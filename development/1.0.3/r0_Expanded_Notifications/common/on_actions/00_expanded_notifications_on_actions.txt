@@ -55,3 +55,24 @@ on_space_battle_won = {
 		expanded_notifs.5
 	}
 }
+
+# On Game Start, let user decide if they want mid and late game notifications
+on_game_start_country = {
+	events = {
+		expanded_notifs.6
+	}
+}
+
+# this = country
+on_mid_game_pulse_country = {
+	events = {
+		expanded_notifs.7
+	}
+}
+
+# this = country
+on_late_game_pulse_country = {
+	events = {
+		expanded_notifs.8
+	}
+}

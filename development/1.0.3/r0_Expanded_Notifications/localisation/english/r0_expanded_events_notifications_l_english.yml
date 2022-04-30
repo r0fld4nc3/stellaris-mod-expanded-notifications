@@ -1,0 +1,68 @@
+﻿l_english:
+####################################
+# Notifications
+####################################
+
+####################################
+# Colours
+# B - Blue
+# E - Cyan
+# G - Green
+# H - Orangy-look
+# L - Grey (very slightly brown)
+# R - Red
+# S - Orangy-look (again)
+# Y - Yellow
+####################################
+
+STATION_UNDER_ATTACK_TITLE:0 "Station Under Attack"
+STATION_UNDER_ATTACK_MESSAGE:0 "$STATION|Y$ under attack by $ATTACKER|R$ with $ATTACKER_FLEET|H$!"
+
+SYSTEM_OWNERSHIP_LOST_TITLE:0 "System Lost"
+SYSTEM_OWNERSHIP_LOST_MESSAGE:0 "System $SYSTEM_LOST|Y$ lost to $ATTACKER|R$!"
+
+ETHER_DRAKE_ENCOUNTERED_TITLE:0 "Ether Drake Sighted"
+ETHER_DRAKE_ENCOUNTERED_MESSAGE:0 "The fleet $EHTER_DRAKE_ENCOUNTER_FLEET|Y$ has run into an Ether Drake in $ETHER_DRAKE_ENCOUNTER_SYSTEM|G$!"
+
+START_GAME_CHOOSE_MID_GAME_REACHED_MESSAGE_TITLE:0 "Alert for Mid and End Game Reached?"
+START_GAME_CHOOSE_MID_GAME_REACHED_MESSAGE_MESSAGE:0 "As part of the Expanded Notifications mod, you can choose if you wish to be alerted when you have reached the Mid Game Stage and the End Game Stage. Alternatively, you may choose to only be notified for one of the events or simply skip and not be bothered by any alert."
+START_GAME_CHOOSE_MID_GAME_REACHED_MESSAGE_OPTION.0:0 "Show me both Mid and End Game Alerts."
+START_GAME_CHOOSE_MID_GAME_REACHED_MESSAGE_OPTION.1:0 "Show me only the Mid Game Alert."
+START_GAME_CHOOSE_MID_GAME_REACHED_MESSAGE_OPTION.2:0 "Show me only the End Game Alert."
+START_GAME_CHOOSE_MID_GAME_REACHED_MESSAGE_OPTION.3:0 "Show me None! I don't wish to be bothered."
+
+# /////////////////////////
+# MID GAME ALERTS
+# /////////////////////////
+MID_GAME_ALERT_TITLE.0:0 "Trapped in the Middle"
+
+MID_GAME_ALERT_MESSAGE.0:0 "Message Not Gestalt, Not Spiritualist"                      # Global Message
+MID_GAME_ALERT_MESSAGE.1:0 "Message Not Gestalt, Spiritualist"                          # Spiritualist Message
+MID_GAME_ALERT_MESSAGE.2:0 "Is Gestalt, Not Devouring Swarm, Not Machine Assimilator"   # Gestalt Consciousness | Not Devouring | Not Exterminator Message
+MID_GAME_ALERT_MESSAGE.3:0 "Is Gestalt, Devouring Swarm, Not Machine Assimilator"       # Gestalt Consciousness | Devouring | Not Exterminator Message
+MID_GAME_ALERT_MESSAGE.4:0 "Is Gestalt, Not Devouring Swarm, Machine Assimilator"       # Gestalt Consciousness | Not Devouring | Exterminator Message
+
+MID_GAME_ALERT_OPTION.0:0 "A sign of passing times..."                                  # Global Option
+MID_GAME_ALERT_OPTION.1:0 "In peace we prosper."                                        # Pacifist Option
+MID_GAME_ALERT_OPTION.2:0 "We have felt it in the Force."                               # Spiritualist Option
+MID_GAME_ALERT_OPTION.3:0 "Gestalt, Not Devouring, Not Exterminator"                    # Gestalt Consciousness | Not Devouring | Not Exterminator Option
+MID_GAME_ALERT_OPTION.4:0 "Gestalt, Devouring, Not Exterminator"                        # Gestalt Consciousness | Devouring | Not Exterminator Option
+MID_GAME_ALERT_OPTION.5:0 "Gestalt, Not Devouring, Exterminator"                        # Gestalt Consciousness | Not Devouring | Exterminator Option
+
+# /////////////////////////
+# END GAME ALERTS
+# /////////////////////////
+END_GAME_ALERT_TITLE.0:0 "Prelude To An End"
+
+END_GAME_ALERT_MESSAGE.0:0 "Message Not Gestalt, Not Spiritualist"                      # Global Message
+END_GAME_ALERT_MESSAGE.1:0 "Message Not Gestalt, Spiritualist"                          # Spiritualist Message
+END_GAME_ALERT_MESSAGE.2:0 "Is Gestalt, Not Devouring Swarm, Not Machine Assimilator"   # Gestalt Consciousness | Not Devouring | Not Exterminator Message
+END_GAME_ALERT_MESSAGE.3:0 "Is Gestalt, Devouring Swarm, Not Machine Assimilator"       # Gestalt Consciousness | Devouring | Not Exterminator Message
+END_GAME_ALERT_MESSAGE.4:0 "Is Gestalt, Not Devouring Swarm, Machine Assimilator"       # Gestalt Consciousness | Not Devouring | Exterminator Message
+
+END_GAME_ALERT_OPTION.0:0 "A sign of passing times..."                                  # Global Option
+END_GAME_ALERT_OPTION.1:0 "In peace we prosper."                                        # Pacifist Option
+END_GAME_ALERT_OPTION.2:0 "We have felt it in the Force."                               # Spiritualist Option
+END_GAME_ALERT_OPTION.3:0 "Gestalt, Not Devouring, Not Exterminator"                    # Gestalt Consciousness | Not Devouring | Not Exterminator Option
+END_GAME_ALERT_OPTION.4:0 "Gestalt, Devouring, Not Exterminator"                        # Gestalt Consciousness | Devouring | Not Exterminator Option
+END_GAME_ALERT_OPTION.5:0 "Gestalt, Not Devouring, Exterminator"                        # Gestalt Consciousness | Not Devouring | Exterminator Option
