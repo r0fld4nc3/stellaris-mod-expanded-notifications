@@ -31,38 +31,104 @@ START_GAME_CHOOSE_MID_GAME_REACHED_MESSAGE_OPTION.1:0 "Show me only the Mid Game
 START_GAME_CHOOSE_MID_GAME_REACHED_MESSAGE_OPTION.2:0 "Show me only the End Game Alert."
 START_GAME_CHOOSE_MID_GAME_REACHED_MESSAGE_OPTION.3:0 "Show me None! I don't wish to be bothered."
 
-# /////////////////////////
-# MID GAME ALERTS
-# /////////////////////////
+# ///////////////////////////////////////////////////////////////////////////
+#                         MID GAME ALERTS
+# ///////////////////////////////////////////////////////////////////////////
 MID_GAME_ALERT_TITLE.0:0 "Trapped in the Middle"
 
-MID_GAME_ALERT_MESSAGE.0:0 "Message Not Gestalt, Not Spiritualist"                      # Global Message
-MID_GAME_ALERT_MESSAGE.1:0 "Message Not Gestalt, Spiritualist"                          # Spiritualist Message
-MID_GAME_ALERT_MESSAGE.2:0 "Is Gestalt, Not Devouring Swarm, Not Machine Assimilator"   # Gestalt Consciousness | Not Devouring | Not Exterminator Message
-MID_GAME_ALERT_MESSAGE.3:0 "Is Gestalt, Devouring Swarm, Not Machine Assimilator"       # Gestalt Consciousness | Devouring | Not Exterminator Message
-MID_GAME_ALERT_MESSAGE.4:0 "Is Gestalt, Not Devouring Swarm, Machine Assimilator"       # Gestalt Consciousness | Not Devouring | Exterminator Message
+# Not Gestalt | Not Pacifist | Not Spiritualist
+MID_GAME_ALERT_MESSAGE.0:0 "Message Not Gestalt, Not Pacifist, Not Spiritualist"
 
-MID_GAME_ALERT_OPTION.0:0 "A sign of passing times..."                                  # Global Option
-MID_GAME_ALERT_OPTION.1:0 "In peace we prosper."                                        # Pacifist Option
-MID_GAME_ALERT_OPTION.2:0 "We have felt it in the Force."                               # Spiritualist Option
-MID_GAME_ALERT_OPTION.3:0 "Gestalt, Not Devouring, Not Exterminator"                    # Gestalt Consciousness | Not Devouring | Not Exterminator Option
-MID_GAME_ALERT_OPTION.4:0 "Gestalt, Devouring, Not Exterminator"                        # Gestalt Consciousness | Devouring | Not Exterminator Option
-MID_GAME_ALERT_OPTION.5:0 "Gestalt, Not Devouring, Exterminator"                        # Gestalt Consciousness | Not Devouring | Exterminator Option
+# Not Gestalt | Pacifist | Not Spiritualist
+MID_GAME_ALERT_MESSAGE.1:0 "Message Not Gestalt, Pacifist, Not Spiritualist"
 
-# /////////////////////////
-# END GAME ALERTS
-# /////////////////////////
+# Not Gestalt | Not Pacifist | Spiritualist
+MID_GAME_ALERT_MESSAGE.2:0 "Not Gestalt, Not Pacifist, Spiritualist"
+
+# Gestalt | Hive Mind | Not Devouring
+MID_GAME_ALERT_MESSAGE.3:0 "Gestalt, Hive Mind, Not Devouring"
+
+# Gestalt | Hive Mind | Devouring
+MID_GAME_ALERT_MESSAGE.4:0 "Gestalt, Hive Mind, Devouring"
+
+# Gestalt | Machine Intelligence | Not Determined Exterminators
+MID_GAME_ALERT_MESSAGE.5:0 "Gestalt, Machine Intelligence, Not Det. Ext."
+
+# Gestalt | Machine Intelligence | Determined Exterminators
+MID_GAME_ALERT_MESSAGE.6:0 "Gestalt, Machine Intelligence, Det. Ext."
+
+# ///////////////////////////////////////////////////////////////////////////
+#                             MID GAME OPTIONS
+# ///////////////////////////////////////////////////////////////////////////
+
+# Global Option
+MID_GAME_ALERT_OPTION.0:0 "A sign of passing times..."
+
+# Pacifist Option
+MID_GAME_ALERT_OPTION.1:0 "We find Prosperity in Peace."
+
+# Spiritualist Option
+MID_GAME_ALERT_OPTION.2:0 "We have felt it in the Force."
+
+# Gestalt | Hive Mind | Not Devouring
+MID_GAME_ALERT_OPTION.3:0 "Gestalt, Not Devouring, Not Exterminator"
+
+# Gestalt | Hive Mind | Devouring
+MID_GAME_ALERT_OPTION.4:0 "Gestalt, Devouring, Not Exterminator"
+
+# Gestalt | Machine Intelligence | Not Determined Exterminators
+MID_GAME_ALERT_OPTION.5:0 "Gestalt, Not Devouring, Exterminator"
+
+# Gestalt | Machine Intelligence | Determined Exterminators
+MID_GAME_ALERT_OPTION.6:0 "Gestalt, Not Devouring, Exterminator"
+
+# ///////////////////////////////////////////////////////////////////////////
+#                             END GAME ALERTS
+# ///////////////////////////////////////////////////////////////////////////
 END_GAME_ALERT_TITLE.0:0 "Prelude To An End"
 
-END_GAME_ALERT_MESSAGE.0:0 "Message Not Gestalt, Not Spiritualist"                      # Global Message
-END_GAME_ALERT_MESSAGE.1:0 "Message Not Gestalt, Spiritualist"                          # Spiritualist Message
-END_GAME_ALERT_MESSAGE.2:0 "Is Gestalt, Not Devouring Swarm, Not Machine Assimilator"   # Gestalt Consciousness | Not Devouring | Not Exterminator Message
-END_GAME_ALERT_MESSAGE.3:0 "Is Gestalt, Devouring Swarm, Not Machine Assimilator"       # Gestalt Consciousness | Devouring | Not Exterminator Message
-END_GAME_ALERT_MESSAGE.4:0 "Is Gestalt, Not Devouring Swarm, Machine Assimilator"       # Gestalt Consciousness | Not Devouring | Exterminator Message
+# Not Gestalt | Not Pacifist | Not Spiritualist
+END_GAME_ALERT_MESSAGE.0:0 "Message Not Gestalt, Not Pacifist, Not Spiritualist"
 
-END_GAME_ALERT_OPTION.0:0 "A sign of passing times..."                                  # Global Option
-END_GAME_ALERT_OPTION.1:0 "In peace we prosper."                                        # Pacifist Option
-END_GAME_ALERT_OPTION.2:0 "We have felt it in the Force."                               # Spiritualist Option
-END_GAME_ALERT_OPTION.3:0 "Gestalt, Not Devouring, Not Exterminator"                    # Gestalt Consciousness | Not Devouring | Not Exterminator Option
-END_GAME_ALERT_OPTION.4:0 "Gestalt, Devouring, Not Exterminator"                        # Gestalt Consciousness | Devouring | Not Exterminator Option
-END_GAME_ALERT_OPTION.5:0 "Gestalt, Not Devouring, Exterminator"                        # Gestalt Consciousness | Not Devouring | Exterminator Option
+# Not Gestalt | Pacifist | Not Spiritualist
+END_GAME_ALERT_MESSAGE.1:0 "Message Not Gestalt, Pacifist, Not Spiritualist"
+
+# Not Gestalt | Not Pacifist | Spiritualist
+END_GAME_ALERT_MESSAGE.2:0 "Not Gestalt, Not Pacifist, Spiritualist"
+
+# Gestalt | Hive Mind | Not Devouring
+END_GAME_ALERT_MESSAGE.3:0 "Gestalt, Hive Mind, Not Devouring"
+
+# Gestalt | Hive Mind | Devouring
+END_GAME_ALERT_MESSAGE.4:0 "Gestalt, Hive Mind, Devouring"
+
+# Gestalt | Machine Intelligence | Not Determined Exterminators
+END_GAME_ALERT_MESSAGE.5:0 "Gestalt, Machine Intelligence, Not Det. Ext."
+
+# Gestalt | Machine Intelligence | Determined Exterminators
+END_GAME_ALERT_MESSAGE.6:0 "Gestalt, Machine Intelligence, Det. Ext."
+
+# ///////////////////////////////////////////////////////////////////////////
+#                             END GAME OPTIONS
+# ///////////////////////////////////////////////////////////////////////////
+
+# Global Option
+END_GAME_ALERT_OPTION.0:0 "A sign of passing times..."
+
+# Pacifist Option
+END_GAME_ALERT_OPTION.1:0 "We find Prosperity in Peace."
+
+# Spiritualist Option
+END_GAME_ALERT_OPTION.2:0 "We have felt it in the Force."
+
+# Gestalt | Hive Mind | Not Devouring
+END_GAME_ALERT_OPTION.3:0 "Gestalt, Not Devouring, Not Exterminator"
+
+# Gestalt | Hive Mind | Devouring
+END_GAME_ALERT_OPTION.4:0 "Gestalt, Devouring, Not Exterminator"
+
+# Gestalt | Machine Intelligence | Not Determined Exterminators
+END_GAME_ALERT_OPTION.5:0 "Gestalt, Not Devouring, Exterminator"
+
+# Gestalt | Machine Intelligence | Determined Exterminators
+END_GAME_ALERT_OPTION.6:0 "Gestalt, Not Devouring, Exterminator"
