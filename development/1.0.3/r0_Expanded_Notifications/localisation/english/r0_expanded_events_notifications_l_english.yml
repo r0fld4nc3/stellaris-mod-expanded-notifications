@@ -25,11 +25,11 @@ ETHER_DRAKE_ENCOUNTERED_TITLE:0 "Ether Drake Sighted"
 ETHER_DRAKE_ENCOUNTERED_MESSAGE:0 "The fleet $EHTER_DRAKE_ENCOUNTER_FLEET|Y$ has run into an Ether Drake in $ETHER_DRAKE_ENCOUNTER_SYSTEM|G$!"
 
 START_GAME_CHOOSE_MID_GAME_REACHED_MESSAGE_TITLE:0 "Alert for Mid and End Game Reached?"
-START_GAME_CHOOSE_MID_GAME_REACHED_MESSAGE_MESSAGE:0 "As part of the Expanded Notifications mod, you can choose if you wish to be alerted when you have reached the Mid Game Stage and the End Game Stage. Alternatively, you may choose to only be notified for one of the events or simply skip and not be bothered by any alert."
+START_GAME_CHOOSE_MID_GAME_REACHED_MESSAGE_MESSAGE:0 "As part of the Expanded Notifications mod, you can choose if you wish to be alerted when you are approaching the Mid Game and the End Game Stages. Alternatively, you may choose to only be notified for one of the events or simply skip and not be bothered by any alert. Subsequente alerts will be lore-friendly and non immersion breaking."
 START_GAME_CHOOSE_MID_GAME_REACHED_MESSAGE_OPTION.0:0 "Show me both Mid and End Game Alerts."
 START_GAME_CHOOSE_MID_GAME_REACHED_MESSAGE_OPTION.1:0 "Show me only the Mid Game Alert."
 START_GAME_CHOOSE_MID_GAME_REACHED_MESSAGE_OPTION.2:0 "Show me only the End Game Alert."
-START_GAME_CHOOSE_MID_GAME_REACHED_MESSAGE_OPTION.3:0 "Show me None! I don't wish to be bothered."
+START_GAME_CHOOSE_MID_GAME_REACHED_MESSAGE_OPTION.3:0 "Show me none! I don't wish to be bothered."
 
 # ///////////////////////////////////////////////////////////////////////////
 #                         MID GAME ALERTS

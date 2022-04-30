@@ -63,16 +63,10 @@ on_game_start_country = {
 	}
 }
 
-# this = country
-on_mid_game_pulse_country = {
+# on_yearly_pulse_country = {
+on_five_year_pulse_country = {
 	events = {
-		expanded_notifs.7
-	}
-}
-
-# this = country
-on_late_game_pulse_country = {
-	events = {
-		expanded_notifs.8
+		expanded_notifs.7 # Check for Mid Game Year
+		expanded_notifs.8 # Check for End Game Year
 	}
 }
