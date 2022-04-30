@@ -16,9 +16,7 @@ country_event = {
 	hide_window = yes
 	fire_only_once = yes
 	trigger = {
-		NOT = {
-			has_global_flag = expanded_notifications_installed
-		}
+		NOT = { has_global_flag = expanded_notifications_installed }
 	}
 	immediate = {
 		set_global_flag = expanded_notifications_installed
@@ -242,6 +240,8 @@ country_event = {
 	}
 }
 
+# Message Box to select which notifications to display
+# this = country
 country_event = {
 	id = expanded_notifs.6
 	hide_window = no
@@ -489,21 +489,11 @@ country_event = {
 		trigger = {
 			this = {
 				AND = {
-					NOT = {
-						has_ethic = ethic_gestalt_consciousness
-					}
-					NOT = {
-						has_ethic = ethic_pacifist
-					}
-					NOT = {
-						has_ethic = ethic_fanatic_pacifist
-					}
-					NOT = {
-						has_ethic = ethic_spiritualist
-					}
-					NOT = {
-						has_ethic = ethic_fanatic_spiritualist
-					}
+					NOT = { has_ethic = ethic_gestalt_consciousness }
+					NOT = { has_ethic = ethic_pacifist }
+					NOT = { has_ethic = ethic_fanatic_pacifist }
+					NOT = { has_ethic = ethic_spiritualist }
+					NOT = { has_ethic = ethic_fanatic_spiritualist }
 				}
 			}
 		}
@@ -557,9 +547,7 @@ country_event = {
 				AND = {
 					has_ethic = ethic_gestalt_consciousness
 					has_authority = auth_hive_mind
-					NOT = {
-						has_civic = civic_hive_devouring_swarm
-					}
+					NOT = { has_civic = civic_hive_devouring_swarm }
 				}
 			}
 		}
@@ -587,9 +575,7 @@ country_event = {
 				AND = {
 					has_ethic = ethic_gestalt_consciousness
 					has_authority = auth_machine_intelligence
-					NOT = {
-						has_civic = civic_machine_terminator
-					}
+					NOT = { has_civic = civic_machine_terminator }
 				}
 			}
 		}
@@ -619,21 +605,11 @@ country_event = {
 
 		trigger = {
 			this = {
-				NOT = {
-					has_ethic = ethic_gestalt_consciousness
-				}
-				NOT = {
-					has_ethic = ethic_pacifist
-				}
-				NOT = {
-					has_ethic = ethic_fanatic_pacifist
-				}
-				NOT = {
-					has_ethic = ethic_spiritualist
-				}
-				NOT = {
-					has_ethic = ethic_fanatic_spiritualist
-				}
+				NOT = { has_ethic = ethic_gestalt_consciousness }
+				NOT = { has_ethic = ethic_pacifist }
+				NOT = { has_ethic = ethic_fanatic_pacifist }
+				NOT = { has_ethic = ethic_spiritualist }
+				NOT = { has_ethic = ethic_fanatic_spiritualist }
 			}
 		}
 
@@ -707,9 +683,7 @@ country_event = {
 		trigger = {
 			has_ethic = ethic_gestalt_consciousness
 			has_authority = auth_hive_mind
-			NOT = {
-				has_civic = civic_hive_devouring_swarm
-			}
+			NOT = { has_civic = civic_hive_devouring_swarm }
 		}
 
 		# Small token to show unified society.
@@ -729,7 +703,7 @@ country_event = {
 				has_ethic = ethic_gestalt_consciousness
 				has_authority = auth_hive_mind
 				has_civic = civic_hive_devouring_swarm
-		}
+			}
 
 		# Small token to show unified society.
 		add_monthly_resource_mult = {
@@ -747,9 +721,7 @@ country_event = {
 		trigger = {
 			has_ethic = ethic_gestalt_consciousness
 			has_authority = auth_machine_intelligence
-			NOT = {
-				has_civic = civic_machine_terminator
-			}
+			NOT = { has_civic = civic_machine_terminator }
 		}
 
 		# Small token to show unified society.
@@ -809,21 +781,11 @@ country_event = {
 		trigger = {
 			this = {
 				AND = {
-					NOT = {
-						has_ethic = ethic_gestalt_consciousness
-					}
-					NOT = {
-						has_ethic = ethic_pacifist
-					}
-					NOT = {
-						has_ethic = ethic_fanatic_pacifist
-					}
-					NOT = {
-						has_ethic = ethic_spiritualist
-					}
-					NOT = {
-						has_ethic = ethic_fanatic_spiritualist
-					}
+					NOT = { has_ethic = ethic_gestalt_consciousness }
+					NOT = { has_ethic = ethic_pacifist }
+					NOT = { has_ethic = ethic_fanatic_pacifist }
+					NOT = { has_ethic = ethic_spiritualist }
+					NOT = { has_ethic = ethic_fanatic_spiritualist }
 				}
 			}
 		}
@@ -877,9 +839,7 @@ country_event = {
 				AND = {
 					has_ethic = ethic_gestalt_consciousness
 					has_authority = auth_hive_mind
-					NOT = {
-						has_civic = civic_hive_devouring_swarm
-					}
+					NOT = { has_civic = civic_hive_devouring_swarm }
 				}
 			}
 		}
@@ -907,9 +867,7 @@ country_event = {
 				AND = {
 					has_ethic = ethic_gestalt_consciousness
 					has_authority = auth_machine_intelligence
-					NOT = {
-						has_civic = civic_machine_terminator
-					}
+					NOT = { has_civic = civic_machine_terminator }
 				}
 			}
 		}
@@ -939,21 +897,11 @@ country_event = {
 
 		trigger = {
 			this = {
-				NOT = {
-					has_ethic = ethic_gestalt_consciousness
-				}
-				NOT = {
-					has_ethic = ethic_pacifist
-				}
-				NOT = {
-					has_ethic = ethic_fanatic_pacifist
-				}
-				NOT = {
-					has_ethic = ethic_spiritualist
-				}
-				NOT = {
-					has_ethic = ethic_fanatic_spiritualist
-				}
+				NOT = { has_ethic = ethic_gestalt_consciousness }
+				NOT = { has_ethic = ethic_pacifist }
+				NOT = { has_ethic = ethic_fanatic_pacifist }
+				NOT = { has_ethic = ethic_spiritualist }
+				NOT = { has_ethic = ethic_fanatic_spiritualist }
 			}
 		}
 
@@ -1027,9 +975,7 @@ country_event = {
 		trigger = {
 			has_ethic = ethic_gestalt_consciousness
 			has_authority = auth_hive_mind
-			NOT = {
-				has_civic = civic_hive_devouring_swarm
-			}
+			NOT = { has_civic = civic_hive_devouring_swarm }
 		}
 
 		# Small token to show unified society.
@@ -1049,7 +995,7 @@ country_event = {
 				has_ethic = ethic_gestalt_consciousness
 				has_authority = auth_hive_mind
 				has_civic = civic_hive_devouring_swarm
-		}
+			}
 
 		# Small token to show unified society.
 		add_monthly_resource_mult = {
@@ -1067,9 +1013,7 @@ country_event = {
 		trigger = {
 			has_ethic = ethic_gestalt_consciousness
 			has_authority = auth_machine_intelligence
-			NOT = {
-				has_civic = civic_machine_terminator
-			}
+			NOT = { has_civic = civic_machine_terminator }
 		}
 
 		# Small token to show unified society.
