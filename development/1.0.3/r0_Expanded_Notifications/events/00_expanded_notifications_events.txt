@@ -6,6 +6,7 @@
 
 namespace = expanded_notifs
 
+@message_alert_display_duration_days = 30
 @years_to_mid_game_notified = 5
 @years_to_end_game_notified = 10
 
@@ -87,12 +88,11 @@ fleet_event = {
 
 			# Set a flag to prevent double notification
 			this = { set_fleet_flag = r0_station_under_attack_flag }
-			log = "expanded_notifs.1 Add Flag"
 
 			create_message = {
 				type = STATION_UNDER_ATTACK
 				localization = STATION_UNDER_ATTACK_MESSAGE
-				days = 10
+				days = @message_alert_display_duration_days
 				target = this
 				variable = {
 					type = name
@@ -129,14 +129,13 @@ system_event = {
 				limit = {
 					is_ship_class = shipclass_starbase
 				}
-				log = "expanded_notifs.2 Removing Flag"
 				remove_fleet_flag = r0_station_under_attack_flag
 			}
 		}
 		create_message = {
 			type = SYSTEM_OWNERSHIP_LOST
 			localization = SYSTEM_OWNERSHIP_LOST_MESSAGE
-			days = 10
+			days = @message_alert_display_duration_days
 			target = this
 			variable = {
 				type = name
@@ -171,7 +170,7 @@ fleet_event = {
 		create_message = {
 			type = EHTER_DRAKE_ENCOUNTERED
 			localization = ETHER_DRAKE_ENCOUNTERED_MESSAGE
-			days = 30
+			days = @message_alert_display_duration_days
 			target = this
 			variable = {
 				type = name
@@ -210,7 +209,6 @@ country_event = {
 	}
 
 	immediate = {
-		log = "expanded_notifs.4 Removing Flag"
 		if = {
 			limit = {
 				fromfrom = { has_fleet_flag = r0_station_under_attack_flag }
@@ -235,7 +233,6 @@ country_event = {
 	}
 
 	immediate = {
-		log = "expanded_notifs.5 Removing Flag"
 		if = {
 			limit = {
 				fromfrom = { has_fleet_flag = r0_station_under_attack_flag }
@@ -372,7 +369,7 @@ country_event = {
 # Check if in range for mid_game_start_year
 # this = country
 country_event = {
-	# Thank you Harain from RMG Discord!
+	# CREDIT: Thank you Harain from RMG Discord!
 	
 	id = expanded_notifs.7
 	hide_window = yes
@@ -412,7 +409,7 @@ country_event = {
 # Check if in range for end_game_start_year
 # this = country
 country_event = {
-	# Thank you Harain from RMG Discord!
+	# CREDIT: Thank you Harain from RMG Discord!
 
 	id = expanded_notifs.8
 	hide_window = yes
