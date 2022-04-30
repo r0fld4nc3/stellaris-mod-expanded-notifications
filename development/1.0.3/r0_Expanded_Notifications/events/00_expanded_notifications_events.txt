@@ -789,7 +789,7 @@ country_event = {
 	fire_only_once = yes
 	is_triggered_only = yes
 	title = END_GAME_ALERT_TITLE.0
-	picture = GFX_evt_clocks
+	picture = GFX_evt_binary_stars
 
 	trigger = {
 		is_ai = no
