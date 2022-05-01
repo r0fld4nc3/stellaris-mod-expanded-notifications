@@ -18,6 +18,6 @@ spriteTypes = {
 spriteTypes = {
     spriteType = {
         name = "GFX_ether_drake_encountered"
-        texturefile = "gfx/interface/icons/message/message_ehter_drake_sighted.dds"
+        texturefile = "gfx/interface/icons/message/message_ether_drake_sighted.dds"
     }
 }

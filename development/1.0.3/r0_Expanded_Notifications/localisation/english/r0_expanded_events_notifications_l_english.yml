@@ -24,12 +24,17 @@ SYSTEM_OWNERSHIP_LOST_MESSAGE:0 "System $SYSTEM_LOST|Y$ lost to $ATTACKER|R$!"
 ETHER_DRAKE_ENCOUNTERED_TITLE:0 "Ether Drake Sighted"
 ETHER_DRAKE_ENCOUNTERED_MESSAGE:0 "The fleet $EHTER_DRAKE_ENCOUNTER_FLEET|Y$ has run into an Ether Drake in $ETHER_DRAKE_ENCOUNTER_SYSTEM|G$!"
 
-START_GAME_CHOOSE_MID_GAME_REACHED_MESSAGE_TITLE:0 "Alert for Mid and End Game Reached?"
-START_GAME_CHOOSE_MID_GAME_REACHED_MESSAGE_MESSAGE:0 "As part of the Expanded Notifications mod, you can choose if you wish to be alerted when you are approaching the Mid Game and the End Game Stages. Alternatively, you may choose to only be notified for one of the events or simply skip and not be bothered by any alert. Subsequente alerts will be lore-friendly and non immersion breaking."
-START_GAME_CHOOSE_MID_GAME_REACHED_MESSAGE_OPTION.0:0 "Show me both Mid and End Game Alerts."
-START_GAME_CHOOSE_MID_GAME_REACHED_MESSAGE_OPTION.1:0 "Show me only the Mid Game Alert."
-START_GAME_CHOOSE_MID_GAME_REACHED_MESSAGE_OPTION.2:0 "Show me only the End Game Alert."
-START_GAME_CHOOSE_MID_GAME_REACHED_MESSAGE_OPTION.3:0 "Show me none! I don't wish to be bothered."
+# ///////////////////////////////////////////////////////////////////////////
+#                         MID AND END GAME ALERT SETTINGS
+# ///////////////////////////////////////////////////////////////////////////
+START_GAME_CHOOSE_MID_GAME_REACHED_MESSAGE_TITLE:0 "Mid and End Game Alert Settings"
+
+START_GAME_CHOOSE_MID_GAME_REACHED_MESSAGE_MESSAGE:0 "As part of the §GExpanded Notifications§! mod, you can choose if you wish to be alerted when you are approaching the Mid Game and the End Game Stages. Alternatively, you may choose to only be notified for one of the events or simply skip and not be bothered by any alert. Subsequent alerts will be lore-friendly and non immersion breaking."
+
+START_GAME_CHOOSE_MID_GAME_REACHED_MESSAGE_OPTION.0:0 "Show me §Gboth§! Mid and End Game Alerts."
+START_GAME_CHOOSE_MID_GAME_REACHED_MESSAGE_OPTION.1:0 "Show me only the §YMid Game Alert§!."
+START_GAME_CHOOSE_MID_GAME_REACHED_MESSAGE_OPTION.2:0 "Show me only the §YEnd Game Alert§!."
+START_GAME_CHOOSE_MID_GAME_REACHED_MESSAGE_OPTION.3:0 "Show me §Rnone§! I don't wish to be bothered."
 
 # ///////////////////////////////////////////////////////////////////////////
 #                         MID GAME ALERTS
@@ -37,13 +42,13 @@ START_GAME_CHOOSE_MID_GAME_REACHED_MESSAGE_OPTION.3:0 "Show me none! I don't wis
 MID_GAME_ALERT_TITLE.0:0 "Trapped in the Middle"
 
 # Not Gestalt | Not Pacifist | Not Spiritualist
-MID_GAME_ALERT_MESSAGE.0:0 "Message Not Gestalt, Not Pacifist, Not Spiritualist"
+MID_GAME_ALERT_MESSAGE.0:0 "As the Stars turn and the economy shifts, there is a general feeling within our population that we are §Yreaching a turning point§!. We feel as if trapped right in the middle of something greater than ourselves. Local wildlife is more agitated than usual, time seems to rush quicker, what looks to be Doomsay graffiti written on the walls of buildings and public transportation and an understanding that the Universe is sighing, as if a calm before the Storm.\n\nPerhaps this worry is warranted, perhaps it is not, but it seems we are now more united that ever. We shall keep focus and issue a general caution advisory. We must press on regardles, and prepare for any eventuality."
 
 # Not Gestalt | Pacifist | Not Spiritualist
-MID_GAME_ALERT_MESSAGE.1:0 "Message Not Gestalt, Pacifist, Not Spiritualist"
+MID_GAME_ALERT_MESSAGE.1:0 "With the passage of time, peace seems to prosper within our nation, however, as all events in this Universe, they may not last forever. Our Administration Offices and local Management Branches have been receiving increasingly numrerous reports of concern within a grander scale than ourselves. Letters and texts and graffiti of Doomsay - §Y"The time for change is near..."§! - spring up around buildings, transportation, the ground.\n\nIt appears as if the Universe is bracing for a Storm yet to come as Specialists have also abserved signs indicating that Local wildlife seems more agitated. In this time of change, we must embrace our kin and stay at Peace with the Cosmos. Perhaps this worry is warranted, perhaps it is not, but but united we can carry on through any hardship."
 
 # Not Gestalt | Not Pacifist | Spiritualist
-MID_GAME_ALERT_MESSAGE.2:0 "Not Gestalt, Not Pacifist, Spiritualist"
+MID_GAME_ALERT_MESSAGE.2:0 "§Y"Fellow Brothers, Dearest Sisters, the time to prove ourselves is soon upon us. We will face challenges that will threaten our Species, but ultimately will bring us closer together."§! This sermon is being delivered at every Holy Sanctuary within our nation.\nPriests and Psychics usher caution at a time that propels us further into the unkown. Our population has sensed a shift in the Universe, a Storm is rising and we shall be at the core of it. Our minds, united. Our spirits, strong. Our faith, unwavering. Whatever may come, we shall greet it with our holy might."
 
 # Gestalt | Hive Mind | Not Devouring
 MID_GAME_ALERT_MESSAGE.3:0 "Gestalt, Hive Mind, Not Devouring"

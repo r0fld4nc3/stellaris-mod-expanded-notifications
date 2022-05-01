@@ -8,15 +8,6 @@ on_fleet_combat_joined_defender = {
 	}
 }
 
-# From = system
-# FromFrom = country (new owner)
-# This = country (previous owner)
-#on_system_lost = {#
-	#events = {
-		# expanded_notifs.2
-	#}
-#}
-
 # THIS = System: system being occupied
 # FROM = Country: Conqueror of the system
 # FROMFROM = Country: Original owner of the system
@@ -62,6 +53,13 @@ on_game_start_country = {
 		expanded_notifs.6
 	}
 }
+
+# No scope, like on_game_start
+# Does not run when loading MP saves due to OOS concerns
+on_single_player_save_game_load = {
+	# Added here for future branch: save-compatibility-integration
+}
+
 
 # on_yearly_pulse_country = {
 on_five_year_pulse_country = {

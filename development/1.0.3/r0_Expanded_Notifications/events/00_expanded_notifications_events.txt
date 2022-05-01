@@ -15,12 +15,8 @@ country_event = {
 	id = expanded_notifs.0
 	hide_window = yes
 	fire_only_once = yes
-	trigger = {
-		NOT = { has_global_flag = expanded_notifications_installed }
-	}
-	immediate = {
-		set_global_flag = expanded_notifications_installed
-	}
+	# Place there code to determine stuff for retro-compatibility and saves that didn't get to choose
+	# stuff before the updated changes.
 }
 
 # Called by on_fleet_combat_joined_defender
@@ -166,7 +162,7 @@ fleet_event = {
 
 	immediate = {
 		create_message = {
-			type = EHTER_DRAKE_ENCOUNTERED
+			type = ETHER_DRAKE_ENCOUNTERED
 			localization = ETHER_DRAKE_ENCOUNTERED_MESSAGE
 			days = @message_alert_display_duration_days
 			target = this
@@ -380,27 +376,48 @@ country_event = {
 	}
 
 	# Declare Variable that will store years passed since game start
-	immediate = { set_variable = {  which = tmp_years_passed value = 0 }
+	immediate = {
+		set_variable = {
+			which = tmp_years_passed value = 0
+		}
         
 		# years since game start to variable tmp_years_passed
-		export_trigger_value_to_variable = { trigger = years_passed variable = tmp_years_passed }
+		export_trigger_value_to_variable = {
+			trigger = years_passed
+			variable = tmp_years_passed
+		}
         
 		# mid game year to variable v_setting
-		get_galaxy_setup_value = { which = v_setting setting = mid_game_year }
+		get_galaxy_setup_value = {
+			which = v_setting
+			setting = mid_game_year
+		}
 
 		# variable years_until_midgame will store how many years until the mid game date - start with mid game setting
-        set_variable = { which = years_until_midgame value = v_setting }
+        set_variable = {
+			which = years_until_midgame
+			value = v_setting
+		}
 
 		# variable years_until_midgame will store how many years until the mid game date - start with mid game setting
-        subtract_variable = { which = years_until_midgame value = tmp_years_passed }
+        subtract_variable = {
+			which = years_until_midgame
+			value = tmp_years_passed
+		}
 
         # 5 years until  mid game
-        if = { limit = { check_variable = { which = years_until_midgame value = @years_to_mid_game_notified } }
-            log = "  [This.tmp_years_passed] years since game start - [This.years_until_midgame] until mid game date - less than 5 years - Alert Mid Game."
+        if = {
+			limit = {
+				check_variable = {
+					which = years_until_midgame
+					value = @years_to_mid_game_notified
+				}
+			}
+            log = "[This.tmp_years_passed] years since game start - [This.years_until_midgame] until mid game date - less than 5 years - Alert Mid Game."
             country_event = { id = expanded_notifs.9 }
         }
 		else = {
-			log = "  [This.tmp_years_passed] years since game start - [This.years_until_midgame] until mid game date - more than 5 years. No Message."
+			log = "[This.tmp_years_passed] years since game start - [This.years_until_midgame] until mid game date - more than 5 years. No Message."
 		}
 	}
 	
@@ -421,22 +438,43 @@ country_event = {
 
 	# Declare Variable that will store years passed since game start
 	immediate = {
-		set_variable = { which = tmp_years_passed value = 0 }
+		set_variable = {
+			which = tmp_years_passed
+			value = 0
+		}
         
 		# years since game start to variable tmp_years_passed
-		export_trigger_value_to_variable = { trigger = years_passed variable = tmp_years_passed }
+		export_trigger_value_to_variable = {
+			trigger = years_passed
+			variable = tmp_years_passed
+		}
         
 		# end game year to variable v_setting
-		get_galaxy_setup_value = { which = v_setting setting = end_game_year }
+		get_galaxy_setup_value = {
+			which = v_setting
+			setting = end_game_year
+		}
 
 		# variable years_until_endgame will store how many years until the end game date - start with end game setting
-        set_variable = { which = years_until_endgame value = v_setting }
+        set_variable = {
+			which = years_until_endgame
+			value = v_setting
+		}
 
 		# variable years_until_endgame will store how many years until the end game date - start with end game setting
-        subtract_variable = { which = years_until_endgame value = tmp_years_passed }
+        subtract_variable = {
+			which = years_until_endgame
+			value = tmp_years_passed
+		}
 
         # 5 years until end game crisis
-        if = { limit = { check_variable = { which = years_until_endgame value = @years_to_end_game_notified } }
+        if = {
+			limit = {
+				check_variable = {
+					which = years_until_endgame
+					value = @years_to_end_game_notified
+				}
+			}
             log = "  [This.tmp_years_passed] years since game start - [This.years_until_endgame] until end game date - less than 5 years - Alert End Game."
             country_event = { id = expanded_notifs.10 }
         }
