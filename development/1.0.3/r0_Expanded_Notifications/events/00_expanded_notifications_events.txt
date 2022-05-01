@@ -168,7 +168,7 @@ fleet_event = {
 			target = this
 			variable = {
 				type = name
-				localization = EHTER_DRAKE_ENCOUNTER_FLEET
+				localization = ETHER_DRAKE_ENCOUNTER_FLEET
 				scope = this
 			}
 			variable = {
