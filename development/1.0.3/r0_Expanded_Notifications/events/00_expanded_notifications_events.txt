@@ -427,7 +427,6 @@ country_event = {
 # this = country
 country_event = {
 	# CREDIT: Thank you Harain from RMG Discord!
-
 	id = expanded_notifs.8
 	hide_window = yes
 	is_triggered_only = yes
@@ -485,19 +484,19 @@ country_event = {
 }
 
 
-# -----------------------------------------------------------------------------------
-#			 Different cases for the following:										|
-#																					|
-#			 Not Gestalt | Not Pacifist | Not Spiritualist							|
-#			 Not Gestalt | Pacifist 	| Not Spiritualist							|
-#			 Not Gestalt | Not Pacifist | Spiritualist								|
-#																					|
-#			 Gestalt | Hive Mind | Not Devouring									|
-#			 Gestalt | Hive Mind | Devouring										|
-#																					|
-#			 Gestalt | Machine Intelligence | Not Determined Exterminators			|
-#			 Gestalt | Machine Intelligence | Determined Exterminators				|
-# -----------------------------------------------------------------------------------
+# ------------------------------------------------------------------------------------------
+#			 Different cases for the following:										       |
+#																					       |
+#			 Not Gestalt    |    Not Pacifist           | Not Spiritualist			       |
+#			 Not Gestalt    |    Pacifist 	            | Not Spiritualist			       |
+#			 Not Gestalt    |    Not Pacifist           | Spiritualist				       |
+#																					       |
+#			 Gestalt        |    Hive Mind              | Not Devouring				       |
+#			 Gestalt        |    Hive Mind              | Devouring					       |
+#																					       |
+#			 Gestalt        |    Machine Intelligence   | Not Determined Exterminators	   |
+#			 Gestalt        |    Machine Intelligence   | Determined Exterminators		   |
+# ------------------------------------------------------------------------------------------
 
 # Mid Game Pulse Notification
 # this = country
@@ -650,14 +649,6 @@ country_event = {
 				NOT = { has_ethic = ethic_fanatic_spiritualist }
 			}
 		}
-
-		# Small token to show unified society.
-		add_monthly_resource_mult = {
-			resource = unity
-			value = @tier3unityreward
-			min = 30
-			max = 60
-		}
 	}
 
 	# Add Option if:
@@ -676,14 +667,6 @@ country_event = {
 					has_ethic = ethic_fanatic_spiritualist
 				}
 			}
-		}
-
-		# Small token to show unified society.
-		add_monthly_resource_mult = {
-			resource = unity
-			value = @tier3unityreward
-			min = 30
-			max = 60
 		}
 	}
 
@@ -704,14 +687,6 @@ country_event = {
 				}
 			}
 		}
-
-		# Small token to show unified society.
-		add_monthly_resource_mult = {
-			resource = unity
-			value = @tier3unityreward
-			min = 30
-			max = 60
-		}
 	}
 
 	# Add Option if:
@@ -723,14 +698,6 @@ country_event = {
 			has_authority = auth_hive_mind
 			NOT = { has_civic = civic_hive_devouring_swarm }
 		}
-
-		# Small token to show unified society.
-		add_monthly_resource_mult = {
-			resource = unity
-			value = @tier3unityreward
-			min = 30
-			max = 60
-		}
 	}
 
 	# Add Option if:
@@ -738,17 +705,9 @@ country_event = {
 	option = {
 		name = MID_GAME_ALERT_OPTION.4 # Gestalt | Hive Mind | Devouring
 		trigger = {
-				has_ethic = ethic_gestalt_consciousness
-				has_authority = auth_hive_mind
-				has_civic = civic_hive_devouring_swarm
-			}
-
-		# Small token to show unified society.
-		add_monthly_resource_mult = {
-			resource = unity
-			value = @tier3unityreward
-			min = 30
-			max = 60
+			has_ethic = ethic_gestalt_consciousness
+			has_authority = auth_hive_mind
+			has_civic = civic_hive_devouring_swarm
 		}
 	}
 
@@ -761,14 +720,6 @@ country_event = {
 			has_authority = auth_machine_intelligence
 			NOT = { has_civic = civic_machine_terminator }
 		}
-
-		# Small token to show unified society.
-		add_monthly_resource_mult = {
-			resource = unity
-			value = @tier3unityreward
-			min = 30
-			max = 60
-		}
 	}
 
 	# Add Option if:
@@ -779,14 +730,6 @@ country_event = {
 			has_ethic = ethic_gestalt_consciousness
 			has_authority = auth_machine_intelligence
 			has_civic = civic_machine_terminator
-		}
-
-		# Small token to show unified society.
-		add_monthly_resource_mult = {
-			resource = unity
-			value = @tier3unityreward
-			min = 30
-			max = 60
 		}
 	}
 }
@@ -942,14 +885,6 @@ country_event = {
 				NOT = { has_ethic = ethic_fanatic_spiritualist }
 			}
 		}
-
-		# Small token to show unified society.
-		add_monthly_resource_mult = {
-			resource = unity
-			value = @tier3unityreward
-			min = 30
-			max = 60
-		}
 	}
 
 	# Add Option if:
@@ -968,14 +903,6 @@ country_event = {
 					has_ethic = ethic_fanatic_spiritualist
 				}
 			}
-		}
-
-		# Small token to show unified society.
-		add_monthly_resource_mult = {
-			resource = unity
-			value = @tier3unityreward
-			min = 30
-			max = 60
 		}
 	}
 
@@ -996,14 +923,6 @@ country_event = {
 				}
 			}
 		}
-
-		# Small token to show unified society.
-		add_monthly_resource_mult = {
-			resource = unity
-			value = @tier3unityreward
-			min = 30
-			max = 60
-		}
 	}
 
 	# Add Option if:
@@ -1015,14 +934,6 @@ country_event = {
 			has_authority = auth_hive_mind
 			NOT = { has_civic = civic_hive_devouring_swarm }
 		}
-
-		# Small token to show unified society.
-		add_monthly_resource_mult = {
-			resource = unity
-			value = @tier3unityreward
-			min = 30
-			max = 60
-		}
 	}
 
 	# Add Option if:
@@ -1030,17 +941,9 @@ country_event = {
 	option = {
 		name = END_GAME_ALERT_OPTION.4 # Gestalt | Hive Mind | Devouring
 		trigger = {
-				has_ethic = ethic_gestalt_consciousness
-				has_authority = auth_hive_mind
-				has_civic = civic_hive_devouring_swarm
-			}
-
-		# Small token to show unified society.
-		add_monthly_resource_mult = {
-			resource = unity
-			value = @tier3unityreward
-			min = 30
-			max = 60
+			has_ethic = ethic_gestalt_consciousness
+			has_authority = auth_hive_mind
+			has_civic = civic_hive_devouring_swarm
 		}
 	}
 
@@ -1053,14 +956,6 @@ country_event = {
 			has_authority = auth_machine_intelligence
 			NOT = { has_civic = civic_machine_terminator }
 		}
-
-		# Small token to show unified society.
-		add_monthly_resource_mult = {
-			resource = unity
-			value = @tier3unityreward
-			min = 30
-			max = 60
-		}
 	}
 
 	# Add Option if:
@@ -1072,13 +967,34 @@ country_event = {
 			has_authority = auth_machine_intelligence
 			has_civic = civic_machine_terminator
 		}
+	}
+}
 
-		# Small token to show unified society.
-		add_monthly_resource_mult = {
-			resource = unity
-			value = @tier3unityreward
-			min = 30
-			max = 60
+# On Save Game Load
+# Determine if player has chosen to receive notifications or not
+country_event = {
+	id = expanded_notifs.11
+	hide_window = yes
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	trigger = {
+		any_playable_country = {
+			if = {
+				limit = { 
+					this = { is_ai = no } # Not an AI empire
+				}
+				AND = {
+					NAND = { # None of these is true
+						this = { has_country_flag = show_mid_end_time_alert }
+						this = { has_country_flag = show_mid_not_end_time_alert }
+						this = { has_country_flag = show_not_mid_end_time_alert }
+						this = { has_country_flag = show_not_mid_not_end_time_alert }
+					}
+				}
+			}
 		}
 	}
+
+	immediate = { country_event = { id = expanded_notifs.6 }}
 }

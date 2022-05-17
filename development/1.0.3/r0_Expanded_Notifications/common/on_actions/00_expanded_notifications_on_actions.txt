@@ -56,10 +56,17 @@ on_game_start_country = {
 
 # No scope, like on_game_start
 # Does not run when loading MP saves due to OOS concerns
-on_single_player_save_game_load = {
-	# Added here for future branch: save-compatibility-integration
-}
+# Unfortunately will likely not be able to use this with country events since it does not produce a scope. Investigation required
+# on_single_player_save_game_load = { 
+# }
 
+# this = country
+on_monthly_pulse_country = {
+	# Consider swapping to on_yearly_pulse_country if performance is really struggling
+	events = {
+		expanded_notifs.11
+	}
+}
 
 # on_yearly_pulse_country = {
 on_five_year_pulse_country = {

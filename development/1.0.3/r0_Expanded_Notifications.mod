@@ -6,6 +6,6 @@ tags={
 }
 name="Expanded Notifications"
 picture="thumbnail.png"
-supported_version="3.2.*"
+supported_version="3.4.*"
 path="C:/Users/Artur/Documents/Paradox Interactive/Stellaris/mod/r0_Expanded_Notifications"
 # remote_file_id="2726184431"
