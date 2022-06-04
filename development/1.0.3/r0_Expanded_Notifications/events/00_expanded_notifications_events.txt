@@ -517,7 +517,7 @@ country_event = {
 	}
 
 	# ////////////////////////////////////////
-	# Setup Descriptions.
+	# Setup Descriptions
 	# ////////////////////////////////////////
 
 	# Global | Not Gestalt | Not Pacifist | Not Spiritualist
@@ -753,7 +753,7 @@ country_event = {
 	}
 
 	# ////////////////////////////////////////
-	# Setup Descriptions.
+	# Setup Descriptions
 	# ////////////////////////////////////////
 
 	# Global | Not Gestalt | Not Pacifist | Not Spiritualist
@@ -970,7 +970,7 @@ country_event = {
 	}
 }
 
-# On Save Game Load
+# Check for Player has Mid/End game notifications flags
 # Determine if player has chosen to receive notifications or not
 country_event = {
 	id = expanded_notifs.11

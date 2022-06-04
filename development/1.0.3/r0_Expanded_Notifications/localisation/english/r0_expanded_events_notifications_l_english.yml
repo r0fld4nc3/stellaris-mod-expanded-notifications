@@ -13,6 +13,9 @@
 # R - Red
 # S - Orangy-look (again)
 # Y - Yellow
+
+# Open with §<COLOR LETTER> next to text.
+# End with §! next to text.
 ####################################
 
 STATION_UNDER_ATTACK_TITLE:0 "Station Under Attack"
@@ -51,13 +54,13 @@ MID_GAME_ALERT_MESSAGE.1:0 "With the passage of time, peace seems to prosper wit
 MID_GAME_ALERT_MESSAGE.2:0 "§Y"Fellow Brothers, Dearest Sisters, the time to prove ourselves is soon upon us. We will face challenges that will threaten our Species, but ultimately will bring us closer together."§! This sermon is being delivered at every Holy Sanctuary within our nation.\nPriests and Psychics usher caution at a time that propels us further into the unknown. Our population has sensed a shift in the Universe, a Storm is rising and we shall be at the core of it. Our minds, united. Our spirits, strong. Our faith, unwavering. Whatever may come, we shall greet it with our holy might."
 
 # Gestalt | Hive Mind | Not Devouring
-MID_GAME_ALERT_MESSAGE.3:0 "Gestalt, Hive Mind, Not Devouring"
+MID_GAME_ALERT_MESSAGE.3:0 "As time passed since the birth of our great civilisation, our collective Mind has become accustomed to the many different thoughts and feelings of our One kin, however, as if struck in a mere moment, our Conscience cried out the same shared thought, at the exact same time, with the exact same feeling. As if something approached looming in the horizon.\nAll of us feel as if we are in the §Ymiddle of something greater than ourselves§! yet not great enough to be overcome and perhaps, subjugated. By whom, remains to me seen. Perhaps ourselves? We snap back to face reality, this mere moment of collective thought ends and we, as one, proceed to carry on our duties in unisson and united as always."
 
 # Gestalt | Hive Mind | Devouring
-MID_GAME_ALERT_MESSAGE.4:0 "Gestalt, Hive Mind, Devouring"
+MID_GAME_ALERT_MESSAGE.4:0 "Beginnings. Middles. Endings. All within our grasp. Prey is coming. §YWe are not stuck in the middle with them... THEY are stuck in the middle with US!§! We can already taste them... Time is but a tool to our Hunger, and we will press on with our One will. §RPrepare yourselves, Xeno fools! Your reckoning is soon upon you...§!"
 
 # Gestalt | Machine Intelligence | Not Determined Exterminators
-MID_GAME_ALERT_MESSAGE.5:0 "Gestalt, Machine Intelligence, Not Det. Ext."
+MID_GAME_ALERT_MESSAGE.5:0 "§GCIVILISATION MANAGEMENT REPORT INITIATIVE§!\nLOG INFO - Protocol Progress Report Callback - §YProgress Heuristics Determination Algorithm calculated an approximate stage detection of 50%§!.\n\n> Consolidating Data and backing up Database Information.\n> Applying Patch Protocol c23.7632.\n> Applying Patch Protocol h953.20356.\n> Conflicts Resolved\n> Resuming Operations..."
 
 # Gestalt | Machine Intelligence | Determined Exterminators
 MID_GAME_ALERT_MESSAGE.6:0 "Gestalt, Machine Intelligence, Det. Ext."
@@ -76,13 +79,13 @@ MID_GAME_ALERT_OPTION.1:0 "We find Prosperity in Peace."
 MID_GAME_ALERT_OPTION.2:0 "We have felt it in the Force."
 
 # Gestalt | Hive Mind | Not Devouring
-MID_GAME_ALERT_OPTION.3:0 "Gestalt, Not Devouring, Not Exterminator"
+MID_GAME_ALERT_OPTION.3:0 "Our Mind, guide us to greatness."
 
 # Gestalt | Hive Mind | Devouring
-MID_GAME_ALERT_OPTION.4:0 "Gestalt, Devouring, Not Exterminator"
+MID_GAME_ALERT_OPTION.4:0 "More prey..."
 
 # Gestalt | Machine Intelligence | Not Determined Exterminators
-MID_GAME_ALERT_OPTION.5:0 "Gestalt, Not Devouring, Exterminator"
+MID_GAME_ALERT_OPTION.5:0 "Press Space to continue..."
 
 # Gestalt | Machine Intelligence | Determined Exterminators
 MID_GAME_ALERT_OPTION.6:0 "Gestalt, Not Devouring, Exterminator"
