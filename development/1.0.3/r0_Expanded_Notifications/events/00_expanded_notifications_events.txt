@@ -4,12 +4,17 @@
 #
 #########################################
 
+# FOLD ALL              - CTRL + K + 0
+# FOLD/UNFOLD SELECTED  - CTRL + K + L
+# UNFOLD ALL            - CTRL + K + J
+
 namespace = expanded_notifs
 
 @message_alert_display_duration_days = 30
 @years_to_mid_game_notified = 5
 @years_to_end_game_notified = 10
 
+# expanded_notifs.0
 # Sets global flag that mod is installed
 country_event = {
 	id = expanded_notifs.0
@@ -19,6 +24,7 @@ country_event = {
 	# stuff before the updated changes.
 }
 
+# expanded_notifs.1
 # Called by on_fleet_combat_joined_defender
 # This = Attacked Fleet
 # From = Aggressor Fleet
@@ -108,6 +114,7 @@ fleet_event = {
 	}
 }
 
+# expanded_notifs.2
 # THIS = System: system being occupied
 # FROM = Country: Conqueror of the system
 # FROMFROM = Country: Original owner of the system
@@ -145,6 +152,7 @@ system_event = {
 	}
 }
 
+# expanded_notifs.3
 # A fleet has entered a system | See also: on_fleet_auto_move_arrival
 # Scope = Fleet
 # From = System
@@ -155,9 +163,22 @@ fleet_event = {
 
 	trigger = {
 		# If country has not yet encountered the drake
-		owner = { NOT = { has_country_flag = dragon_encounter } }
-		owner = { is_ai = no }
-		from = { has_star_flag = guardians_dragon_system }
+		AND = {
+			owner = { NOT = { has_country_flag = dragon_encounter } }
+			owner = { is_ai = no }
+			from = {
+				any_ship_in_system = {
+					OR = {
+						is_ship_size = nanite_space_dragon_baby
+						is_ship_size = space_dragon_red
+						is_ship_size = space_dragon_baby
+						is_ship_size = space_dragon_blue #Shard
+						is_ship_size = space_dragon_origin
+						is_ship_size = space_dragon_origin_baby
+					}
+				}
+			}
+		}
 	}
 
 	immediate = {
@@ -165,7 +186,7 @@ fleet_event = {
 			type = ETHER_DRAKE_ENCOUNTERED
 			localization = ETHER_DRAKE_ENCOUNTERED_MESSAGE
 			days = @message_alert_display_duration_days
-			target = this
+			target = from
 			variable = {
 				type = name
 				localization = ETHER_DRAKE_ENCOUNTER_FLEET
@@ -182,12 +203,12 @@ fleet_event = {
 			limit = {
 				this.owner = { NOT = { has_country_flag = dragon_encounter } }
 			}
-			
 			this.owner = { set_country_flag = dragon_encounter }
 		}
 	}
 }
 
+# expanded_notifs.4
 # Called on on_space_battle_lost
 # This = owner of fleet 1 (loser)
 # From = owner of fleet 2 (winner)
@@ -212,6 +233,7 @@ country_event = {
 	}
 }
 
+# expanded_notifs.5
 # Called on on_space_battle_won
 # This = owner of fleet 1 (winner)
 # From = owner of fleet 2 (loser)
@@ -236,6 +258,7 @@ country_event = {
 	}
 }
 
+# expanded_notifs.6
 # Message Box to select which notifications to display
 # this = country
 country_event = {
@@ -362,6 +385,7 @@ country_event = {
 
 }
 
+# expanded_notifs.7
 # Check if in range for mid_game_start_year
 # this = country
 country_event = {
@@ -414,7 +438,7 @@ country_event = {
 				}
 			}
             log = "[This.tmp_years_passed] years since game start - [This.years_until_midgame] until mid game date - less than 5 years - Alert Mid Game."
-            country_event = { id = expanded_notifs.9 }
+            country_event = { id = expanded_notifs.9 } # FIRE MID GAME NOTIFICATION
         }
 		else = {
 			log = "[This.tmp_years_passed] years since game start - [This.years_until_midgame] until mid game date - more than 5 years. No Message."
@@ -423,6 +447,7 @@ country_event = {
 	
 }
 
+# expanded_notifs.8
 # Check if in range for end_game_start_year
 # this = country
 country_event = {
@@ -475,7 +500,7 @@ country_event = {
 				}
 			}
             log = "  [This.tmp_years_passed] years since game start - [This.years_until_endgame] until end game date - less than 5 years - Alert End Game."
-            country_event = { id = expanded_notifs.10 }
+            country_event = { id = expanded_notifs.10 } # FIRE MID GAME NOTIFICATION
         }
 		else = {
 			log = "  [This.tmp_years_passed] years since game start - [This.years_until_endgame] until end game date - more than 5 years. No Message."
@@ -498,6 +523,7 @@ country_event = {
 #			 Gestalt        |    Machine Intelligence   | Determined Exterminators		   |
 # ------------------------------------------------------------------------------------------
 
+# expanded_notifs.9
 # Mid Game Pulse Notification
 # this = country
 country_event = {
@@ -506,7 +532,7 @@ country_event = {
 	fire_only_once = yes
 	is_triggered_only = yes
 	title = MID_GAME_ALERT_TITLE.0
-	picture = GFX_evt_clocks
+	picture = "GFX_evt_midgame_alert"
 
 	trigger = {
 		is_ai = no
@@ -734,6 +760,7 @@ country_event = {
 	}
 }
 
+# expanded_notifs.10
 # End Game Pulse Notification
 # this = country
 country_event = {
@@ -742,7 +769,7 @@ country_event = {
 	fire_only_once = yes
 	is_triggered_only = yes
 	title = END_GAME_ALERT_TITLE.0
-	picture = GFX_evt_binary_stars
+	picture = "GFX_evt_endgame_alert"
 
 	trigger = {
 		is_ai = no
@@ -951,6 +978,7 @@ country_event = {
 	# Gestalt | Machine Intelligence | Not Determined Exterminators
 	option = {
 		name = END_GAME_ALERT_OPTION.5 # Gestalt | Machine Intelligence | Not Determined Exterminators
+		custom_tooltip = END_GAME_ALERT_OPTION_TOOLTIP.5
 		trigger = {
 			has_ethic = ethic_gestalt_consciousness
 			has_authority = auth_machine_intelligence
@@ -962,6 +990,7 @@ country_event = {
 	# Gestalt | Machine Intelligence | Determined Exterminators
 	option = {
 		name = END_GAME_ALERT_OPTION.6 # Gestalt | Machine Intelligence | Not Determined Exterminators
+		custom_tooltip = END_GAME_ALERT_OPTION_TOOLTIP.6
 		trigger = {
 			has_ethic = ethic_gestalt_consciousness
 			has_authority = auth_machine_intelligence
@@ -970,6 +999,7 @@ country_event = {
 	}
 }
 
+# expanded_notifs.11
 # Check for Player has Mid/End game notifications flags
 # Determine if player has chosen to receive notifications or not
 country_event = {

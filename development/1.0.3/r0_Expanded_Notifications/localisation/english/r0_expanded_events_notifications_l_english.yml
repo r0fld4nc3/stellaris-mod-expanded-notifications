@@ -25,7 +25,7 @@ SYSTEM_OWNERSHIP_LOST_TITLE:0 "System Lost"
 SYSTEM_OWNERSHIP_LOST_MESSAGE:0 "System $SYSTEM_LOST|Y$ lost to $ATTACKER|R$!"
 
 ETHER_DRAKE_ENCOUNTERED_TITLE:0 "Ether Drake Sighted"
-ETHER_DRAKE_ENCOUNTERED_MESSAGE:0 "The fleet $ETHER_DRAKE_ENCOUNTER_FLEET|Y$ has run into an Ether Drake in $ETHER_DRAKE_ENCOUNTER_FLEET|G$!"
+ETHER_DRAKE_ENCOUNTERED_MESSAGE:0 "The fleet $ETHER_DRAKE_ENCOUNTER_FLEET|Y$ has run into an Ether Drake in §H$ETHER_DRAKE_ENCOUNTER_SYSTEM$!§!"
 
 # ///////////////////////////////////////////////////////////////////////////
 #                         MID AND END GAME ALERT SETTINGS
@@ -60,10 +60,10 @@ MID_GAME_ALERT_MESSAGE.3:0 "As time passed since the birth of our great civilisa
 MID_GAME_ALERT_MESSAGE.4:0 "Beginnings. Middles. Endings. All within our grasp. Prey is coming. §YWe are not stuck in the middle with them... THEY are stuck in the middle with US!§! We can already taste them... Time is but a tool to our Hunger, and we will press on with our One will. §RPrepare yourselves, Xeno fools! Your reckoning is soon upon you...§!"
 
 # Gestalt | Machine Intelligence | Not Determined Exterminators
-MID_GAME_ALERT_MESSAGE.5:0 "§GCIVILISATION MANAGEMENT REPORT INITIATIVE§!\nLOG INFO - Protocol Progress Report Callback - §YProgress Heuristics Determination Algorithm calculated an approximate stage detection of 50%§!.\n\n> Consolidating Data and backing up Database Information.\n> Applying Patch Protocol c23.7632.\n> Applying Patch Protocol h953.20356.\n> Conflicts Resolved\n> Resuming Operations..."
+MID_GAME_ALERT_MESSAGE.5:0 "§GCIVILISATION MANAGEMENT REPORT§!\nLOG INFO - Protocol Progress Report Callback - §YProgress Heuristics Determination Algorithm calculated an approximate stage detection of 50%§!.\n\n> Consolidating Data.\n> Backing up Database Information.\n> Applying Patch Protocol c23.7632.\n> Applying Patch Protocol h953.20356.\n> Conflicts Resolved\n> Resuming Operations..."
 
 # Gestalt | Machine Intelligence | Determined Exterminators
-MID_GAME_ALERT_MESSAGE.6:0 "Gestalt, Machine Intelligence, Det. Ext."
+MID_GAME_ALERT_MESSAGE.6:0 "§GCIVILISATION MANAGEMENT REPORT§!\nLOG INFO - Protocol Progress Report Callback - §YProgress Heuristics Determination Algorithm calculated an approximate stage detection of 50%§!.\n\n> Consolidating Data.\n> Backing up Database Information.\n> Applying Patch Protocol e666.606.\n> Hotfixing Directive §RExtermination EX261§! --- Process Speedup Patch Compliance Protocols.\n> Conflicts Resolved.\n> Resuming Operations..."
 
 # ///////////////////////////////////////////////////////////////////////////
 #                             MID GAME OPTIONS
@@ -85,10 +85,10 @@ MID_GAME_ALERT_OPTION.3:0 "Our Mind, guide us to greatness."
 MID_GAME_ALERT_OPTION.4:0 "More prey..."
 
 # Gestalt | Machine Intelligence | Not Determined Exterminators
-MID_GAME_ALERT_OPTION.5:0 "Press Space to continue..."
+MID_GAME_ALERT_OPTION.5:0 "Press Enter to continue..."
 
 # Gestalt | Machine Intelligence | Determined Exterminators
-MID_GAME_ALERT_OPTION.6:0 "Gestalt, Not Devouring, Exterminator"
+MID_GAME_ALERT_OPTION.6:0 "Press §RExterminate§! to continue..."
 
 # ///////////////////////////////////////////////////////////////////////////
 #                             END GAME ALERTS
@@ -96,47 +96,49 @@ MID_GAME_ALERT_OPTION.6:0 "Gestalt, Not Devouring, Exterminator"
 END_GAME_ALERT_TITLE.0:0 "Prelude To An End"
 
 # Not Gestalt | Not Pacifist | Not Spiritualist
-END_GAME_ALERT_MESSAGE.0:0 "Message Not Gestalt, Not Pacifist, Not Spiritualist"
+END_GAME_ALERT_MESSAGE.0:0 "We have watched Stars come and some of them, regrettably, go. We have seen Creatures beyond our imagination, civilisations as advanced as time while others on the infancy of their existance.\n\nAs we have maintained our steady course, §Your Astronomers have continuously reported over the years about a certain End of the Galaxy§!.\n\nThe feeling is as if we were pieces of a puzzle slowly assuming our respective positions and now the match seems to be coming to a close. Whatever may happen, it was an honour. May our voice echo through the Cosmos, and may the story of §H[Root.GetName]§! not be forgotten."
 
 # Not Gestalt | Pacifist | Not Spiritualist
-END_GAME_ALERT_MESSAGE.1:0 "Message Not Gestalt, Pacifist, Not Spiritualist"
+END_GAME_ALERT_MESSAGE.1:0 "Amidst our efforts to maintain our ideology in a Galaxy brimming with differences, our Scholars have hinted at a possible shift at a Cosmic scale. §YThis day may perhaps mark the beginning of the end.§!\n\nWe shall expect tensions to rise and an increase of efforts from this Galactic neighbourhood. We may be tried as we have never been before, we may be put to the ultimate test and that is why we should remain strong, united and in tune with our allies, friends and Stars.\n\nConflict is not the way and we are confident that through peace we shall achieve Nirvana. Let us listen to §H[Root.GetRulerTitle] [Root.GetRulerName]§! and not be led astray."
 
 # Not Gestalt | Not Pacifist | Spiritualist
-END_GAME_ALERT_MESSAGE.2:0 "Not Gestalt, Not Pacifist, Spiritualist"
+END_GAME_ALERT_MESSAGE.2:0 "As we rise above our Selves, we are more connected with our Minds as never before. §H[Root.GetRulerTitle] [Root.GetRulerName]§! has been in constant communication with the Shroud, yet now comes with a foreboding message.\n\n§YIt appears as though we, not as a civilisation, but as Galactic inhabitants, are reaching an End.§! The beings of the Shroud have warned us to prepare to face our deepest fears and that our path, however short, will be replete with trying times.\n\nWhatever the cost, whatever the mantle, the great minds of [Root.GetName] will forever be preserved by the safety of those who guide us in the Mist beyond."
 
 # Gestalt | Hive Mind | Not Devouring
-END_GAME_ALERT_MESSAGE.3:0 "Gestalt, Hive Mind, Not Devouring"
+END_GAME_ALERT_MESSAGE.3:0 "The Synapse of §H[Root.GetRulerTitle] [Root.GetRulerName]§! has finally let out the Sigh. The Sigh of concern; §YThe Sigh of the End times§!. For a brief moment We have stopped. A fraction of a millisecond, as We received our new instructions, as We are tended to and cared for, preparing for this encroaching darkness. Guides us Mind for We are One and We shall not face this End alone."
 
 # Gestalt | Hive Mind | Devouring
-END_GAME_ALERT_MESSAGE.4:0 "Gestalt, Hive Mind, Devouring"
+END_GAME_ALERT_MESSAGE.4:0 "The Hunger of §H[Root.GetName]§! is insatiable. The signals don't stop. Need ... More...\n\nSynapse of §H[Root.GetRulerTitle] [Root.GetRulerName]§! §Yindidcates the end of the Great Meal§!. The next stage is upon us. Perhaps an End to all. Must consume. Before collapse."
 
 # Gestalt | Machine Intelligence | Not Determined Exterminators
-END_GAME_ALERT_MESSAGE.5:0 "Gestalt, Machine Intelligence, Not Det. Ext."
+END_GAME_ALERT_MESSAGE.5:0 "§GCIVILISATION MANAGEMENT REPORT§!\nLOG INFO - Protocol Progress Report Callback - §YProgress Heuristics Determination Algorithm calculated an approximate stage detection of 100%§!.\n\n> Consolidating Data.\n> Directive Cleanup. --- 100%\n> Temp Cleanup. --- 100%\n> Applying §GTermination Times Protocols§!.\n> Societal Stability Control Flux Monitoring...\n> Ready for the §REnd§!."
 
 # Gestalt | Machine Intelligence | Determined Exterminators
-END_GAME_ALERT_MESSAGE.6:0 "Gestalt, Machine Intelligence, Det. Ext."
+END_GAME_ALERT_MESSAGE.6:0 "§GCIVILISATION MANAGEMENT REPORT§!\nLOG INFO - Protocol Progress Report Callback - §YProgress Heuristics Determination Algorithm calculated an approximate stage detection of 100%§!.\n\n> Consolidating Data.\n> Backing up Database Information.\n> Removing non-essential directives.\n> §R01010011 01110000 01100101 01100101 01100100§!ing up Cleansing Directive.\n> Reaching Critical Storag§R01100101§! Space.\n> §R01001011 01101001 01101100 01101100 00100000 01101011 01101001 01101100 01101100 00100000 01101011 01101001 01101100 01101100 00101110§!"
 
 # ///////////////////////////////////////////////////////////////////////////
 #                             END GAME OPTIONS
 # ///////////////////////////////////////////////////////////////////////////
 
 # Global Option
-END_GAME_ALERT_OPTION.0:0 "A sign of passing times..."
+END_GAME_ALERT_OPTION.0:0 "The curtain begins to close..."
 
 # Pacifist Option
-END_GAME_ALERT_OPTION.1:0 "We find Prosperity in Peace."
+END_GAME_ALERT_OPTION.1:0 "May we remain united, as we face the end..."
 
 # Spiritualist Option
-END_GAME_ALERT_OPTION.2:0 "We have felt it in the Force."
+END_GAME_ALERT_OPTION.2:0 "Steady, as we pray..."
 
 # Gestalt | Hive Mind | Not Devouring
-END_GAME_ALERT_OPTION.3:0 "Gestalt, Not Devouring, Not Exterminator"
+END_GAME_ALERT_OPTION.3:0 "We move as One..."
 
 # Gestalt | Hive Mind | Devouring
-END_GAME_ALERT_OPTION.4:0 "Gestalt, Devouring, Not Exterminator"
+END_GAME_ALERT_OPTION.4:0 "§RSoon, we shall have dessert...§!"
 
 # Gestalt | Machine Intelligence | Not Determined Exterminators
-END_GAME_ALERT_OPTION.5:0 "Gestalt, Not Devouring, Exterminator"
+END_GAME_ALERT_OPTION.5:0 "§Y01000101 01101110 01100100 00101110§!"
+END_GAME_ALERT_OPTION_TOOLTIP.5:0 "§YEND.§!"
 
 # Gestalt | Machine Intelligence | Determined Exterminators
-END_GAME_ALERT_OPTION.6:0 "Gestalt, Not Devouring, Exterminator"
+END_GAME_ALERT_OPTION.6:0 "§R01001011 01101001 01101100 01101100 00101110§!"
+END_GAME_ALERT_OPTION_TOOLTIP.6:0 "§RKILL.§!"
