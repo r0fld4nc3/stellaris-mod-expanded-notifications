@@ -8,15 +8,6 @@ on_fleet_combat_joined_defender = {
 	}
 }
 
-# From = system
-# FromFrom = country (new owner)
-# This = country (previous owner)
-#on_system_lost = {#
-	#events = {
-		# expanded_notifs.2
-	#}
-#}
-
 # THIS = System: system being occupied
 # FROM = Country: Conqueror of the system
 # FROMFROM = Country: Original owner of the system
@@ -53,5 +44,34 @@ on_space_battle_lost = {
 on_space_battle_won = {
 	events = {
 		expanded_notifs.5
+	}
+}
+
+# On Game Start, let user decide if they want mid and late game notifications
+on_game_start_country = {
+	events = {
+		expanded_notifs.6
+	}
+}
+
+# No scope, like on_game_start
+# Does not run when loading MP saves due to OOS concerns
+# Unfortunately will likely not be able to use this with country events since it does not produce a scope. Investigation required
+# on_single_player_save_game_load = { 
+# }
+
+# this = country
+on_monthly_pulse_country = {
+	# Consider swapping to on_yearly_pulse_country if performance is really struggling
+	events = {
+		expanded_notifs.11
+	}
+}
+
+# on_yearly_pulse_country = {
+on_five_year_pulse_country = {
+	events = {
+		expanded_notifs.7 # Check for Mid Game Year
+		expanded_notifs.8 # Check for End Game Year
 	}
 }

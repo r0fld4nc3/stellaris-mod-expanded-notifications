@@ -1,23 +1,35 @@
-# STATION UNDER ATTACK
 spriteTypes = {
+    # STATION UNDER ATTACK
     spriteType = {
         name = "GFX_station_under_attack"
         texturefile = "gfx/interface/icons/message/message_station_under_attack.dds"
     }
-}
 
-# SYSTEM LOST
-spriteTypes = {
+    # SYSTEM LOST
     spriteType = {
         name = "GFX_system_lost"
         texturefile = "gfx/interface/icons/message/message_system_lost.dds"
     }
-}
 
-# EHTER DRAKE SIGHTED
-spriteTypes = {
+    # EHTER DRAKE SIGHTED
     spriteType = {
         name = "GFX_ether_drake_encountered"
-        texturefile = "gfx/interface/icons/message/message_ehter_drake_sighted.dds"
+        texturefile = "gfx/interface/icons/message/message_ether_drake_sighted.dds"
+    }
+
+    # EVENT PICTURE MID GAME ALERT
+    spriteType = {
+        name = "GFX_evt_midgame_alert"
+        texturefile = "gfx/event_pictures/event_midgame_alert.dds"
+        masking_texture = "gfx/interface/situation_log/event_mask.dds"
+        alwaystransparent = yes
+    }
+
+    # EVENT PICTURE MID GAME ALERT
+    spriteType = {
+        name = "GFX_evt_endgame_alert"
+        texturefile = "gfx/event_pictures/event_endgame_alert.dds"
+        masking_texture = "gfx/interface/situation_log/event_mask.dds"
+        alwaystransparent = yes
     }
 }

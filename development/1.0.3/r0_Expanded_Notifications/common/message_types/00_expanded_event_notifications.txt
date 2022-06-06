@@ -23,7 +23,7 @@ message_type = {
 }
 
 message_type = {
-	key = "EHTER_DRAKE_ENCOUNTERED"
+	key = "ETHER_DRAKE_ENCOUNTERED"
 	icon = "GFX_ether_drake_encountered"
 	icon_frame = 1
 	name = "ETHER_DRAKE_ENCOUNTERED_TITLE"
