@@ -32,10 +32,6 @@ As I play and develop more, I wish to add more Quality of Life notifications.
 - English
 - [Japanese](https://steamcommunity.com/sharedfiles/filedetails/?id=2728132809)
 
-## Planned Upcoming Features
-- Notification: "Mid Game" time is reached. (Optional)
-- Notification: "End Game" time is reached. (Optional)
-
 ## Notes
 The mod is unfortunately **NOT** Ironman compatible, [however you may follow this guide](https://steamcommunity.com/sharedfiles/filedetails/?id=2719382752)!
 
