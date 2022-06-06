@@ -34,7 +34,6 @@ Station Under Attack Notifications
 - Mid Game Alert Window.
 - End Game Alert Window.
 - Individual Options for specific ethics and civics.
-- In-progress save compatibility.
 
-[Tweaked]
-- Support from 3.2.* to 3.4.*
+[Fixed]
+- Ether Drake Notification Encounter
