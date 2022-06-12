@@ -34,7 +34,7 @@ As I play and develop more, I wish to add more Quality of Life notifications.
 
 [*][h2]Game Stages Notifications (Optional)[/h2]
 [list]
-[*]Message Icon when stage is reached.
+[*]Notification Icon with Highlighted Frame.
 [*]Select Wheter You Want To Be Notified At Game Start or Saves in Progress Before Mod
 [*]Option to be notified for [b]both Mid and End Game Stages[/b].
 [*]Option to be notified solely of [b]Mid Game Stage[/b].
