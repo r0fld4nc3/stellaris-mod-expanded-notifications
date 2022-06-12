@@ -3,7 +3,7 @@
 # Releases
 [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2726184431)
 
-## 1.0.3
+## 1.0.3.1
 
 This mod **expands** on the gameplay notifications to try to add a bit more context to scenarios where we would really benefit from having more clarity as to what is currently developing.
 
@@ -32,6 +32,7 @@ As I play and develop more, I wish to add more Quality of Life notifications.
 - Click to go to System.
 
 #### 3. Game Stages Notifications (Optional)
+- Notification Icon with Highlighted Frame.
 - Select Wheter You Want To Be Notified At Game Start or Saves in Progress Before Mod
     - Option to be notified for **both Mid and End Game Stages**.
     - Option to be notified solely of **Mid Game Stage**.
