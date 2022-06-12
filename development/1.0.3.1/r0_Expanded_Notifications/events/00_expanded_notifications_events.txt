@@ -10,7 +10,10 @@
 
 namespace = expanded_notifs
 
-@message_alert_display_duration_days = 30
+@message_alert_display_duration_days_tier_1 = 30
+@message_alert_display_duration_days_tier_2 = 90
+@message_alert_display_duration_days_tier_3 = 180
+@message_alert_display_duration_days_tier_4 = 360
 @years_to_mid_game_notified = 5
 @years_to_end_game_notified = 10
 
@@ -92,7 +95,8 @@ fleet_event = {
 			create_message = {
 				type = STATION_UNDER_ATTACK
 				localization = STATION_UNDER_ATTACK_MESSAGE
-				days = @message_alert_display_duration_days
+				days = @message_alert_display_duration_days_tier_1
+			
 				target = this
 				variable = {
 					type = name
@@ -136,7 +140,8 @@ system_event = {
 		create_message = {
 			type = SYSTEM_OWNERSHIP_LOST
 			localization = SYSTEM_OWNERSHIP_LOST_MESSAGE
-			days = @message_alert_display_duration_days
+			days = @message_alert_display_duration_days_tier_1
+		
 			target = this
 			variable = {
 				type = name
@@ -185,7 +190,8 @@ fleet_event = {
 		create_message = {
 			type = ETHER_DRAKE_ENCOUNTERED
 			localization = ETHER_DRAKE_ENCOUNTERED_MESSAGE
-			days = @message_alert_display_duration_days
+			days = @message_alert_display_duration_days_tier_1
+		
 			target = from
 			variable = {
 				type = name
@@ -542,6 +548,16 @@ country_event = {
 		}
 	}
 
+	immediate = {
+		create_message = {
+			type = MID_GAME_REACHED_ALERT
+			localization = MID_GAME_ALERT_MESSAGE_MESSAGE
+			days = @message_alert_display_duration_days_tier_4
+		
+			target = this
+		}
+	}
+
 	# ////////////////////////////////////////
 	# Setup Descriptions
 	# ////////////////////////////////////////
@@ -776,6 +792,16 @@ country_event = {
 		OR = {
 			this = { has_country_flag = show_mid_end_time_alert }
 			this = { has_country_flag = show_not_mid_end_time_alert }
+		}
+	}
+
+	immediate = {
+		create_message = {
+			type = END_GAME_REACHED_ALERT
+			localization = END_GAME_ALERT_MESSAGE_MESSAGE
+			days = @message_alert_display_duration_days_tier_4
+		
+			target = this
 		}
 	}
 
