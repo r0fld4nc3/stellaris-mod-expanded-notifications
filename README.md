@@ -61,4 +61,5 @@ ________________________________________________________________________________
 
 ## Future Goals
 [ ] Add support for Dynamic Mod Menu
+
 [ ] Notification for Relic Sell/Action Available (Off Cooldown notification)
