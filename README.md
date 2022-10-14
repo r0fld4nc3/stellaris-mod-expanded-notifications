@@ -63,3 +63,5 @@ ________________________________________________________________________________
 [ ] Add support for Dynamic Mod Menu
 
 [ ] Notification for Relic Sell/Action Available (Off Cooldown notification)
+
+[ ] Notification for available Mercenary fleet for hire (if possible)
