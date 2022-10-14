@@ -64,4 +64,4 @@ ________________________________________________________________________________
 
 [ ] Notification for Relic Sell/Action Available (Off Cooldown notification)
 
-[ ] Notification for available Mercenary fleet for hire (if possible)
+[ ] Notification for available Mercenary fleets for hire; Enclaves or Marauders (if possible)
