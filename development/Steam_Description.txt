@@ -1,5 +1,8 @@
 [b][h1]1.0.3.1 - 3.*.*[/h1][/b]
 
+You currently view planned, ongoing and finished tasks via the link below.
+[url=https://sharing.clickup.com/30334106/b/h/6-210567208-2/a432e904e8d0fae]ClickUp Tasks Board[/url]
+
 This mod [b]expands[/b] on the gameplay notifications to try to add a bit more context to scenarios where we would really benefit from having more clarity as to what is currently developing.
 
 When an owned station enters combat, you will receive a notification that you can click to quickly cycle to that system and know exactly what is being attacked and where.
