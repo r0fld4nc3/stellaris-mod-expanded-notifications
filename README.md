@@ -63,10 +63,3 @@ To reduce notification spam, only when Enemy Fleet Power is **greater or equals*
 
 Thank you so much! I hope this helps keep track of all the things happening during the game! :)
 ___________________________________________________________________________________________
-
-## Future Goals
-- [ ] Add support for Dynamic Mod Menu
-
-- [ ] Notification for Relic Sell/Action Available (Off Cooldown notification)
-
-- [ ] Notification for available Mercenary fleets for hire; Enclaves or Marauders (if possible)
