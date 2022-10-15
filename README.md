@@ -1,5 +1,10 @@
 # EXPANDED NOTIFICATIONS STELLARIS MOD
 
+## Follow Development
+Via the link below you can check out that state of what is planned, ongoing and finished.
+
+[ClickUp Task Board](https://sharing.clickup.com/30334106/b/h/6-210567208-2/a432e904e8d0fae)
+
 # Releases
 [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2726184431)
 
