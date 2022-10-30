@@ -1,4 +1,4 @@
-version="1.0.3.1"
+version="1.0.4"
 tags={
 	"Gameplay"
 	"Fixes"
@@ -8,4 +8,3 @@ name="Expanded Notifications"
 picture="thumbnail.png"
 supported_version="3.4.*"
 path="mod/r0_Expanded_Notifications"
-# remote_file_id="2726184431"
