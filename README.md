@@ -8,7 +8,7 @@ Via the link below you can check out that state of what is planned, ongoing and 
 # Releases
 [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2726184431)
 
-## 1.0.3.1
+## 1.0.4
 
 This mod **expands** on the gameplay notifications to try to add a bit more context to scenarios where we would really benefit from having more clarity as to what is currently developing.
 
