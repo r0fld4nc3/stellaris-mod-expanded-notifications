@@ -35,7 +35,6 @@ event = {
 	}
 	immediate = {
 		set_global_flag = @expanded_notifs_mod_register_flag
-		log = "expanded_notifs.0"
 	}
 }
 
@@ -420,7 +419,13 @@ country_event = {
 	# Declare Variable that will store years passed since game start
 	immediate = {
 		set_variable = {
-			which = tmp_years_passed value = 0
+			which = tmp_years_passed 
+			value = 0
+		}
+
+		set_variable = {
+			which = years_to_end_game_notified
+			value = @years_to_mid_game_notified
 		}
         
 		# years since game start to variable tmp_years_passed
@@ -429,16 +434,16 @@ country_event = {
 			variable = tmp_years_passed
 		}
         
-		# mid game year to variable v_setting
+		# mid game year to variable mid_game_year_setting
 		get_galaxy_setup_value = {
-			which = v_setting
+			which = mid_game_year_setting
 			setting = mid_game_year
 		}
 
 		# variable years_until_midgame will store how many years until the mid game date - start with mid game setting
         set_variable = {
 			which = years_until_midgame
-			value = v_setting
+			value = mid_game_year_setting
 		}
 
 		# variable years_until_midgame will store how many years until the mid game date - start with mid game setting
@@ -447,7 +452,7 @@ country_event = {
 			value = tmp_years_passed
 		}
 
-        # 5 years until  mid game
+        # X years until  mid game
         if = {
 			limit = {
 				check_variable = {
@@ -455,7 +460,7 @@ country_event = {
 					value = @years_to_mid_game_notified
 				}
 			}
-            log = "[This.tmp_years_passed] years since game start - [This.years_until_midgame] until mid game date - less than 5 years - Alert Mid Game."
+            log = "  [This.tmp_years_passed] years since game start - [This.years_until_midgame] until mid game date - less than [This.years_to_mid_game_notified] years - Alert Mid Game."
             country_event = { id = expanded_notifs.9 } # FIRE MID GAME NOTIFICATION
 			create_message = {
 				type = MID_GAME_REACHED_ALERT
@@ -466,7 +471,7 @@ country_event = {
 			}
         }
 		else = {
-			log = "[This.tmp_years_passed] years since game start - [This.years_until_midgame] until mid game date - more than 5 years. No Message."
+			log = "  [This.tmp_years_passed] years since game start - [This.years_until_midgame] until mid game date - more than [This.years_to_mid_game_notified] years. No Message."
 		}
 	}
 	
@@ -491,6 +496,11 @@ country_event = {
 			which = tmp_years_passed
 			value = 0
 		}
+
+		set_variable = {
+			which = years_to_end_game_notified
+			value = @years_to_end_game_notified
+		}
         
 		# years since game start to variable tmp_years_passed
 		export_trigger_value_to_variable = {
@@ -498,16 +508,16 @@ country_event = {
 			variable = tmp_years_passed
 		}
         
-		# end game year to variable v_setting
+		# end game year to variable end_game_year_setting
 		get_galaxy_setup_value = {
-			which = v_setting
+			which = end_game_year_setting
 			setting = end_game_year
 		}
 
 		# variable years_until_endgame will store how many years until the end game date - start with end game setting
         set_variable = {
 			which = years_until_endgame
-			value = v_setting
+			value = end_game_year_setting
 		}
 
 		# variable years_until_endgame will store how many years until the end game date - start with end game setting
@@ -516,7 +526,7 @@ country_event = {
 			value = tmp_years_passed
 		}
 
-        # 5 years until end game crisis
+        # X years until end game crisis
         if = {
 			limit = {
 				check_variable = {
@@ -524,8 +534,8 @@ country_event = {
 					value = @years_to_end_game_notified
 				}
 			}
-            log = "  [This.tmp_years_passed] years since game start - [This.years_until_endgame] until end game date - less than 5 years - Alert End Game."
-            country_event = { id = expanded_notifs.10 } # FIRE MID GAME NOTIFICATION
+            log = "  [This.tmp_years_passed] years since game start - [This.years_until_endgame] until end game date - less than [This.years_to_end_game_notified] years - Alert End Game."
+            country_event = { id = expanded_notifs.10 } # FIRE END GAME NOTIFICATION
 			create_message = {
 				type = END_GAME_REACHED_ALERT
 				localization = END_GAME_ALERT_MESSAGE_MESSAGE
@@ -535,7 +545,7 @@ country_event = {
 			}
         }
 		else = {
-			log = "  [This.tmp_years_passed] years since game start - [This.years_until_endgame] until end game date - more than 5 years. No Message."
+			log = "  [This.tmp_years_passed] years since game start - [This.years_until_endgame] until end game date - more than [This.years_to_end_game_notified] years. No Message."
 		}
 	}
 }
