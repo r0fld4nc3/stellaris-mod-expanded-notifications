@@ -30,7 +30,8 @@ As I play and develop more, I wish to add more Quality of Life notifications.
 - Red Arrow Ping on Galaxy Map
 - Click to go to System.
 
-#### 3. Game Stages Notifications (Optional)
+#### 3. Game Stages Notifications (Optional) 
+#### **(If DMM is installed, must manually navigate to mod settings to chose. Disabled by default.)**
 - Notification Icon with Highlighted Frame.
 - Select Wheter You Want To Be Notified At Game Start or Saves in Progress Before Mod (Now configurable with DMM)
     - Option to be notified for **both Mid and End Game Stages**.
