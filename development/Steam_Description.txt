@@ -1,16 +1,12 @@
-[b][h1]1.0.3.1 - 3.*.*[/h1][/b]
+[b][h1]1.0.4 - 3.*.*[/h1][/b]
+[b][h2]]Compatible with ([url=https://steamcommunity.com/sharedfiles/filedetails/?id=2458024521&searchtext=dynamic+mod+men]Dynamic Mod Menu[/url]) as of 1.0.4[/h2][/b]
 
-Through the link below, you can view the planned, ongoing and finished tasks on a ClickUp Board.
-[url=https://sharing.clickup.com/30334106/b/h/6-210567208-2/a432e904e8d0fae]ClickUp Tasks Board[/url]
+This mod [b]expands[/b] on the gameplay notifications to add more context to scenarios where one would benefit greatly from having more clarity to ongoing developing situations. For example, when an owned station enters combat, you will receive a notification that you can click to quickly cycle to that system and know exactly what is being attacked and where, if the relative fleet power is superior to the defensive structure.
 
-This mod [b]expands[/b] on the gameplay notifications to try to add a bit more context to scenarios where we would really benefit from having more clarity as to what is currently developing.
+You will also receive a notification for a System that was lost, so you know [b]exactly what you just lost[/b], as usually there may only be a VO saying "We have lost a Starbase/System" but no indication of **WHICH** one. You may, of course, click on the notification icon and it will cycle your camera to that System.
 
-When an owned station enters combat, you will receive a notification that you can click to quickly cycle to that system and know exactly what is being attacked and where.
-
-You will also receive a notification for a System lost, so you know [b]exactly what the hell you just lost[/b], as usually, especially in larger games and in the late game, you may only get a VO saying "We have lost a Starbase" but no indication of WHICH one. This aims to alleviate some of that. You may, of course, click on the notification icon and it will cycle your camera to that System.
-
-Additionally added event notifications with custom text notifying the player when the Mid Game and/or End Game approaches.
-Text is (to the best of my abilities) lore friendly and non immersion breaking. You can optionally disable this at the game start so you are not notified of these.
+Additionally added event notifications with custom flavour text notifying the approach of the Mid Game and/or End Game period(s).
+Text is (to the best of my abilities) lore friendly and non immersion breaking. You can optionally disable these notifications at the start of the game.
 
 My first contribution to this amazing game and community, while I get my feet wet in modding.
 As I play and develop more, I wish to add more Quality of Life notifications.
@@ -38,7 +34,7 @@ As I play and develop more, I wish to add more Quality of Life notifications.
 [*][h2]Game Stages Notifications (Optional)[/h2]
 [list]
 [*]Notification Icon with Highlighted Frame.
-[*]Select Wheter You Want To Be Notified At Game Start or Saves in Progress Before Mod
+[*]Select Wheter You Want To Be Notified At Game Start or Saves in Progress Before Mod (Now configurable with DMM)
 [*]Option to be notified for [b]both Mid and End Game Stages[/b].
 [*]Option to be notified solely of [b]Mid Game Stage[/b].
 [*]Option to be notified solely of [b]End Game Stage[/b].
@@ -46,7 +42,7 @@ As I play and develop more, I wish to add more Quality of Life notifications.
 [*]Some Unique Notifications for specific Civilisation Types
 [/list]
 
-[*][h2]Leviathans Alert (Only supports Ether Drake and its variants for now)[/h2]
+[*][h2]Leviathans Alert (Only supports Ether Drake and its variants for now, may still be a bit buggy)[/h2]
 [list]
 [*]Alert when a fleet encounters the Ether Drake.
 [*]Warning Sound.
@@ -68,3 +64,8 @@ The mod is unfortunately [b]NOT[/b] Ironman compatible, however you [url=https:/
 To reduce notification spam, only when Enemy Fleet Power is [b]greater or equals[/b] to Station fleet power will it fire a notification
 
 Thank you so much! I hope this helps keep track of all the things happening during the game! :)
+
+___________________________________________________________________________________________
+
+Through the link below, you can view the planned, ongoing and finished tasks on a ClickUp Board.
+[url=https://sharing.clickup.com/30334106/b/h/6-210567208-2/a432e904e8d0fae]ClickUp Tasks Board[/url]
