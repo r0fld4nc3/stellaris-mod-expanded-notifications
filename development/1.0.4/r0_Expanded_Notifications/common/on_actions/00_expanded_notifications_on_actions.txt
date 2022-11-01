@@ -1,0 +1,93 @@
+# This = Attacked Fleet
+# From = Aggressor Fleet
+# FromFrom = Additional Attacked Fleet (if joining ongoing combat)
+# FromFromFrom = Additional Attacked Fleet (if joining ongoing combat)
+on_fleet_combat_joined_defender = {
+	events = {
+		expanded_notifs.1
+	}
+}
+
+# THIS = System: system being occupied
+# FROM = Country: Conqueror of the system
+# FROMFROM = Country: Original owner of the system
+on_system_occupied = {
+	events = {
+		expanded_notifs.2
+	}
+}
+
+# A fleet has entered a system | See also: on_fleet_auto_move_arrival
+# Scope = Fleet
+# From = System
+on_entering_system_fleet = {
+	events = {
+		# leviathans.610 is event where Ether Drake Dragon is encountered. Let's check if country has dragon_encounter flag and if not, show notification
+		expanded_notifs.3
+	}
+}
+
+# This = owner of fleet 1 (loser)
+# From = owner of fleet 2 (winner)
+# FromFrom = fleet 1
+# FromFromFrom = fleet 2
+on_space_battle_lost = {
+	events = {
+		expanded_notifs.4
+	}
+}
+
+# This = owner of fleet 1 (winner)
+# From = owner of fleet 2 (loser)
+# FromFrom = fleet 1
+# FromFromFrom = fleet 2
+on_space_battle_won = {
+	events = {
+		expanded_notifs.5
+	}
+}
+
+# On Game Start, let user decide if they want mid and late game notifications
+on_game_start_country = {
+	events = {
+		expanded_notifs.12 # Check if DMM is implemented and if not fire the event normally at start
+	}
+}
+
+on_game_start = {
+	events = {
+		expanded_notifs.0 # Register this mod
+		expanded_notifs_dmm.1 # Register DMM Support
+	}
+}
+
+# No scope, like on_game_start
+# Does not run when loading MP saves due to OOS concerns
+on_single_player_save_game_load = {
+	events = {
+		expanded_notifs.0 # Register this mod
+		expanded_notifs_dmm.1 # Register DMM Support
+	}
+}
+
+# this = country
+on_monthly_pulse_country = {
+	# Consider swapping to on_yearly_pulse_country if performance is really struggling
+	events = {
+		expanded_notifs.11
+	}
+}
+
+# on_yearly_pulse_country = {
+on_five_year_pulse_country = {
+	events = {
+		expanded_notifs.7 # Check for Mid Game Year
+		expanded_notifs.8 # Check for End Game Year
+	}
+}
+
+dmm_mod_selected = {
+	events = {
+		expanded_notifs.6 # DMM Open
+	}
+}

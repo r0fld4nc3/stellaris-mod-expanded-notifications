@@ -1,28 +1,22 @@
 # EXPANDED NOTIFICATIONS STELLARIS MOD
 
-## Follow Development
-Via the link below you can check out that state of what is planned, ongoing and finished.
-
-[ClickUp Task Board](https://sharing.clickup.com/30334106/b/h/6-210567208-2/a432e904e8d0fae)
-
 # Releases
-[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2726184431)
+#### Compatible with [Dynamic Mod Menu](https://steamcommunity.com/sharedfiles/filedetails/?id=2458024521&searchtext=dynamic+mod+men) as of 1.0.4
+- [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2726184431)
 
-## 1.0.3.1
+## 1.0.4
 
-This mod **expands** on the gameplay notifications to try to add a bit more context to scenarios where we would really benefit from having more clarity as to what is currently developing.
+This mod **expands** on the gameplay notifications to add more context to scenarios where one would benefit greatly from having more clarity to ongoing developing situations. For example, when an owned station enters combat, you will receive a notification that you can click to quickly cycle to that system and know exactly what is being attacked and where, if the relative fleet power is superior to the defensive structure.
 
-When an owned station enters combat, you will receive a notification that you can click to quickly cycle to that system and know exactly what is being attacked and where.
+You will also receive a notification for a System that was lost, so you know **exactly what you just lost**, as usually there may only be a VO saying "We have lost a Starbase/System" but no indication of **WHICH** one. You may, of course, click on the notification icon and it will cycle your camera to that System.
 
-You will also receive a notification for a System lost, so you know **exactly what the hell you just lost**, as usually, especially in larger games and in the late game, you may only get a VO saying "We have lost a Starbase" but no indication of WHICH one. This aims to alleviate some of that. You may, of course, click on the notification icon and it will cycle your camera to that System.
-
-Additionally added event notifications with custom text notifying the player when the Mid Game and/or End Game approaches.
-Text is (to the best of my abilities) lore friendly and non immersion breaking. You can optionally disable this at the game start so you are not notified of these.
+Additionally added event notifications with custom flavour text notifying the approach of the Mid Game and/or End Game period(s).
+Text is (to the best of my abilities) lore friendly and non immersion breaking. You can optionally disable these notifications at the start of the game.
 
 My first contribution to this amazing game and community, while I get my feet wet in modding.
 As I play and develop more, I wish to add more Quality of Life notifications.
 
-### Current Notifications
+## Current Notifications
 #### 1. Station Under Attack
 - Warning Alert Sound
 - Notification Icon with Highlighted Frame (What station is under attack, by whom and which fleet)
@@ -36,16 +30,17 @@ As I play and develop more, I wish to add more Quality of Life notifications.
 - Red Arrow Ping on Galaxy Map
 - Click to go to System.
 
-#### 3. Game Stages Notifications (Optional)
+#### 3. Game Stages Notifications (Optional) 
+#### **(If DMM is installed, must manually navigate to mod settings to chose. Disabled by default.)**
 - Notification Icon with Highlighted Frame.
-- Select Wheter You Want To Be Notified At Game Start or Saves in Progress Before Mod
+- Select Wheter You Want To Be Notified At Game Start or Saves in Progress Before Mod (Now configurable with DMM)
     - Option to be notified for **both Mid and End Game Stages**.
     - Option to be notified solely of **Mid Game Stage**.
     - Option to be notified solely of **End Game Stage**.
     - Option to be notified of **None**.
-- Some Unique Notifications for specific Civilisation Types
+- Unique flavour and options text for different Ethics/Civilisations.
 
-#### 4. Leviathans Alert (Only supports Ether Drake and its variants for now)
+#### 4. Leviathans Alert (Only supports Ether Drake and its variants for now, may still be a bit buggy)
 - Alert when a fleet encounters the Ether Drake.
 - Warning Sound.
 - Ping in Galaxy Map.
@@ -63,3 +58,8 @@ To reduce notification spam, only when Enemy Fleet Power is **greater or equals*
 
 Thank you so much! I hope this helps keep track of all the things happening during the game! :)
 ___________________________________________________________________________________________
+
+## Follow Development
+Via the link below you can check out that state of what is planned, ongoing and finished.
+
+[ClickUp Task Board](https://sharing.clickup.com/30334106/b/h/6-210567208-2/a432e904e8d0fae)
