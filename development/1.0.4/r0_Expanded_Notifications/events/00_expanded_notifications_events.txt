@@ -35,6 +35,7 @@ event = {
 	}
 	immediate = {
 		set_global_flag = @expanded_notifs_mod_register_flag
+		log = "  Expanded notifications registered."
 	}
 }
 
@@ -407,7 +408,7 @@ country_event = {
 # this = country
 country_event = {
 	# CREDIT: Thank you Harain from RMG Discord!
-	
+
 	id = expanded_notifs.7
 	hide_window = yes
 	is_triggered_only = yes
@@ -424,7 +425,7 @@ country_event = {
 		}
 
 		set_variable = {
-			which = years_to_end_game_notified
+			which = years_to_mid_game_notified
 			value = @years_to_mid_game_notified
 		}
         
@@ -471,7 +472,7 @@ country_event = {
 			}
         }
 		else = {
-			log = "  [This.tmp_years_passed] years since game start - [This.years_until_midgame] until mid game date - more than [This.years_to_mid_game_notified] years. No Message."
+			log = "  [This.tmp_years_passed] years since game start - [This.years_until_midgame] until mid game date - more than [This.years_to_mid_game_notified] years left. No Message."
 		}
 	}
 	
@@ -534,7 +535,7 @@ country_event = {
 					value = @years_to_end_game_notified
 				}
 			}
-            log = "  [This.tmp_years_passed] years since game start - [This.years_until_endgame] until end game date - less than [This.years_to_end_game_notified] years - Alert End Game."
+            log = "  [This.tmp_years_passed] years since game start - [This.years_until_endgame] until end game date - less than [This.years_to_end_game_notified] years left - Alert End Game."
             country_event = { id = expanded_notifs.10 } # FIRE END GAME NOTIFICATION
 			create_message = {
 				type = END_GAME_REACHED_ALERT
@@ -1043,7 +1044,7 @@ country_event = {
 
 # expanded_notifs.11
 # Check for Player has Mid/End game notifications flags
-# Determine if player has chosen to receive notifications or not
+# Determine if player has chosen to receive notifications or not.
 country_event = {
 	id = expanded_notifs.11
 	hide_window = yes
@@ -1052,21 +1053,24 @@ country_event = {
 
 	trigger = {
 		this = { is_ai = no } # Not an AI empire
-		AND = { # None of these is true
-			NAND = {
+		AND = { # Doesn't have any of the flags
+			NOT = {
 				this = { has_country_flag = show_mid_end_time_alert }
 			}
-			NAND = {
+			NOT = {
 				this = { has_country_flag = show_mid_not_end_time_alert }
 				
 			}
-			NAND = {
+			NOT = {
 				this = { has_country_flag = show_not_mid_end_time_alert }
 				
 			}
-			NAND = {
+			NOT = {
 				this = { has_country_flag = show_not_mid_not_end_time_alert }
 				
+			}
+			NOT = {
+				this = { has_global_flag = @dmm_installed_flag } # Doesn't have DMM installed, then we should fire the choices.
 			}
 		}
 	}
@@ -1094,6 +1098,6 @@ event = {
 		country_event = {
 			id = expanded_notifs.6
 		}
-		log = "DMM not installed, launching options at game start."
+		log = "  DMM not installed, launching options at game start."
 	}
 }
