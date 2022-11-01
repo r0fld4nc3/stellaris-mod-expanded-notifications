@@ -1,8 +1,8 @@
 # EXPANDED NOTIFICATIONS STELLARIS MOD
-## Compatible with [Dynamic Mod Menu](https://steamcommunity.com/sharedfiles/filedetails/?id=2458024521&searchtext=dynamic+mod+men) as of 1.0.4
 
 # Releases
-[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2726184431)
+#### Compatible with [Dynamic Mod Menu](https://steamcommunity.com/sharedfiles/filedetails/?id=2458024521&searchtext=dynamic+mod+men) as of 1.0.4
+- [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2726184431)
 
 ## 1.0.4
 
@@ -16,7 +16,7 @@ Text is (to the best of my abilities) lore friendly and non immersion breaking. 
 My first contribution to this amazing game and community, while I get my feet wet in modding.
 As I play and develop more, I wish to add more Quality of Life notifications.
 
-### Current Notifications
+## Current Notifications
 #### 1. Station Under Attack
 - Warning Alert Sound
 - Notification Icon with Highlighted Frame (What station is under attack, by whom and which fleet)
