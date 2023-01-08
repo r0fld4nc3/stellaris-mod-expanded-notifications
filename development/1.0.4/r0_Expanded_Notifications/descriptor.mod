@@ -1,4 +1,4 @@
-version="1.0.4"
+version="1.0.41"
 tags={
 	"Gameplay"
 	"Fixes"
@@ -6,4 +6,4 @@ tags={
 }
 name="Expanded Notifications"
 picture="thumbnail.png"
-supported_version="3.4.*"
+supported_version="3.6.*"

@@ -35,7 +35,7 @@ event = {
 	}
 	immediate = {
 		set_global_flag = @expanded_notifs_mod_register_flag
-		log = "  Expanded Notifications 1.0.4 registered." # !!!!! CHANGE WITH EACH NECESSARY UPDATE !!!!!
+		log = "  Expanded Notifications 1.0.41 registered." # !!!!! CHANGE WITH EACH NECESSARY UPDATE !!!!!
 	}
 }
 

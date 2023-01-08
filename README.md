@@ -53,6 +53,8 @@ As I play and develop more, I wish to add more Quality of Life notifications.
 ## Notes
 The mod is unfortunately **NOT** Ironman compatible, [however you may follow this guide](https://steamcommunity.com/sharedfiles/filedetails/?id=2719382752)!
 
+Alternatively, [I wrote a small programme](https://github.com/r0fld4nc3/Stellaris-Exe-Checksum-Patcher) that aims to automate the process of patching the executable to make mods Ironman compatible.
+
 **Possible Bug for System Lost Event:** If System/Station is lost but a planet is *still colonised*, event may not fire.
 To reduce notification spam, only when Enemy Fleet Power is **greater or equals** to Station fleet power will it fire a notification.
 

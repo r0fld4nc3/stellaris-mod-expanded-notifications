@@ -10,7 +10,10 @@
 
 namespace = expanded_notifs
 
-@message_alert_display_duration_days = 30
+@message_alert_display_duration_days_tier_1 = 30
+@message_alert_display_duration_days_tier_2 = 90
+@message_alert_display_duration_days_tier_3 = 180
+@message_alert_display_duration_days_tier_4 = 360
 @years_to_mid_game_notified = 5
 @years_to_end_game_notified = 10
 
@@ -92,7 +95,8 @@ fleet_event = {
 			create_message = {
 				type = STATION_UNDER_ATTACK
 				localization = STATION_UNDER_ATTACK_MESSAGE
-				days = @message_alert_display_duration_days
+				days = @message_alert_display_duration_days_tier_1
+			
 				target = this
 				variable = {
 					type = name
@@ -136,7 +140,8 @@ system_event = {
 		create_message = {
 			type = SYSTEM_OWNERSHIP_LOST
 			localization = SYSTEM_OWNERSHIP_LOST_MESSAGE
-			days = @message_alert_display_duration_days
+			days = @message_alert_display_duration_days_tier_1
+		
 			target = this
 			variable = {
 				type = name
@@ -185,7 +190,8 @@ fleet_event = {
 		create_message = {
 			type = ETHER_DRAKE_ENCOUNTERED
 			localization = ETHER_DRAKE_ENCOUNTERED_MESSAGE
-			days = @message_alert_display_duration_days
+			days = @message_alert_display_duration_days_tier_1
+		
 			target = from
 			variable = {
 				type = name
@@ -439,6 +445,13 @@ country_event = {
 			}
             log = "[This.tmp_years_passed] years since game start - [This.years_until_midgame] until mid game date - less than 5 years - Alert Mid Game."
             country_event = { id = expanded_notifs.9 } # FIRE MID GAME NOTIFICATION
+			create_message = {
+				type = MID_GAME_REACHED_ALERT
+				localization = MID_GAME_ALERT_MESSAGE_MESSAGE
+				days = @message_alert_display_duration_days_tier_4
+			
+				target = this
+			}
         }
 		else = {
 			log = "[This.tmp_years_passed] years since game start - [This.years_until_midgame] until mid game date - more than 5 years. No Message."
@@ -501,6 +514,13 @@ country_event = {
 			}
             log = "  [This.tmp_years_passed] years since game start - [This.years_until_endgame] until end game date - less than 5 years - Alert End Game."
             country_event = { id = expanded_notifs.10 } # FIRE MID GAME NOTIFICATION
+			create_message = {
+				type = END_GAME_REACHED_ALERT
+				localization = END_GAME_ALERT_MESSAGE_MESSAGE
+				days = @message_alert_display_duration_days_tier_4
+			
+				target = this
+			}
         }
 		else = {
 			log = "  [This.tmp_years_passed] years since game start - [This.years_until_endgame] until end game date - more than 5 years. No Message."
@@ -1009,19 +1029,22 @@ country_event = {
 	is_triggered_only = yes
 
 	trigger = {
-		any_playable_country = {
-			if = {
-				limit = { 
-					this = { is_ai = no } # Not an AI empire
-				}
-				AND = {
-					NAND = { # None of these is true
-						this = { has_country_flag = show_mid_end_time_alert }
-						this = { has_country_flag = show_mid_not_end_time_alert }
-						this = { has_country_flag = show_not_mid_end_time_alert }
-						this = { has_country_flag = show_not_mid_not_end_time_alert }
-					}
-				}
+		this = { is_ai = no } # Not an AI empire
+		AND = { # None of these is true
+			NAND = {
+				this = { has_country_flag = show_mid_end_time_alert }
+			}
+			NAND = {
+				this = { has_country_flag = show_mid_not_end_time_alert }
+				
+			}
+			NAND = {
+				this = { has_country_flag = show_not_mid_end_time_alert }
+				
+			}
+			NAND = {
+				this = { has_country_flag = show_not_mid_not_end_time_alert }
+				
 			}
 		}
 	}

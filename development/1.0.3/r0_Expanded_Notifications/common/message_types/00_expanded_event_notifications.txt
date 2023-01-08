@@ -32,3 +32,21 @@ message_type = {
 	ping = "arrow_notification_red"
 	auto_opens = others # all = Popup Window EVERY notification | others = seemingly never | yes = Popup Window only once| none = Popup Either EVERY notification or nothinf at all
 }
+
+message_type = {
+	key = "MID_GAME_REACHED_ALERT"
+	icon = "GFX_mid_game_alert"
+	icon_frame = 2
+	name = "MID_GAME_ALERT_MESSAGE_TITLE"
+	sound = "discovery"
+	auto_opens = others # all = Popup Window EVERY notification | others = seemingly never | yes = Popup Window only once| none = Popup Either EVERY notification or nothinf at all
+}
+
+message_type = {
+	key = "END_GAME_REACHED_ALERT"
+	icon = "GFX_end_game_alert"
+	icon_frame = 2
+	name = "END_GAME_ALERT_MESSAGE_TITLE"
+	sound = "discovery"
+	auto_opens = others # all = Popup Window EVERY notification | others = seemingly never | yes = Popup Window only once| none = Popup Either EVERY notification or nothinf at all
+}

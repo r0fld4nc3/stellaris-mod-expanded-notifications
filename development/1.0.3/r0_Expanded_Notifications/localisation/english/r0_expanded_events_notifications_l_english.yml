@@ -28,6 +28,15 @@ ETHER_DRAKE_ENCOUNTERED_TITLE:0 "Ether Drake Sighted"
 ETHER_DRAKE_ENCOUNTERED_MESSAGE:0 "The fleet $ETHER_DRAKE_ENCOUNTER_FLEET|Y$ has run into an Ether Drake in §H$ETHER_DRAKE_ENCOUNTER_SYSTEM$!§!"
 
 # ///////////////////////////////////////////////////////////////////////////
+#                         MID AND END GAME ALERT MESSAGES
+# ///////////////////////////////////////////////////////////////////////////
+MID_GAME_ALERT_MESSAGE_TITLE:0 "Trapped In The Middle"
+MID_GAME_ALERT_MESSAGE_MESSAGE:0 "There is a feeling of a §Hturning point§!."
+
+END_GAME_ALERT_MESSAGE_TITLE:0 "Prelude To An End"
+END_GAME_ALERT_MESSAGE_MESSAGE:0 "The curtain beging to §Hclose§!."
+
+# ///////////////////////////////////////////////////////////////////////////
 #                         MID AND END GAME ALERT SETTINGS
 # ///////////////////////////////////////////////////////////////////////////
 START_GAME_CHOOSE_MID_GAME_REACHED_MESSAGE_TITLE:0 "Mid and End Game Alert Settings"
