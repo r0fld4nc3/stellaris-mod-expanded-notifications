@@ -1,4 +1,4 @@
-[b][h1]1.0.4 - 3.*.*[/h1][/b]
+[b][h1]1.0.41 - 3.*.*[/h1][/b]
 [b][h2]Compatible with ([url=https://steamcommunity.com/sharedfiles/filedetails/?id=2458024521&searchtext=dynamic+mod+men]Dynamic Mod Menu[/url]) as of 1.0.4[/h2][/b]
 
 This mod [b]expands[/b] on the gameplay notifications to add more context to scenarios where one would benefit greatly from having more clarity to ongoing developing situations. For example, when an owned station enters combat, you will receive a notification that you can click to quickly cycle to that system and know exactly what is being attacked and where, if the relative fleet power is superior to the defensive structure.

@@ -4,7 +4,7 @@
 #### Compatible with [Dynamic Mod Menu](https://steamcommunity.com/sharedfiles/filedetails/?id=2458024521&searchtext=dynamic+mod+men) as of 1.0.4
 - [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2726184431)
 
-## 1.0.4
+## 1.0.41
 
 This mod **expands** on the gameplay notifications to add more context to scenarios where one would benefit greatly from having more clarity to ongoing developing situations. For example, when an owned station enters combat, you will receive a notification that you can click to quickly cycle to that system and know exactly what is being attacked and where, if the relative fleet power is superior to the defensive structure.
 
@@ -52,6 +52,8 @@ As I play and develop more, I wish to add more Quality of Life notifications.
 
 ## Notes
 The mod is unfortunately **NOT** Ironman compatible, [however you may follow this guide](https://steamcommunity.com/sharedfiles/filedetails/?id=2719382752)!
+
+Alternatively, [I wrote a small programme](https://github.com/r0fld4nc3/Stellaris-Exe-Checksum-Patcher) that aims to automate the process of patching the executable to make mods Ironman compatible.
 
 **Possible Bug for System Lost Event:** If System/Station is lost but a planet is *still colonised*, event may not fire.
 To reduce notification spam, only when Enemy Fleet Power is **greater or equals** to Station fleet power will it fire a notification.

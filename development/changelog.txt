@@ -1,12 +1,45 @@
 ===========================
-		   1.0.1
+		   1.0.41
 ===========================
 
-[Tweaked]
-Station Under Attack Notifications
-- Can now Click to Select Station under assault
-- Can now Double-Click to Go To Station under assault
-- Notification will only ping if Agressor is of type Military
+[Fixed]
+- Notifications spelling.
+- Changed up the wording one some of the texts.
+- 3.6.* mod version bump from 3.4.*
+- Flipped changelog.txt version order to descending, newest first.
+
+===========================
+		   1.0.4
+===========================
+
+[Added]
+- Added compatibilty and integration with Dynamic Mod Menu mod.
+
+[Fixed]
+- Corrected versioning to follow Major, Minor, Micro convention.
+- Pruned excess log calls.
+- Fixed typo in MID_GAME_ALERT_MESSAGE.3:0 and changed up the sentence a bit.
+- Code refinement.
+
+===========================
+		   1.0.3.1
+===========================
+
+[Added]
+- Alert for Game Stage Reached (the small icon that drops at the top bar).
+
+===========================
+		   1.0.3
+===========================
+
+[Added]
+- Start Screen Options for Mid & End Game Alerts.
+- Mid Game Alert Window.
+- End Game Alert Window.
+- Individual Options for specific ethics and civics.
+
+[Fixed]
+- Ether Drake Notification Encounter
 
 ===========================
 		   1.0.2
@@ -26,21 +59,11 @@ Station Under Attack Notifications
 - Added experimental notification when player encounters the Ether Drake
 
 ===========================
-		   1.0.3
+		   1.0.1
 ===========================
 
-[Added]
-- Start Screen Options for Mid & End Game Alerts.
-- Mid Game Alert Window.
-- End Game Alert Window.
-- Individual Options for specific ethics and civics.
-
-[Fixed]
-- Ether Drake Notification Encounter
-
-===========================
-		   1.0.3.1
-===========================
-
-[Added]
-- Alert for Game Stage Reached (the small icon that drops at the top bar).
+[Tweaked]
+Station Under Attack Notifications
+- Can now Click to Select Station under assault
+- Can now Double-Click to Go To Station under assault
+- Notification will only ping if Agressor is of type Military
