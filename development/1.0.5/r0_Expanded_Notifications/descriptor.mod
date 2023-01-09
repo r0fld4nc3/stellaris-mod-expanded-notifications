@@ -1,0 +1,10 @@
+version="1.0.5"
+tags={
+	"Events"
+	"Fixes"
+	"Gameplay"
+	"Utilities"
+}
+name="Expanded Notifications"
+picture="thumbnail.png"
+supported_version="3.6.*"

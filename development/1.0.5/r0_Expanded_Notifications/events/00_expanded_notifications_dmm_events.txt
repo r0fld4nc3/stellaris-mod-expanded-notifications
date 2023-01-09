@@ -1,0 +1,53 @@
+#########################################
+#
+# EVENTS
+#
+#########################################
+
+# FOLD ALL              - CTRL + K + 0
+# FOLD/UNFOLD SELECTED  - CTRL + K + L
+# UNFOLD ALL            - CTRL + K + J
+
+namespace = expanded_notifs_dmm
+
+@dmm_installed_flag = dmm_installed
+@expanded_notifs_dmm_name = DMM_EXPANDED_NOTIFS_MENU_NAME
+@expanded_notifs_dmm_register_flag = expanded_notifs_dmm_registered
+@expanded_notifs_mod_register_flag = expanded_notifications_installed
+
+# Dynamic Mod Menu Support
+
+############# REGISTERING #############
+event = {
+	id = expanded_notifs_dmm.1
+	hide_window = yes
+	is_triggered_only = yes
+	trigger = {
+		has_global_flag = @expanded_notifs_mod_register_flag
+	}
+	immediate = {
+		dmm_register_mod = {
+			DMM_NAME = @expanded_notifs_dmm_name
+			DMM_FLAG = @expanded_notifs_dmm_register_flag
+		}
+	}
+}
+
+country_event = {
+	id = expanded_notifs_dmm.2
+	is_triggered_only = yes
+	hide_window = yes
+	trigger = {
+		from = {
+			has_leader_flag = @expanded_notifs_dmm_register_flag
+		}
+	}
+
+	immediate = {
+		country_event = {
+			id = expanded_notifs_dmm.1
+		}
+	}
+}
+
+############# END REGISTER #############
