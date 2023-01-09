@@ -1,7 +1,8 @@
 version="1.0.42"
 tags={
-	"Gameplay"
+	"Events"
 	"Fixes"
+	"Gameplay"
 	"Utilities"
 }
 name="Expanded Notifications"
