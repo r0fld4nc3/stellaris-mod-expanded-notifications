@@ -3,13 +3,11 @@
 # @Edict3Cost = 30
 # @EdictSpecialCost = 1
 
-# @EdictPerpetual = -1
-
-@suppress_minor_artifact_sell_flag = suppress_minor_artifact_sell_flag
+@EdictPerpetual = -1
 
 decision_minor_artifact_sell = {
 	length = @EdictPerpetual
-	icon = "GFX_edict_suppress_minor_artifacts_sell"
+	icon = "GFX_edict_alert_minor_artifacts_sell"
 
 	resources = {
 		category = edicts

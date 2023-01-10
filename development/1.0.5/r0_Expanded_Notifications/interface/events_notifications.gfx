@@ -53,7 +53,7 @@ spriteTypes = {
     }
 
     spriteType = {
-		name = "GFX_edict_suppress_minor_artifacts_sell"
-		textureFile = "gfx/interface/icons/edicts/edict_minor_artifact_sell_suppress.dds"
+		name = "GFX_edict_alert_minor_artifacts_sell"
+		textureFile = "gfx/interface/icons/edicts/edict_alert_minor_artifact_sell.dds"
 	}
 }

@@ -1131,33 +1131,50 @@ country_event = {
 	trigger = {
 		this = { is_ai = no }
 		has_resource = { type = minor_artifacts amount >= 1 }
+		OR = {
+			has_edict = decision_minor_artifact_sell
+			has_country_flag = @minor_artifact_sell_notified_flag
+		}
 	}
 
 	immediate = {
-		# Waiting for the cooldown
 		if = {
 			limit = {
-				has_modifier = "artifact_sell_cooldown"
+				AND = {
+					has_edict = decision_minor_artifact_sell # Edict to be notified is active
+					NOT = { has_modifier = "artifact_sell_cooldown" } # Off Cooldown
+					NOT = { has_country_flag = @minor_artifact_sell_notified_flag } # No Notified Flag
+				}
+			}
+			create_message = {
+				type = MINOR_ARTIFACT_SELL_AVAILABLE
+				localization = MINOR_ARTIFACT_SELL_ALERT_MESSAGE
+				days = @message_alert_display_duration_days_tier_3
+			
+				target = this
+			}
+			set_country_flag = @minor_artifact_sell_notified_flag
+		
+		} else_if = {
+			# Reset the notified flag when the player decides to sell one.
+			limit = {
+				AND = {
+					has_edict = decision_minor_artifact_sell # Edict to be notified is active
+					has_modifier = "artifact_sell_cooldown" # On Cooldown
+					has_country_flag = @minor_artifact_sell_notified_flag # No Notified Flag
+				}
 			}
 			remove_country_flag = @minor_artifact_sell_notified_flag
-		}
-		# Available to sell again
-		else = {
-			if = { # Avoid spam, check if flag is not set. Notify Player. If flag set, skip.
+		} else = {
+			# Remove the notified flag if the Edict has been deactivated
+			if = {
 				limit = {
 					AND = {
-						NOT = { has_country_flag = @minor_artifact_sell_notified_flag } # No Notified Flag
-						NOT = { has_edict = decision_minor_artifact_sell } # No Suppress Edict Active
+						NOT = { has_edict = decision_minor_artifact_sell }
+						has_country_flag = @minor_artifact_sell_notified_flag
 					}
 				}
-				create_message = {
-					type = MINOR_ARTIFACT_SELL_AVAILABLE
-					localization = MINOR_ARTIFACT_SELL_ALERT_MESSAGE
-					days = @message_alert_display_duration_days_tier_3
-				
-					target = this
-				}
-				set_country_flag = @minor_artifact_sell_notified_flag
+				remove_country_flag = @minor_artifact_sell_notified_flag
 			}
 		}
 	}
