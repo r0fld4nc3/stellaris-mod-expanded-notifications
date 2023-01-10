@@ -1,0 +1,73 @@
+spriteTypes = {
+    # STATION UNDER ATTACK MESSAGE
+    spriteType = {
+        name = "GFX_station_under_attack"
+        texturefile = "gfx/interface/icons/message/message_station_under_attack.dds"
+    }
+
+    # SYSTEM LOST MESSAGE
+    spriteType = {
+        name = "GFX_system_lost"
+        texturefile = "gfx/interface/icons/message/message_system_lost.dds"
+    }
+
+    # ETHER DRAKE SIGHTED MESSAGE
+    spriteType = {
+        name = "GFX_ether_drake_encountered"
+        texturefile = "gfx/interface/icons/message/message_ether_drake_sighted.dds"
+    }
+
+    # EVENT PICTURE MID GAME ALERT
+    spriteType = {
+        name = "GFX_evt_midgame_alert"
+        texturefile = "gfx/event_pictures/event_midgame_alert.dds"
+        masking_texture = "gfx/interface/situation_log/event_mask.dds"
+        alwaystransparent = yes
+    }
+
+    # EVENT PICTURE MID GAME ALERT
+    spriteType = {
+        name = "GFX_evt_endgame_alert"
+        texturefile = "gfx/event_pictures/event_endgame_alert.dds"
+        masking_texture = "gfx/interface/situation_log/event_mask.dds"
+        alwaystransparent = yes
+    }
+
+    # MID GAME ALERT MESSAGE
+    spriteType = {
+        name = "GFX_mid_game_alert"
+        texturefile = "gfx/interface/icons/message/message_mid_game_alert.dds"
+    }
+
+    # END GAME ALERT MESSAGE
+    spriteType = {
+        name = "GFX_end_game_alert"
+        texturefile = "gfx/interface/icons/message/message_end_game_alert.dds"
+    }
+
+    # EVENT PICTURE MINOR ARTIFACT AVAILABLE SELL
+    spriteType = {
+        name = "GFX_alert_minor_artifact_sell"
+        masking_texture = "gfx/interface/situation_log/event_mask.dds"
+        texturefile = "gfx/interface/icons/message/message_minor_artifact_available_sell.dds"
+    }
+
+    # EVENT PICTURE MINOR ARTIFACT AVAILABLE L-GATE INSIGHT
+    spriteType = {
+        name = "GFX_alert_minor_artifact_lgate"
+        masking_texture = "gfx/interface/situation_log/event_mask.dds"
+        texturefile = "gfx/interface/icons/message/message_minor_artifact_available_lgate.dds"
+    }
+
+    # EDICT ICON MINOR ARTIFACT AVAILABLE SELL
+    spriteType = {
+		name = "GFX_edict_alert_minor_artifacts_sell"
+		textureFile = "gfx/interface/icons/edicts/edict_alert_minor_artifact_sell.dds"
+	}
+
+    # EDICT ICON MINOR ARTIFACT AVAILABLE L-GATE INSIGHT
+    spriteType = {
+		name = "GFX_edict_alert_minor_artifacts_lgate"
+		textureFile = "gfx/interface/icons/edicts/edict_alert_minor_artifact_lgate.dds"
+	}
+}

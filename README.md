@@ -4,7 +4,7 @@
 #### Compatible with [Dynamic Mod Menu](https://steamcommunity.com/sharedfiles/filedetails/?id=2458024521&searchtext=dynamic+mod+men) as of 1.0.4
 - [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2726184431)
 
-## 1.0.42
+## 1.1.0
 
 This mod **expands** on the gameplay notifications to add more context to scenarios where one would benefit greatly from having more clarity to ongoing developing situations. For example, when an owned station enters combat, you will receive a notification that you can click to quickly cycle to that system and know exactly what is being attacked and where, if the relative fleet power is superior to the defensive structure.
 
@@ -40,8 +40,24 @@ As I play and develop more, I wish to add more Quality of Life notifications.
     - Option to be notified of **None**.
 - Unique flavour and options text for different Ethics/Civilisations.
 
-#### 4. Leviathans Alert (Only supports Ether Drake and its variants for now, may still be a bit buggy)
-- Alert when a fleet encounters the Ether Drake.
+#### 4. Minor Artifact Reminders
+**2 Edicts to activate alert reminders:**
+- **Reminder - Minor Artifact Sellable:**
+  - Alerts one time notifying that you can sell a Minor Artifact for Energy Credits.
+    - Conditions:
+      - Has relevant Reminder Edict active.
+      - Has at least 1 Minor Artifact.
+
+
+- **Reminder - Minor Artifact L-Gate Insight:**
+  - Alerts one time notifying that you may consume Minor Artifacts for L-Gate Insight Progress.
+    - Conditions:
+      - Has relevant Reminder Edict active.
+      - Has started the L-Cluster Event Chain.
+      - L-Cluster has not been opened.
+
+#### 5. Leviathans Alert (Only supports Space Dragon and its variants for now, may still be a bit buggy)
+- Alert when a fleet encounters a hostile Space Dragon.
 - Warning Sound.
 - Ping in Galaxy Map.
 - Click to go to System.

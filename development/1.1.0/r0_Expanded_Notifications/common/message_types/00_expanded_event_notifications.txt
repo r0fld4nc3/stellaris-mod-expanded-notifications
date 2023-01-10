@@ -1,0 +1,92 @@
+message_type = {
+	key = "STATION_UNDER_ATTACK"
+	icon = "GFX_station_under_attack"
+	icon_frame = 2
+	name = "STATION_UNDER_ATTACK_TITLE"
+	sound = "event_yellow_alert"
+	#sound = "advisor_notification_station_under_attack" ##DryusFix: event_yellow_alert -> advisor_notification_station_under_attack
+	#sound_is_advisor = yes ##DryusFix
+	#ping = "ping_notification_red"
+	ping = "arrow_notification_red"
+	auto_opens = others # all = Popup Window EVERY notification | others = seemingly never | yes = Popup Window only once| none = Popup Either EVERY notification or nothinf at all
+}
+
+message_type = {
+	key = "SYSTEM_OWNERSHIP_LOST"
+	icon = "GFX_system_lost"
+	icon_frame = 1
+	name = "SYSTEM_OWNERSHIP_LOST_TITLE"
+	sound = "notification"
+	#ping = "ping_notification_red"
+	ping = "arrow_notification_red"
+	auto_opens = others # all = Popup Window EVERY notification | others = seemingly never | yes = Popup Window only once| none = Popup Either EVERY notification or nothinf at all
+}
+
+#########################################
+#
+# SIGHTINGS
+#
+#########################################
+
+message_type = {
+	key = "ETHER_DRAKE_ENCOUNTERED"
+	icon = "GFX_ether_drake_encountered"
+	icon_frame = 1
+	name = "SPACE_DRAGON_ENCOUNTERED_TITLE"
+	sound = "notification"
+	#ping = "ping_notification_red"
+	ping = "arrow_notification_red"
+	auto_opens = others # all = Popup Window EVERY notification | others = seemingly never | yes = Popup Window only once| none = Popup Either EVERY notification or nothinf at all
+}
+
+#########################################
+#
+# GAME STAGES
+#
+#########################################
+
+message_type = {
+	key = "MID_GAME_REACHED_ALERT"
+	icon = "GFX_mid_game_alert"
+	icon_frame = 2
+	name = "MID_GAME_ALERT_MESSAGE_TITLE"
+	sound = "discovery"
+	ping = "ping_notification_green"
+	auto_opens = others # all = Popup Window EVERY notification | others = seemingly never | yes = Popup Window only once| none = Popup Either EVERY notification or nothinf at all
+}
+
+message_type = {
+	key = "END_GAME_REACHED_ALERT"
+	icon = "GFX_end_game_alert"
+	icon_frame = 2
+	name = "END_GAME_ALERT_MESSAGE_TITLE"
+	sound = "discovery"
+	ping = "ping_notification_green"
+	auto_opens = others # all = Popup Window EVERY notification | others = seemingly never | yes = Popup Window only once| none = Popup Either EVERY notification or nothinf at all
+}
+
+#########################################
+#
+# MINOR ARTIFACTS
+#
+#########################################
+
+message_type = {
+	key = "MINOR_ARTIFACT_SELL_AVAILABLE"
+	icon = "GFX_alert_minor_artifact_sell"
+	icon_frame = 1
+	name = "MINOR_ARTIFACT_SELL_ALERT_MESSAGE_TITLE"
+	sound = "notification"
+	ping = "ping_notification_green"
+	auto_opens = others # all = Popup Window EVERY notification | others = seemingly never | yes = Popup Window only once| none = Popup Either EVERY notification or nothinf at all
+}
+
+message_type = {
+	key = "MINOR_ARTIFACT_LGATE_AVAILABLE"
+	icon = "GFX_alert_minor_artifact_lgate"
+	icon_frame = 1
+	name = "MINOR_ARTIFACT_LGATE_ALERT_MESSAGE_TITLE"
+	sound = "notification"
+	ping = "ping_notification_green"
+	auto_opens = others # all = Popup Window EVERY notification | others = seemingly never | yes = Popup Window only once| none = Popup Either EVERY notification or nothinf at all
+}
