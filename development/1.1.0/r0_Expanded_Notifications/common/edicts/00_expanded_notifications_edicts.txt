@@ -16,3 +16,15 @@ decision_minor_artifact_sell = {
 		}
 	}
 }
+
+decision_minor_artifact_lgate = {
+	length = @EdictPerpetual
+	icon = "GFX_edict_alert_minor_artifacts_sell"
+
+	resources = {
+		category = edicts
+		upkeep = {
+			energy = 0
+		}
+	}
+}

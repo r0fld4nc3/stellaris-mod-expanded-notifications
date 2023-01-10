@@ -159,9 +159,15 @@ END_GAME_ALERT_OPTION_TOOLTIP.6:0 "§RKILL.§!"
 MINOR_ARTIFACT_SELL_ALERT_MESSAGE_TITLE:0 "Minor Artifact may be sold!"
 MINOR_ARTIFACT_SELL_ALERT_MESSAGE:0 "A Minor Artifact may be sold to a potential buyer!"
 
+MINOR_ARTIFACT_LGATE_ALERT_MESSAGE_TITLE:0 "Minor Artifact may be studied!"
+MINOR_ARTIFACT_LGATE_ALERT_MESSAGE:0 "A Minor Artifact may be studied in order to obtain L-Gate Insight!"
+
 # ///////////////////////////////////////////////////////////////////////////
 #                         MINOR ARTIFACTS ALERT MESSAGES
 # ///////////////////////////////////////////////////////////////////////////
 
 edict_decision_minor_artifact_sell:0 "Minor Artifact Sell Alert"
-edict_decision_minor_artifact_sell_desc:0 "Activate an alert notifying that a Minor Artifact may be sold.\nAn alert will be emmited the first time and will only be sent again after a Minor Artifact has been sold and can be sold again or if this Edict is deactivated and then reactivated."
+edict_decision_minor_artifact_sell_desc:0 "Activate an alert notifying that a Minor Artifact may be sold.\n\nAn alert will be emmited the first time and will only be sent again after a Minor Artifact has been sold and can be sold again or if this Edict is deactivated and then reactivated."
+
+edict_decision_minor_artifact_lgate:0 "Minor Artifact L-Gate Insight Alert"
+edict_decision_minor_artifact_lgate_desc:0 "Activate an alert notifying that a Minor Artifact may be studied to obtain L-Gate Insight.\n\nAn alert will be emmited the first time and will only be sent again after a Minor Artifact has been sold and can be sold again or if this Edict is deactivated and then reactivated."

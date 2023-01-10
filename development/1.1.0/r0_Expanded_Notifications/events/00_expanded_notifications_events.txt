@@ -12,8 +12,9 @@ namespace = expanded_notifs
 
 @expanded_notifs_mod_register_flag = expanded_notifications_installed
 @dmm_installed_flag = dmm_installed
+
 @minor_artifact_sell_notified_flag = notified_minor_artifact_sell
-@suppress_minor_artifact_sell_flag = suppress_minor_artifact_sell_flag
+@minor_artifact_lgate_notified_flag = notified_minor_artifact_lgate
 
 @message_alert_display_duration_days_tier_1 = 30 # 1 month
 @message_alert_display_duration_days_tier_2 = 90 # 3 months
@@ -1140,11 +1141,9 @@ country_event = {
 	immediate = {
 		if = {
 			limit = {
-				AND = {
-					has_edict = decision_minor_artifact_sell # Edict to be notified is active
-					NOT = { has_modifier = "artifact_sell_cooldown" } # Off Cooldown
-					NOT = { has_country_flag = @minor_artifact_sell_notified_flag } # No Notified Flag
-				}
+				has_edict = decision_minor_artifact_sell # Edict to be notified is active
+				NOT = { has_modifier = "artifact_sell_cooldown" } # Off Cooldown
+				NOT = { has_country_flag = @minor_artifact_sell_notified_flag } # No Notified Flag
 			}
 			create_message = {
 				type = MINOR_ARTIFACT_SELL_AVAILABLE
@@ -1158,23 +1157,71 @@ country_event = {
 		} else_if = {
 			# Reset the notified flag when the player decides to sell one.
 			limit = {
-				AND = {
-					has_edict = decision_minor_artifact_sell # Edict to be notified is active
-					has_modifier = "artifact_sell_cooldown" # On Cooldown
-					has_country_flag = @minor_artifact_sell_notified_flag # No Notified Flag
-				}
+				has_edict = decision_minor_artifact_sell # Edict to be notified is active
+				has_modifier = "artifact_sell_cooldown" # On Cooldown
+				has_country_flag = @minor_artifact_sell_notified_flag # No Notified Flag
 			}
 			remove_country_flag = @minor_artifact_sell_notified_flag
 		} else = {
 			# Remove the notified flag if the Edict has been deactivated
 			if = {
 				limit = {
-					AND = {
-						NOT = { has_edict = decision_minor_artifact_sell }
-						has_country_flag = @minor_artifact_sell_notified_flag
-					}
+					NOT = { has_edict = decision_minor_artifact_sell }
+					has_country_flag = @minor_artifact_sell_notified_flag
 				}
 				remove_country_flag = @minor_artifact_sell_notified_flag
+			}
+		}
+	}
+}
+
+# expanded_notifs.14
+# Check if player can discover L-Gate insight via Minor Artifact
+country_event = {
+	id = expanded_notifs.14
+	hide_window = yes
+	is_triggered_only = yes
+	trigger = {
+		this = { is_ai = no }
+		has_resource = { type = minor_artifacts amount >= 1 }
+		OR = {
+			has_edict = decision_minor_artifact_lgate
+			has_country_flag = @minor_artifact_lgate_notified_flag
+		}
+	}
+
+	immediate = {
+		if = {
+			limit = {
+				has_edict = decision_minor_artifact_lgate # Edict to be notified is active
+				NOT = { has_modifier = "artifact_lgate_insight_cooldown" } # Off Cooldown
+				NOT = { has_country_flag = @minor_artifact_lgate_notified_flag } # No Notified Flag
+			}
+			create_message = {
+				type = MINOR_ARTIFACT_LGATE_AVAILABLE
+				localization = MINOR_ARTIFACT_LGATE_ALERT_MESSAGE
+				days = @message_alert_display_duration_days_tier_3
+			
+				target = this
+			}
+			set_country_flag = @minor_artifact_lgate_notified_flag
+		
+		} else_if = {
+			# Reset the notified flag when the player uses one to obtain insight.
+			limit = {
+				has_edict = decision_minor_artifact_lgate # Edict to be notified is active
+				has_modifier = "artifact_lgate_insight_cooldown" # On Cooldown
+				has_country_flag = @minor_artifact_lgate_notified_flag # No Notified Flag
+			}
+			remove_country_flag = @minor_artifact_lgate_notified_flag
+		} else = {
+			# Remove the notified flag if the Edict has been deactivated
+			if = {
+				limit = {
+					NOT = { has_edict = decision_minor_artifact_lgate }
+					has_country_flag = @minor_artifact_lgate_notified_flag
+				}
+				remove_country_flag = @minor_artifact_lgate_notified_flag
 			}
 		}
 	}

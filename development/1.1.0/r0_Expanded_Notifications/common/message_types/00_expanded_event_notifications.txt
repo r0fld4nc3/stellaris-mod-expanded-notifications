@@ -80,3 +80,13 @@ message_type = {
 	ping = "ping_notification_green"
 	auto_opens = others # all = Popup Window EVERY notification | others = seemingly never | yes = Popup Window only once| none = Popup Either EVERY notification or nothinf at all
 }
+
+message_type = {
+	key = "MINOR_ARTIFACT_LGATE_AVAILABLE"
+	icon = "GFX_alert_minor_artifact_sell"
+	icon_frame = 1
+	name = "MINOR_ARTIFACT_LGATE_ALERT_MESSAGE_TITLE"
+	sound = "notification"
+	ping = "ping_notification_green"
+	auto_opens = others # all = Popup Window EVERY notification | others = seemingly never | yes = Popup Window only once| none = Popup Either EVERY notification or nothinf at all
+}
