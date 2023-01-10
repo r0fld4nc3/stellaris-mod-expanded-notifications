@@ -51,4 +51,9 @@ spriteTypes = {
         masking_texture = "gfx/interface/situation_log/event_mask.dds"
         texturefile = "gfx/interface/icons/message/message_minor_artifact_available_sell.dds"
     }
+
+    spriteType = {
+		name = "GFX_edict_suppress_minor_artifacts_sell"
+		textureFile = "gfx/interface/icons/edicts/edict_minor_artifact_sell_suppress.dds"
+	}
 }

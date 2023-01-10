@@ -13,6 +13,7 @@ namespace = expanded_notifs
 @expanded_notifs_mod_register_flag = expanded_notifications_installed
 @dmm_installed_flag = dmm_installed
 @minor_artifact_sell_notified_flag = notified_minor_artifact_sell
+@suppress_minor_artifact_sell_flag = suppress_minor_artifact_sell_flag
 
 @message_alert_display_duration_days_tier_1 = 30 # 1 month
 @message_alert_display_duration_days_tier_2 = 90 # 3 months
@@ -1104,7 +1105,6 @@ event = {
 	}
 }
 
-
 #########################################
 #
 # MINOR ARTIFACTS STUFF
@@ -1145,7 +1145,10 @@ country_event = {
 		else = {
 			if = { # Avoid spam, check if flag is not set. Notify Player. If flag set, skip.
 				limit = {
-					NOT = { has_country_flag = @minor_artifact_sell_notified_flag }
+					AND = {
+						NOT = { has_country_flag = @minor_artifact_sell_notified_flag } # No Notified Flag
+						NOT = { has_edict = decision_minor_artifact_sell } # No Suppress Edict Active
+					}
 				}
 				create_message = {
 					type = MINOR_ARTIFACT_SELL_AVAILABLE

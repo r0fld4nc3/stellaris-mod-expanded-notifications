@@ -158,3 +158,10 @@ END_GAME_ALERT_OPTION_TOOLTIP.6:0 "§RKILL.§!"
 
 MINOR_ARTIFACT_SELL_ALERT_MESSAGE_TITLE:0 "Minor Artifact may be sold!"
 MINOR_ARTIFACT_SELL_ALERT_MESSAGE:0 "A Minor Artifact may be sold to a potential buyer!"
+
+# ///////////////////////////////////////////////////////////////////////////
+#                         MINOR ARTIFACTS ALERT MESSAGES
+# ///////////////////////////////////////////////////////////////////////////
+
+edict_decision_minor_artifact_sell:0 "Suppress Minor Artifact Sell Alert"
+edict_decision_minor_artifact_sell_desc:0 "Suppress the alerts notifying that a Minor Artifact may be sold."
