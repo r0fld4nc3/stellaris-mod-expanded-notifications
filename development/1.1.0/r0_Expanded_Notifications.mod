@@ -1,4 +1,4 @@
-version="1.0.5"
+version="1.1.0"
 tags={
 	"Events"
 	"Fixes"
@@ -8,3 +8,4 @@ tags={
 name="Expanded Notifications"
 picture="thumbnail.png"
 supported_version="3.6.*"
+path="mod/r0_Expanded_Notifications"
