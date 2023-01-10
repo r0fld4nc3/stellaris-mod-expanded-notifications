@@ -19,7 +19,24 @@ decision_minor_artifact_sell = {
 
 decision_minor_artifact_lgate = {
 	length = @EdictPerpetual
-	icon = "GFX_edict_alert_minor_artifacts_sell"
+	icon = "GFX_edict_alert_minor_artifacts_lgate"
+
+	# Contextual Edict depending on these factors:
+	# AND:
+	# - Has started the L-Cluster Event Chain
+	# - Has OR country flags for:
+	# 	- Encountered the first L-Gate
+	# 	- Encountered the first Gateway
+	# - L-Cluster has not been opened
+	
+	potential = {
+		has_event_chain = "l_cluster_chain"
+		# OR = {
+		# 	has_country_flag = encountered_first_lgate
+		# 	has_country_flag = encountered_first_gateway
+		# }
+		NOT = { has_global_flag = l_cluster_opened }
+	}
 
 	resources = {
 		category = edicts

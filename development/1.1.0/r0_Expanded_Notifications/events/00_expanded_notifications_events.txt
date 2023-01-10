@@ -181,23 +181,21 @@ fleet_event = {
 	id = expanded_notifs.3
 	hide_window = yes
 	is_triggered_only = yes
+	fire_only_once = no
 
 	trigger = {
-		# If country has not yet encountered the drake
-		AND = {
-			owner = { NOT = { has_country_flag = dragon_encounter } }
-			owner = { is_ai = no }
-			from = {
-				any_ship_in_system = {
-					OR = {
-						is_ship_size = nanite_space_dragon_baby
-						is_ship_size = space_dragon_red
-						is_ship_size = space_dragon_baby
-						is_ship_size = space_dragon_blue #Shard
-						is_ship_size = space_dragon_origin
-						is_ship_size = space_dragon_origin_baby
-					}
+		owner = { is_ai = no }
+		from = {
+			any_ship_in_system = {
+				OR = {
+					is_ship_size = nanite_space_dragon_baby
+					is_ship_size = space_dragon_red
+					is_ship_size = space_dragon_baby
+					is_ship_size = space_dragon_blue #Shard
+					is_ship_size = space_dragon_origin
+					is_ship_size = space_dragon_origin_baby
 				}
+				owner = { is_hostile = root.owner } # Check if iterated ship is hostile to entry fleet country.
 			}
 		}
 	}
@@ -205,27 +203,20 @@ fleet_event = {
 	immediate = {
 		create_message = {
 			type = ETHER_DRAKE_ENCOUNTERED
-			localization = ETHER_DRAKE_ENCOUNTERED_MESSAGE
-			days = @message_alert_display_duration_days_tier_1
+			localization = SPACE_DRAGON_ENCOUNTERED_MESSAGE
+			days = @message_alert_display_duration_days_tier_2
 		
 			target = from
 			variable = {
 				type = name
-				localization = ETHER_DRAKE_ENCOUNTER_FLEET
+				localization = SPACE_DRAGON_ENCOUNTER_FLEET
 				scope = this
 			}
 			variable = {
 				type = name
-				localization = ETHER_DRAKE_ENCOUNTER_SYSTEM
+				localization = SPACE_DRAGON_ENCOUNTER_SYSTEM
 				scope = from
 			}
-		}
-
-		if = {
-			limit = {
-				this.owner = { NOT = { has_country_flag = dragon_encounter } }
-			}
-			this.owner = { set_country_flag = dragon_encounter }
 		}
 	}
 }
@@ -1134,7 +1125,7 @@ country_event = {
 		has_resource = { type = minor_artifacts amount >= 1 }
 		OR = {
 			has_edict = decision_minor_artifact_sell
-			has_country_flag = @minor_artifact_sell_notified_flag
+			has_country_flag = @minor_artifact_sell_notified_flag # We check if flag set here in order to be able to removed it when edict is deactivated
 		}
 	}
 
@@ -1183,7 +1174,7 @@ country_event = {
 	is_triggered_only = yes
 	trigger = {
 		this = { is_ai = no }
-		has_resource = { type = minor_artifacts amount >= 1 }
+		has_resource = { type = minor_artifacts amount >= 50 }
 		OR = {
 			has_edict = decision_minor_artifact_lgate
 			has_country_flag = @minor_artifact_lgate_notified_flag

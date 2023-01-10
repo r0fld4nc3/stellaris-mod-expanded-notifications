@@ -32,7 +32,7 @@ message_type = {
 	key = "ETHER_DRAKE_ENCOUNTERED"
 	icon = "GFX_ether_drake_encountered"
 	icon_frame = 1
-	name = "ETHER_DRAKE_ENCOUNTERED_TITLE"
+	name = "SPACE_DRAGON_ENCOUNTERED_TITLE"
 	sound = "notification"
 	#ping = "ping_notification_red"
 	ping = "arrow_notification_red"
@@ -83,7 +83,7 @@ message_type = {
 
 message_type = {
 	key = "MINOR_ARTIFACT_LGATE_AVAILABLE"
-	icon = "GFX_alert_minor_artifact_sell"
+	icon = "GFX_alert_minor_artifact_lgate"
 	icon_frame = 1
 	name = "MINOR_ARTIFACT_LGATE_ALERT_MESSAGE_TITLE"
 	sound = "notification"

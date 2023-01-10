@@ -1,4 +1,19 @@
 ===========================
+		   1.1.0
+===========================
+[Tweaked]
+- Internal variable names for Space Dragon Sighting event.
+- Space Dragon (former Ether Drake) Sightings checks.
+
+[Fixed]
+- Space Dragon Sighting notification.
+
+[Added]
+- Edict for notification for Minor Artifact able to be sold for Energy.
+- Edict for notificaton for Minor Artifact able to be consumed for L-Gate Insight.
+- Relevant Minor Artifact notifications Edidct and Alert icons.
+
+===========================
 		   1.0.41
 ===========================
 
