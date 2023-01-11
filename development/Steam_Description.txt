@@ -59,6 +59,7 @@ As I play and develop more, I wish to add more Quality of Life notifications.
 - Has relevant Reminder Edict active.
 - Has started the L-Cluster Event Chain.
 - L-Cluster has not been opened.
+- Has at least 50 or more Minor Artifacts.
 [/list]
 
 [*][h2]Leviathans Alert (Only supports Space Dragon and its variants for now, may still be a bit buggy)[/h2]
