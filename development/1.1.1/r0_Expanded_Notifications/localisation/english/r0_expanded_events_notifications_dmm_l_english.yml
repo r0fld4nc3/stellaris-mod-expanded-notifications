@@ -1,0 +1,22 @@
+﻿l_english:
+####################################
+# Notifications
+####################################
+
+####################################
+# Colours
+# B - Blue
+# E - Cyan
+# G - Green
+# H - Orangy-look
+# L - Grey (very slightly brown)
+# R - Red
+# S - Orangy-look (again)
+# Y - Yellow
+
+# Open with §<COLOR LETTER> next to text.
+# End with §! next to text.
+####################################
+
+# DMM LOCALISTAION KEYS
+DMM_EXPANDED_NOTIFS_MENU_NAME:0 "Expanded Notifications"
