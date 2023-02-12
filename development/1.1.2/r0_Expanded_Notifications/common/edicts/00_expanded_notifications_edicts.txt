@@ -1,0 +1,87 @@
+# @Edict1Cost = 10
+# @Edict2Cost = 20
+# @Edict3Cost = 30
+# @EdictSpecialCost = 1
+
+@EdictPerpetual = -1
+
+decision_minor_artifact_sell = {
+	length = @EdictPerpetual
+	icon = "GFX_edict_alert_minor_artifacts_sell"
+
+	resources = {
+		category = edicts
+		upkeep = {
+			energy = 0
+		}
+	}
+}
+
+decision_minor_artifact_lgate = {
+	length = @EdictPerpetual
+	icon = "GFX_edict_alert_minor_artifacts_lgate"
+
+	# Contextual Edict depending on these factors:
+	# AND:
+	# - Has started the L-Cluster Event Chain
+	# - Has OR country flags for:
+	# 	- Encountered the first L-Gate
+	# 	- Encountered the first Gateway
+	# - L-Cluster has not been opened
+	
+	potential = {
+		has_event_chain = "l_cluster_chain"
+		# OR = {
+		# 	has_country_flag = encountered_first_lgate
+		# 	has_country_flag = encountered_first_gateway
+		# }
+		NOT = { has_global_flag = l_cluster_opened }
+	}
+
+	resources = {
+		category = edicts
+		upkeep = {
+			energy = 0
+		}
+	}
+}
+
+decision_minor_artifact_precursor_insight = {
+	length = @EdictPerpetual
+	icon = "GFX_edict_alert_minor_artifacts_precursor_insight"
+
+	# Contextual Edict depending on these factors:
+	# AND:
+	# - Has started the L-Cluster Event Chain
+	# - Has OR country flags for:
+	# 	- Encountered the first L-Gate
+	# 	- Encountered the first Gateway
+	# - L-Cluster has not been opened
+	
+	potential = {
+		OR = {
+			AND = {
+				has_event_chain = "vultaum_chain"
+			}
+			AND = {
+				has_event_chain = "yuht_chain"
+			}
+			AND = {
+				has_event_chain = "first_league_chain"
+			}
+			AND = {
+				has_event_chain = "irassian_chain"
+			}
+			AND = {
+				has_event_chain = "cybrex_chain"
+			}
+		}
+	}
+
+	resources = {
+		category = edicts
+		upkeep = {
+			energy = 0
+		}
+	}
+}

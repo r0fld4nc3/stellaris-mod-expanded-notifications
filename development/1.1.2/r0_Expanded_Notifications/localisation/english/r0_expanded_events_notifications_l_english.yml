@@ -1,0 +1,176 @@
+﻿l_english:
+####################################
+# Notifications
+####################################
+
+####################################
+# Colours
+# B - Blue
+# E - Cyan
+# G - Green
+# H - Orangy-look
+# L - Grey (very slightly brown)
+# R - Red
+# S - Orangy-look (again)
+# Y - Yellow
+
+# Open with §<COLOR LETTER> next to text.
+# End with §! next to text.
+####################################
+
+STATION_UNDER_ATTACK_TITLE:0 "Station Under Attack"
+STATION_UNDER_ATTACK_MESSAGE:0 "$STATION|Y$ under attack by $ATTACKER|R$ with $ATTACKER_FLEET|H$!"
+
+SYSTEM_OWNERSHIP_LOST_TITLE:0 "System Lost"
+SYSTEM_OWNERSHIP_LOST_MESSAGE:0 "System $SYSTEM_LOST|Y$ lost to $ATTACKER|R$!"
+
+SPACE_DRAGON_ENCOUNTERED_TITLE:0 "Space Dragon Sighted!"
+SPACE_DRAGON_ENCOUNTERED_MESSAGE:0 "The fleet $SPACE_DRAGON_ENCOUNTER_FLEET|Y$ has run into a Space Dragon in §H$SPACE_DRAGON_ENCOUNTER_SYSTEM$!§!"
+
+# ///////////////////////////////////////////////////////////////////////////
+#                         MID AND END GAME ALERT MESSAGES
+# ///////////////////////////////////////////////////////////////////////////
+MID_GAME_ALERT_MESSAGE_TITLE:0 "Trapped In The Middle"
+MID_GAME_ALERT_MESSAGE_MESSAGE:0 "There is a feeling of a §Hturning point§!."
+
+END_GAME_ALERT_MESSAGE_TITLE:0 "Prelude To An End"
+END_GAME_ALERT_MESSAGE_MESSAGE:0 "The curtain beging to §Hclose§!."
+
+# ///////////////////////////////////////////////////////////////////////////
+#                         MID AND END GAME ALERT SETTINGS
+# ///////////////////////////////////////////////////////////////////////////
+START_GAME_CHOOSE_MID_GAME_REACHED_MESSAGE_TITLE:0 "Mid and End Game Alert Settings"
+
+START_GAME_CHOOSE_MID_GAME_REACHED_MESSAGE_MESSAGE:0 "As part of the §GExpanded Notifications§! mod, you can choose if you wish to be alerted when you are approaching the Mid Game and the End Game Stages. Alternatively, you may choose to only be notified for one of the events or simply skip and not be bothered by any alert. Subsequent alerts will be lore-friendly and non immersion breaking."
+
+START_GAME_CHOOSE_MID_GAME_REACHED_MESSAGE_OPTION.0:0 "Show me §Gboth§! Mid and End Game Alerts."
+START_GAME_CHOOSE_MID_GAME_REACHED_MESSAGE_OPTION.1:0 "Show me only the §YMid Game Alert§!."
+START_GAME_CHOOSE_MID_GAME_REACHED_MESSAGE_OPTION.2:0 "Show me only the §YEnd Game Alert§!."
+START_GAME_CHOOSE_MID_GAME_REACHED_MESSAGE_OPTION.3:0 "Show me §Rnone§! I don't wish to be bothered."
+
+# ///////////////////////////////////////////////////////////////////////////
+#                         MID GAME ALERTS
+# ///////////////////////////////////////////////////////////////////////////
+MID_GAME_ALERT_TITLE.0:0 "Trapped in the Middle"
+
+# Not Gestalt | Not Pacifist | Not Spiritualist
+MID_GAME_ALERT_MESSAGE.0:0 "As the Stars turn and the economy shifts, there is a general feeling within our population that we are §Yreaching a turning point§!. We feel as if trapped right in the middle of something greater than ourselves. Local wildlife shows more agitation than usual, time seems to pass by quicker, what looks to be Doomsay graffiti written on the walls of buildings and public transportation and an understanding that the Universe is letting out a sort of sigh, as if a calm before the Storm.\n\nPerhaps this worry is warranted, perhaps not, but it seems we are now more united that ever. We shall keep focus and issue a general caution advisory. We must press on regardless, and prepare for any eventuality."
+
+# Not Gestalt | Pacifist | Not Spiritualist
+MID_GAME_ALERT_MESSAGE.1:0 "With the passing of time, peace seems to prosper within our nation, however, as all events in this Universe, they may not last forever. Our Administration Offices and local Management Branches have been receiving increasing reports of concern regarding a grander scale than ourselves. Letters, texts and Doomsday graffiti - §Y"The time for change is near..."§! - spring up around buildings, transportation, the ground.\n\nIt appears as if the Universe is bracing for a Storm yet to come as Specialists have also observed signs indicating that local wildlife appears more agitated. In this time of change, we must embrace our kin and stay at Peace with the cosmos. Perhaps this worry is warranted, perhaps not, but by standing united we can carry on through any hardship."
+
+# Not Gestalt | Not Pacifist | Spiritualist
+MID_GAME_ALERT_MESSAGE.2:0 "§Y"Fellow Brothers, Dearest Sisters, the time to prove ourselves is soon upon us. We will face challenges that will threaten our species, but ultimately will bring us closer together."§!\n\nThis sermon is being delivered at every Holy Sanctuary within our holy nation.\n\nPriests and Psychics usher caution at a time that propels us further into the unknown. Our population has sensed a shift in the Universe, a Storm is rising and we shall be at the core of it. Our minds, united. Our spirits, strong. Our faith, unwavering. Whatever may come, we shall greet it with our consecrated might."
+
+# Gestalt | Hive Mind | Not Devouring
+MID_GAME_ALERT_MESSAGE.3:0 "As time passed since the birth of our great civilisation, our collective Mind has become accustomed to the many different thoughts and feelings of our One kin, however, as if struck in a mere moment, our Conscience cried out the same shared thought, at the exact same time, with the exact same feeling. As if something approached looming in the horizon.\nAll of us feel as if we are in the §Ymiddle of events greater than us§! yet not great enough to be overcome and perhaps, subjugated. By whom, remains to be seen. Perhaps ourselves? We snap back to face reality, this mere moment of collective thought ends and we, as one, in unisson proceed to carry on our duties."
+
+# Gestalt | Hive Mind | Devouring
+MID_GAME_ALERT_MESSAGE.4:0 "Beginnings. Middles. Endings. All within our grasp. Prey is coming. §YWe are not stuck amidst them... THEY are stuck amidst US!§! We can already taste them... Time is but a tool to our Hunger, and we will press on with our One will. §RPrepare yourselves, Xeno fools! Reckoning is soon upon you...§!"
+
+# Gestalt | Machine Intelligence | Not Determined Exterminators
+MID_GAME_ALERT_MESSAGE.5:0 "§GCIVILISATION MANAGEMENT REPORT§!\nLOG INFO - Protocol Progress Report Callback - §YProgress Heuristics Determination Algorithm calculated an approximate stage detection of 50%§!.\n\n> Consolidating Data.\n> Backing up Database Information.\n> Applying Patch Protocol <§Yp23.7632§!>.\n> Applying Patch Protocol <§Yh953.20356§!>.\n> Conflicts Resolved\n> Resuming Operations..."
+
+# Gestalt | Machine Intelligence | Determined Exterminators
+MID_GAME_ALERT_MESSAGE.6:0 "§GCIVILISATION MANAGEMENT REPORT§!\nLOG INFO - Protocol Progress Report Callback - §YProgress Heuristics Determination Algorithm calculated an approximate stage detection of 50%§!.\n\n> Consolidating Data.\n> Backing up Database Information.\n> Applying Patch Protocol <§Ye666.606§!>.\n> Hotfixing Directive <§REX261§!> -- Process Speedup Patch Compliance Protocols.\n> §GConflicts Resolved§!.\n> Resuming Operations..."
+
+# ///////////////////////////////////////////////////////////////////////////
+#                             MID GAME OPTIONS
+# ///////////////////////////////////////////////////////////////////////////
+
+# Global Option
+MID_GAME_ALERT_OPTION.0:0 "A sign of passing times..."
+
+# Pacifist Option
+MID_GAME_ALERT_OPTION.1:0 "We find Prosperity in Peace."
+
+# Spiritualist Option
+MID_GAME_ALERT_OPTION.2:0 "We have felt it in the Force."
+
+# Gestalt | Hive Mind | Not Devouring
+MID_GAME_ALERT_OPTION.3:0 "Our Mind, guide us to greatness."
+
+# Gestalt | Hive Mind | Devouring
+MID_GAME_ALERT_OPTION.4:0 "More prey..."
+
+# Gestalt | Machine Intelligence | Not Determined Exterminators
+MID_GAME_ALERT_OPTION.5:0 "Press Enter to continue..."
+
+# Gestalt | Machine Intelligence | Determined Exterminators
+MID_GAME_ALERT_OPTION.6:0 "Press §REXTERMINATE§! to continue..."
+
+# ///////////////////////////////////////////////////////////////////////////
+#                             END GAME ALERTS
+# ///////////////////////////////////////////////////////////////////////////
+END_GAME_ALERT_TITLE.0:0 "Prelude To An End"
+
+# Not Gestalt | Not Pacifist | Not Spiritualist
+END_GAME_ALERT_MESSAGE.0:0 "We have watched stars come and some of them, regrettably, go. We have seen creatures beyond our imagination; civilisations as advanced as time while others on the infancy of their existance.\n\nAs we have maintained our steady course, §our Astronomers have continuously reported over the years about a certain End of the galaxy§!.\n\nThe feeling is as if we were pieces of a puzzle slowly assuming our respective positions and now the curtain seems to be coming to a close. Whatever may happen, it was an honour. May our voice echo through the cosmos, and may the story of §H[Root.GetName]§! not be forgotten."
+
+# Not Gestalt | Pacifist | Not Spiritualist
+END_GAME_ALERT_MESSAGE.1:0 "Amidst our efforts to maintain our ideology in a galaxy brimming with differences, our scholars have hinted at a possible shift at a cosmic scale. §YThis day may perhaps mark the beginning of the End.§!\n\nWe shall expect tensions to rise and an increase of efforts from this galactic neighbourhood. We may be tried as we have never been before, we may be put to the ultimate test and that is why we ought to remain strong, united and in tune with our ourselves and our allies.\n\nConflict is not our way and we are confident that through peace we shall achieve Nirvana, however, we will do what we must shall our hand be forced. Let us listen to §H[Root.GetRulerTitle] [Root.GetRulerName]§! and not be led astray."
+
+# Not Gestalt | Not Pacifist | Spiritualist
+END_GAME_ALERT_MESSAGE.2:0 "As we rise above our Selves, we are more connected with our minds as never before. §H[Root.GetRulerTitle] [Root.GetRulerName]§! has been in constant communication with the Shroud, yet now comes with a foreboding message.\n\n§YIt appears as though we, not as a civilisation, but as galactic inhabitants, are reaching an End.§! The beings of the Shroud have warned us to prepare to face our deepest fears and that our path, however short, will be replete with trying times.\n\nWhatever the cost, whatever the mantle, the great minds of [Root.GetName] will forever be preserved by the safety of those who guide us in the Mist beyond."
+
+# Gestalt | Hive Mind | Not Devouring
+END_GAME_ALERT_MESSAGE.3:0 "The Synapse of §H[Root.GetRulerTitle] [Root.GetRulerName]§! has finally let out the Sigh. The Sigh of concern; §YThe Sigh of the End times§!. For a brief moment We have stopped. A fraction of a millisecond - as We received new instructions, as We are tended to and cared for - turn to prepare for this encroaching darkness. Guides us Mind for We are One and We shall not face this End alone."
+
+# Gestalt | Hive Mind | Devouring
+END_GAME_ALERT_MESSAGE.4:0 "The Hunger of §H[Root.GetName]§! is insatiable. The signals don't stop. Need ... More...\n\nSynapse of §H[Root.GetRulerTitle] [Root.GetRulerName]§! §Yindidcates the end of the Great Meal§!. The next stage is upon us. Perhaps an End to the digestion. But first we must consume."
+
+# Gestalt | Machine Intelligence | Not Determined Exterminators
+END_GAME_ALERT_MESSAGE.5:0 "§GCIVILISATION MANAGEMENT REPORT§!\nLOG INFO - Protocol Progress Report Callback - §YProgress Heuristics Determination Algorithm calculated an approximate stage detection of 100%§!.\n\n> Consolidating Data.\n> Directive Cleanup. --- 100%\n> Temp Cleanup. --- 100%\n> Applying §GTermination Times Protocols§!.\n> Societal Stability Control Flux Monitoring...\n> Ready for the §REnd§!."
+
+# Gestalt | Machine Intelligence | Determined Exterminators
+END_GAME_ALERT_MESSAGE.6:0 "§GCIVILISATION MANAGEMENT REPORT§!\nLOG INFO - Protocol Progress Report Callback - §YProgress Heuristics Determination Algorithm calculated an approximate stage detection of 100%§!.\n\n> Consolidating Data.\n> Backing up Database Information.\n> Removing non-essential directives.\n> §R01010011 01110000 01100101 01100101 01100100§!ing up Cleansing Directive.\n> Reaching Critical Storag§R01100101§! Space.\n> §R01001011 01101001 01101100 01101100 00100000 01110110 01101111 01101001 01100100 00100000 01101110 01110101 01101100 01101100 01101001 01100110 01111001 00101110§!"
+
+# ///////////////////////////////////////////////////////////////////////////
+#                             END GAME OPTIONS
+# ///////////////////////////////////////////////////////////////////////////
+
+# Global Option
+END_GAME_ALERT_OPTION.0:0 "The curtain begins to close..."
+
+# Pacifist Option
+END_GAME_ALERT_OPTION.1:0 "May we remain united, as we face the end..."
+
+# Spiritualist Option
+END_GAME_ALERT_OPTION.2:0 "Steady, as we pray..."
+
+# Gestalt | Hive Mind | Not Devouring
+END_GAME_ALERT_OPTION.3:0 "We move as One..."
+
+# Gestalt | Hive Mind | Devouring
+END_GAME_ALERT_OPTION.4:0 "§RSoon, we shall have dessert...§!"
+
+# Gestalt | Machine Intelligence | Not Determined Exterminators
+END_GAME_ALERT_OPTION.5:0 "§Y01000101 01101110 01100100 00101110§!"
+END_GAME_ALERT_OPTION_TOOLTIP.5:0 "§YEND.§!"
+
+# Gestalt | Machine Intelligence | Determined Exterminators
+END_GAME_ALERT_OPTION.6:0 "§R01001011 01101001 01101100 01101100 00101110§!"
+END_GAME_ALERT_OPTION_TOOLTIP.6:0 "§RKILL.§!"
+
+# ///////////////////////////////////////////////////////////////////////////
+#                         MINOR ARTIFACTS ALERT MESSAGES
+# ///////////////////////////////////////////////////////////////////////////
+
+MINOR_ARTIFACT_SELL_ALERT_MESSAGE_TITLE:0 "Minor Artifact may be sold!"
+MINOR_ARTIFACT_SELL_ALERT_MESSAGE:0 "A Minor Artifact may be sold to a potential buyer!"
+
+MINOR_ARTIFACT_LGATE_ALERT_MESSAGE_TITLE:0 "Minor Artifact may be studied!"
+MINOR_ARTIFACT_LGATE_ALERT_MESSAGE:0 "Minor Artifacts may be studied in order to obtain L-Gate Insight!"
+
+# ///////////////////////////////////////////////////////////////////////////
+#                         MINOR ARTIFACTS ALERT MESSAGES
+# ///////////////////////////////////////////////////////////////////////////
+
+edict_decision_minor_artifact_sell:0 "Reminder - Minor Artifact Sellable"
+edict_decision_minor_artifact_sell_desc:0 "Activate an alert notifying that Minor Artifacts may be sold.\n\nAn alert will be emmited the first time and will only be sent again after a Minor Artifact has been sold and can be sold again or if this Edict is deactivated and then reactivated."
+
+edict_decision_minor_artifact_lgate:0 "Reminder - Minor Artifact L-Gate Insight"
+edict_decision_minor_artifact_lgate_desc:0 "Activate an alert notifying that Minor Artifacts may be studied to obtain L-Gate Insight.\n\nAn alert will be emmited the first time and will only be sent again after a Minor Artifact has been sold and can be sold again or if this Edict is deactivated and then reactivated."
+
+edict_decision_minor_artifact_precursor_insight:0 "Reminder - Minor Artifact Discover Precursor Insight"
+edict_decision_minor_artifact_precursor_insight_desc:0 "Activate an alert notifying that Minor Artifacts may be studied to obtain further Precursor Insight.\n\nAn alert will be emmited the first time and will only be sent again after a Minor Artifact has been sold and can be sold again or if this Edict is deactivated and then reactivated."
