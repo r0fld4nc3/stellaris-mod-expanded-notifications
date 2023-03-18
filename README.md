@@ -46,7 +46,7 @@ As I play and develop more, I wish to add more Quality of Life notifications.
   - Alerts one time notifying that you can sell a Minor Artifact for Energy Credits.
     - Conditions:
       - Has relevant Reminder Edict active.
-      - Has at least 1 Minor Artifact.
+      - Has at least 50 Minor Artifacts.
 
 
 - **Reminder - Minor Artifact L-Gate Insight:**
@@ -60,8 +60,8 @@ As I play and develop more, I wish to add more Quality of Life notifications.
   - Alerts one time notifying that you may consume Minor Artifacts for Precursor Insight Progress.
     - Conditions:
       - Has relevant Reminder Edict active.
-      - Has started a Precursor Event Chain.
-      - Has not ended a Precursor Event Chain.
+      - Has relevant Precursor Chain.
+      - Is not Gestalt.
 
 #### 5. Leviathans Alert (Only supports Space Dragon and its variants for now, may still be a bit buggy)
 - Alert when a fleet encounters a hostile Space Dragon.
