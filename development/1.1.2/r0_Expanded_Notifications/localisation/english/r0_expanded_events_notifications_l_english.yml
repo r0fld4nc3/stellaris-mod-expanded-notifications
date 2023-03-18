@@ -156,11 +156,14 @@ END_GAME_ALERT_OPTION_TOOLTIP.6:0 "§RKILL.§!"
 #                         MINOR ARTIFACTS ALERT MESSAGES
 # ///////////////////////////////////////////////////////////////////////////
 
-MINOR_ARTIFACT_SELL_ALERT_MESSAGE_TITLE:0 "Minor Artifact may be sold!"
+MINOR_ARTIFACT_SELL_ALERT_MESSAGE_TITLE:0 "Minor Artifacts may be sold!"
 MINOR_ARTIFACT_SELL_ALERT_MESSAGE:0 "A Minor Artifact may be sold to a potential buyer!"
 
-MINOR_ARTIFACT_LGATE_ALERT_MESSAGE_TITLE:0 "Minor Artifact may be studied!"
+MINOR_ARTIFACT_LGATE_ALERT_MESSAGE_TITLE:0 "Minor Artifacts may be studied!"
 MINOR_ARTIFACT_LGATE_ALERT_MESSAGE:0 "Minor Artifacts may be studied in order to obtain L-Gate Insight!"
+
+MINOR_ARTIFACT_PRECURSOR_ALERT_MESSAGE_TITLE:0 "Minor Artifacts may be studied!"
+MINOR_ARTIFACT_PRECURSOR_ALERT_MESSAGE:0 "Minor Artifacts may be studied in order to obtain Precursor Insight!"
 
 # ///////////////////////////////////////////////////////////////////////////
 #                         MINOR ARTIFACTS ALERT MESSAGES
@@ -172,5 +175,5 @@ edict_decision_minor_artifact_sell_desc:0 "Activate an alert notifying that Mino
 edict_decision_minor_artifact_lgate:0 "Reminder - Minor Artifact L-Gate Insight"
 edict_decision_minor_artifact_lgate_desc:0 "Activate an alert notifying that Minor Artifacts may be studied to obtain L-Gate Insight.\n\nAn alert will be emmited the first time and will only be sent again after a Minor Artifact has been sold and can be sold again or if this Edict is deactivated and then reactivated."
 
-edict_decision_minor_artifact_precursor_insight:0 "Reminder - Minor Artifact Discover Precursor Insight"
+edict_decision_minor_artifact_precursor_insight:0 "Reminder - Minor Artifact Precursor Insight"
 edict_decision_minor_artifact_precursor_insight_desc:0 "Activate an alert notifying that Minor Artifacts may be studied to obtain further Precursor Insight.\n\nAn alert will be emmited the first time and will only be sent again after a Minor Artifact has been sold and can be sold again or if this Edict is deactivated and then reactivated."

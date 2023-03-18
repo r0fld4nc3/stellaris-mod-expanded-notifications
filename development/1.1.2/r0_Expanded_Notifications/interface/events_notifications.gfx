@@ -59,6 +59,13 @@ spriteTypes = {
         texturefile = "gfx/interface/icons/message/message_minor_artifact_available_lgate.dds"
     }
 
+    # EVENT PICTURE MINOR ARTIFACT AVAILABLE PRECURSOR INSIGHT
+    spriteType = {
+        name = "GFX_alert_minor_artifact_precursor_insight"
+        masking_texture = "gfx/interface/situation_log/event_mask.dds"
+        texturefile = "gfx/interface/icons/message/message_minor_artifact_available_precursor_insight.dds"
+    }
+
     # EDICT ICON MINOR ARTIFACT AVAILABLE SELL
     spriteType = {
 		name = "GFX_edict_alert_minor_artifacts_sell"
@@ -74,6 +81,6 @@ spriteTypes = {
     # EDICT ICON MINOR ARTIFACT AVAILABLE L-GATE INSIGHT
     spriteType = {
 		name = "GFX_edict_alert_minor_artifacts_precursor_insight"
-		textureFile = "gfx/interface/icons/edicts/edict_alert_minor_artifact_sell.dds"
+		textureFile = "gfx/interface/icons/edicts/edict_alert_minor_artifact_precursor_insight.dds"
 	}
 }

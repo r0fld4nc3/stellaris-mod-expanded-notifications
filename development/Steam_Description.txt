@@ -1,4 +1,4 @@
-[b][h1]1.1.0 - 3.*.*[/h1][/b]
+[b][h1]1.1.2 - 3.*.*[/h1][/b]
 [b][h2]Compatible with ([url=https://steamcommunity.com/sharedfiles/filedetails/?id=2458024521&searchtext=dynamic+mod+men]Dynamic Mod Menu[/url]) as of 1.0.4[/h2][/b]
 
 This mod [b]expands[/b] on the gameplay notifications to add more context to scenarios where one would benefit greatly from having more clarity to ongoing developing situations. For example, when an owned station enters combat, you will receive a notification that you can click to quickly cycle to that system and know exactly what is being attacked and where, if the relative fleet power is superior to the defensive structure.
@@ -59,7 +59,14 @@ As I play and develop more, I wish to add more Quality of Life notifications.
 - Has relevant Reminder Edict active.
 - Has started the L-Cluster Event Chain.
 - L-Cluster has not been opened.
-- Has at least 50 or more Minor Artifacts.
+- Has at least 1000 or more Minor Artifacts.
+
+[*][b]Reminder - Minor Artifact Precursor Insight:[/b]
+- Alerts one time notifying that you may consume Minor Artifacts to gain Precursor Insight progress.
+- Conditions:
+- Has relevant Reminder Edict active.
+- Has required Event Chains.
+- Has at least 500 or more Minor Artifacts.
 [/list]
 
 [*][h2]Leviathans Alert (Only supports Space Dragon and its variants for now, may still be a bit buggy)[/h2]

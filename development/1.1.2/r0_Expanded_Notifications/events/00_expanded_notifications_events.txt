@@ -1190,7 +1190,7 @@ country_event = {
 	is_triggered_only = yes
 	trigger = {
 		this = { is_ai = no }
-		has_resource = { type = minor_artifacts amount >= 25 }
+		has_resource = { type = minor_artifacts amount >= 50 }
 		# OR = {
 		# 	has_edict = decision_minor_artifact_sell
 		# 	has_country_flag = @minor_artifact_sell_notified_flag # We check if flag set here in order to be able to removed it when edict is deactivated
@@ -1207,7 +1207,7 @@ country_event = {
 			create_message = {
 				type = MINOR_ARTIFACT_SELL_AVAILABLE
 				localization = MINOR_ARTIFACT_SELL_ALERT_MESSAGE
-				days = @message_alert_display_duration_days_tier_3
+				days = @message_alert_display_duration_days_tier_2
 			
 				target = this
 			}
@@ -1235,65 +1235,13 @@ country_event = {
 }
 
 # Check if player can discover L-Gate insight via Minor Artifact
-# @minor_artifact_precursor_insight_notified_flag = notified_minor_artifact_precursor_insight
-country_event = {
-	id = expanded_notifs.16
-	hide_window = yes
-	is_triggered_only = yes
-	trigger = {
-		this = { is_ai = no }
-		has_resource = { type = minor_artifacts amount >= 250 }
-		OR = {
-			has_edict = decision_minor_artifact_precursor_insight
-			has_country_flag = @minor_artifact_precursor_insight_notified_flag
-		}
-	}
-
-	immediate = {
-		if = {
-			limit = {
-				has_edict = decision_minor_artifact_precursor_insight # Edict to be notified is active
-				NOT = { has_modifier = "artifact_precursor_insight_cooldown" } # Off Cooldown
-				NOT = { has_country_flag = @minor_artifact_precursor_insight_notified_flag } # No Notified Flag
-			}
-			create_message = {
-				type = MINOR_ARTIFACT_LGATE_AVAILABLE
-				localization = MINOR_ARTIFACT_LGATE_ALERT_MESSAGE
-				days = @message_alert_display_duration_days_tier_3
-			
-				target = this
-			}
-			set_country_flag = @minor_artifact_precursor_insight_notified_flag
-		
-		} else_if = {
-			# Reset the notified flag when the player uses one to obtain insight.
-			limit = {
-				has_edict = decision_minor_artifact_precursor_insight # Edict to be notified is active
-				has_modifier = "artifact_precursor_insight_cooldown" # On Cooldown
-				has_country_flag = @minor_artifact_precursor_insight_notified_flag # No Notified Flag
-			}
-			remove_country_flag = @minor_artifact_precursor_insight_notified_flag
-		} else = {
-			# Remove the notified flag if the Edict has been deactivated
-			if = {
-				limit = {
-					NOT = { has_edict = decision_minor_artifact_precursor_insight }
-					has_country_flag = @minor_artifact_precursor_insight_notified_flag
-				}
-				remove_country_flag = @minor_artifact_precursor_insight_notified_flag
-			}
-		}
-	}
-}
-
-# Check if player can discover L-Gate insight via Minor Artifact
 country_event = {
 	id = expanded_notifs.17
 	hide_window = yes
 	is_triggered_only = yes
 	trigger = {
 		this = { is_ai = no }
-		has_resource = { type = minor_artifacts amount >= 750 }
+		has_resource = { type = minor_artifacts amount >= 1000 }
 		OR = {
 			has_edict = decision_minor_artifact_lgate
 			has_country_flag = @minor_artifact_lgate_notified_flag
@@ -1310,7 +1258,7 @@ country_event = {
 			create_message = {
 				type = MINOR_ARTIFACT_LGATE_AVAILABLE
 				localization = MINOR_ARTIFACT_LGATE_ALERT_MESSAGE
-				days = @message_alert_display_duration_days_tier_3
+				days = @message_alert_display_duration_days_tier_2
 			
 				target = this
 			}
@@ -1332,6 +1280,58 @@ country_event = {
 					has_country_flag = @minor_artifact_lgate_notified_flag
 				}
 				remove_country_flag = @minor_artifact_lgate_notified_flag
+			}
+		}
+	}
+}
+
+# Check if player can discover Precursor Insight via Minor Artifact
+# @minor_artifact_precursor_insight_notified_flag = notified_minor_artifact_precursor_insight
+country_event = {
+	id = expanded_notifs.16
+	hide_window = yes
+	is_triggered_only = yes
+	trigger = {
+		this = { is_ai = no }
+		has_resource = { type = minor_artifacts amount >= 500 }
+		OR = {
+			has_edict = decision_minor_artifact_precursor_insight
+			has_country_flag = @minor_artifact_precursor_insight_notified_flag
+		}
+	}
+
+	immediate = {
+		if = {
+			limit = {
+				has_edict = decision_minor_artifact_precursor_insight # Edict to be notified is active
+				NOT = { has_modifier = "artifact_precursor_insight_cooldown" } # Off Cooldown
+				NOT = { has_country_flag = @minor_artifact_precursor_insight_notified_flag } # No Notified Flag
+			}
+			create_message = {
+				type = MINOR_ARTIFACT_PRECURSOR_AVAILABLE
+				localization = MINOR_ARTIFACT_PRECURSOR_ALERT_MESSAGE
+				days = @message_alert_display_duration_days_tier_2
+			
+				target = this
+			}
+			set_country_flag = @minor_artifact_precursor_insight_notified_flag
+		
+		} else_if = {
+			# Reset the notified flag when the player uses one to obtain insight.
+			limit = {
+				has_edict = decision_minor_artifact_precursor_insight # Edict to be notified is active
+				has_modifier = "artifact_precursor_insight_cooldown" # On Cooldown
+				has_country_flag = @minor_artifact_precursor_insight_notified_flag # No Notified Flag
+			}
+			remove_country_flag = @minor_artifact_precursor_insight_notified_flag
+		} else = {
+			# Remove the notified flag if the Edict has been deactivated
+			if = {
+				limit = {
+					NOT = { has_edict = decision_minor_artifact_precursor_insight }
+					has_country_flag = @minor_artifact_precursor_insight_notified_flag
+				}
+				remove_country_flag = @minor_artifact_precursor_insight_notified_flag
 			}
 		}
 	}
