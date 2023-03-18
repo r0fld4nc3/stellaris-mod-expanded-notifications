@@ -50,7 +50,7 @@ As I play and develop more, I wish to add more Quality of Life notifications.
 - Alerts one time notifying that you can sell a Minor Artifact for Energy Credits.
 - Conditions:
 - Has relevant Reminder Edict active.
-- Has at least 1 Minor Artifact.
+- Has at least 50 Minor Artifacts.
 
 
 [*][b]Reminder - Minor Artifact L-Gate Insight:[/b]
