@@ -1,0 +1,127 @@
+# @Edict1Cost = 10
+# @Edict2Cost = 20
+# @Edict3Cost = 30
+# @EdictSpecialCost = 1
+
+@EdictPerpetual = -1
+
+decision_minor_artifact_sell = {
+	length = @EdictPerpetual
+	icon = "GFX_edict_alert_minor_artifacts_sell"
+
+	potential = { is_gestalt = no }
+
+	resources = {
+		category = edicts
+		upkeep = {
+			energy = 0
+		}
+	}
+}
+
+decision_minor_artifact_lgate = {
+	length = @EdictPerpetual
+	icon = "GFX_edict_alert_minor_artifacts_lgate"
+
+	# Contextual Edict depending on these factors:
+	# AND:
+	# - Has started the L-Cluster Event Chain
+	# - Has OR country flags for:
+	# 	- Encountered the first L-Gate
+	# 	- Encountered the first Gateway
+	# - L-Cluster has not been opened
+	
+	potential = {
+		# has_event_chain = "l_cluster_chain"
+		# OR = {
+		# 	has_country_flag = encountered_first_lgate
+		# 	has_country_flag = encountered_first_gateway
+		# }
+		NOT = { has_global_flag = l_cluster_opened }
+	}
+
+	resources = {
+		category = edicts
+		upkeep = {
+			energy = 0
+		}
+	}
+}
+
+decision_minor_artifact_precursor_insight = {
+	length = @EdictPerpetual
+	icon = "GFX_edict_alert_minor_artifacts_precursor_insight"
+	
+	potential = {
+		OR = {
+			AND = {
+				has_event_chain = "vultaum_chain"
+				any_system_within_border = {
+					has_star_flag = precursor_1
+				}
+				NOT = {
+					has_completed_event_chain_counter = {
+						event_chain = vultaum_chain
+						counter = vultaum_artifacts
+					}
+				}
+			}
+			AND = {
+				has_event_chain = "yuht_chain"
+				any_system_within_border = {
+					has_star_flag = precursor_2
+				}
+				NOT = {
+					has_completed_event_chain_counter = {
+						event_chain = yuht_chain
+						counter = yuht_artifacts
+					}
+				}
+			}
+			AND = {
+				has_event_chain = "first_league_chain"
+				any_system_within_border = {
+					has_star_flag = precursor_3
+				}
+				NOT = {
+					has_completed_event_chain_counter = {
+						event_chain = first_league_chain
+						counter = first_league_artifacts
+					}
+				}
+			}
+			AND = {
+				has_event_chain = "irassian_chain"
+				any_system_within_border = {
+					has_star_flag = precursor_4
+				}
+				NOT = {
+					has_completed_event_chain_counter = {
+						event_chain = irassian_chain
+						counter = irassian_artifacts
+					}
+				}
+			}
+			AND = {
+				has_event_chain = "cybrex_chain"
+				any_system_within_border = {
+					has_star_flag = precursor_5
+				}
+				NOT = {
+					has_completed_event_chain_counter = {
+						event_chain = cybrex_chain
+						counter = cybrex_artifacts
+					}
+				}
+			}
+			# has_country_flag = last_baol_system
+		}
+	}
+
+	resources = {
+		category = edicts
+		upkeep = {
+			energy = 0
+		}
+	}
+}

@@ -1,4 +1,16 @@
 ===========================
+		   1.1.2
+===========================
+[Tweaked]
+- Selling Minor Artifacts check updated to 50 Energy.
+- Consuming Minor Artifacts for L-Gate Insight check updated to 1000 Energy.
+- Consuming Minor Artifacts for Precursor Insight check updated to 500 Energy.
+- Swapped internal event ID order.
+
+[Added]
+- Edict for notification for Minor Artifacts able to be consumed for Precursor Insight.
+
+===========================
 		   1.1.0
 ===========================
 [Tweaked]
