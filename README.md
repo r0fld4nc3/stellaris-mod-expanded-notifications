@@ -71,7 +71,7 @@ As I play and develop more, I wish to add more Quality of Life notifications.
 
 ### Current Localisation Support
 - English
-- [Japanese](https://steamcommunity.com/sharedfiles/filedetails/?id=2728132809) (Pre 1.0.3 as per this publication)
+- [Japanese](https://steamcommunity.com/sharedfiles/filedetails/?id=2728132809)
 
 ## Notes
 The mod is unfortunately **NOT** Ironman compatible, [however you may follow this guide](https://steamcommunity.com/sharedfiles/filedetails/?id=2719382752)!
