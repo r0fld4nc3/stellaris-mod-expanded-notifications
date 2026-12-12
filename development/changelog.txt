@@ -2,9 +2,9 @@
 		   1.1.2
 ===========================
 [Tweaked]
-- Selling Minor Artifacts check updated to 50 Energy.
-- Consuming Minor Artifacts for L-Gate Insight check updated to 1000 Energy.
-- Consuming Minor Artifacts for Precursor Insight check updated to 500 Energy.
+- Selling Minor Artifacts check updated to 50 Minor Artifacts.
+- Consuming Minor Artifacts for L-Gate Insight check updated to 1000 Minor Artifacts.
+- Consuming Minor Artifacts for Precursor Insight check updated to 500 Minor Artifacts.
 - Swapped internal event ID order.
 
 [Added]
@@ -22,8 +22,8 @@
 
 [Added]
 - Edict for notification for Minor Artifact able to be sold for Energy.
-- Edict for notificaton for Minor Artifact able to be consumed for L-Gate Insight.
-- Relevant Minor Artifact notifications Edidct and Alert icons.
+- Edict for notification for Minor Artifact able to be consumed for L-Gate Insight.
+- Relevant Minor Artifact notifications Edict and Alert icons.
 
 ===========================
 		   1.0.41
@@ -31,7 +31,7 @@
 
 [Fixed]
 - Notifications spelling.
-- Changed up the wording one some of the texts.
+- Changed up the wording on some of the texts.
 - 3.6.* mod version bump from 3.4.*
 - Flipped changelog.txt version order to descending, newest first.
 
@@ -40,7 +40,7 @@
 ===========================
 
 [Added]
-- Added compatibilty and integration with Dynamic Mod Menu mod.
+- Added compatibility and integration with Dynamic Mod Menu mod.
 
 [Fixed]
 - Corrected versioning to follow Major, Minor, Micro convention.
@@ -93,4 +93,4 @@
 Station Under Attack Notifications
 - Can now Click to Select Station under assault
 - Can now Double-Click to Go To Station under assault
-- Notification will only ping if Agressor is of type Military
+- Notification will only ping if Aggressor is of type Military
