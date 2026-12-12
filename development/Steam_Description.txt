@@ -96,9 +96,3 @@ Found a bug or have an idea? Please [url=https://github.com/r0fld4nc3/stellaris-
 The source code and previous versions are available in the [url=https://github.com/r0fld4nc3/stellaris-mod-expanded-notifications]GitHub repository[/url].
 
 Thank you so much! I hope this helps keep track of all the things happening during the game! :)
-
-_______________________________________________________________
-
-Through the link below, you can view the planned, ongoing and finished tasks on a ClickUp Board.
-
-[url=https://sharing.clickup.com/30334106/b/h/6-210567208-2/a432e904e8d0fae]ClickUp Tasks Board[/url]
