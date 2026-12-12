@@ -1,4 +1,16 @@
 ===========================
+		   1.1.3
+===========================
+[Tweaked]
+- Updated supported game version to 4.6.
+- Mid & End Game Alert options are now always shown at game start, even with Dynamic Mod Menu installed.
+
+[Fixed]
+- Dynamic Mod Menu: options no longer open when another mod's button is pressed.
+- Dynamic Mod Menu: fixed event that logged an error on load.
+- Removed auto_opens from message types, as it is no longer supported by the game.
+
+===========================
 		   1.1.2
 ===========================
 [Tweaked]

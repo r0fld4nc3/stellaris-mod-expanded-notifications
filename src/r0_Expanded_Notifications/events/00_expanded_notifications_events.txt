@@ -11,7 +11,6 @@
 namespace = expanded_notifs
 
 @expanded_notifs_mod_register_flag = expanded_notifications_installed
-@dmm_installed_flag = dmm_installed
 
 @tmp_days_passed = 0
 @tmp_day_to_notify = 0
@@ -43,7 +42,7 @@ event = {
 	}
 	immediate = {
 		set_global_flag = @expanded_notifs_mod_register_flag
-		log = "  Expanded Notifications 1.1.2 registered." # !!!!! CHANGE WITH EACH NECESSARY UPDATE !!!!!
+		log = "  Expanded Notifications 1.1.3 registered." # !!!!! CHANGE WITH EACH NECESSARY UPDATE !!!!!
 	}
 }
 
@@ -1057,9 +1056,6 @@ country_event = {
 				this = { has_country_flag = show_not_mid_not_end_time_alert }
 				
 			}
-			NOT = {
-				this = { has_global_flag = @dmm_installed_flag } # Doesn't have DMM installed, then we should fire the choices.
-			}
 		}
 	}
 
@@ -1070,22 +1066,17 @@ country_event = {
 	}
 }
 
-# Check flag dmm_installed for Dynamic Mod Menu.
-# If DMM is not installed, fire the options at game start, otherwise leave it to player choice.
+# Fire the options at game start, with or without Dynamic Mod Menu.
+# With DMM installed, they can also be reopened from its menu (see expanded_notifs_dmm.2).
 event = {
 	id = expanded_notifs.12
 	hide_window = yes
 	is_triggered_only = yes
-	trigger = {
-		NOT = {
-			has_global_flag = @dmm_installed_flag
-		}
-	}
 	immediate = {
 		country_event = {
 			id = expanded_notifs.6
 		}
-		log = "  DMM not installed, launching options at game start."
+		log = "  Launching options at game start."
 	}
 }
 

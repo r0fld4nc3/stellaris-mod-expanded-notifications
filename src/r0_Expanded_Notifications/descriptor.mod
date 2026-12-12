@@ -1,4 +1,4 @@
-version="1.1.2"
+version="1.1.3"
 tags={
 	"Events"
 	"Fixes"
@@ -7,4 +7,4 @@ tags={
 }
 name="Expanded Notifications"
 picture="thumbnail.png"
-supported_version="3.7.*"
+supported_version="v4.6.*"

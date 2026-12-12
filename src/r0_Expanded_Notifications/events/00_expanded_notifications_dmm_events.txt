@@ -10,7 +10,6 @@
 
 namespace = expanded_notifs_dmm
 
-@dmm_installed_flag = dmm_installed
 @expanded_notifs_dmm_name = DMM_EXPANDED_NOTIFS_MENU_NAME
 @expanded_notifs_dmm_register_flag = expanded_notifs_dmm_registered
 @expanded_notifs_mod_register_flag = expanded_notifications_installed
@@ -33,6 +32,9 @@ event = {
 	}
 }
 
+# Called by dmm_mod_selected, which fires for every mod's button in the DMM menu.
+# this = country that pressed the button
+# from = leader representing the selected mod
 country_event = {
 	id = expanded_notifs_dmm.2
 	is_triggered_only = yes
@@ -45,7 +47,7 @@ country_event = {
 
 	immediate = {
 		country_event = {
-			id = expanded_notifs_dmm.1
+			id = expanded_notifs.6
 		}
 	}
 }

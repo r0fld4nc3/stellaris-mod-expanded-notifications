@@ -50,7 +50,7 @@ on_space_battle_won = {
 # On Game Start, let user decide if they want mid and late game notifications
 on_game_start_country = {
 	events = {
-		expanded_notifs.12 # Check if DMM is implemented and if not fire the event normally at start
+		expanded_notifs.12 # Open the options at game start
 	}
 }
 
@@ -93,6 +93,6 @@ on_five_year_pulse_country = {
 
 dmm_mod_selected = {
 	events = {
-		expanded_notifs.6 # DMM Open
+		expanded_notifs_dmm.2 # Open the options if our DMM button was pressed
 	}
 }

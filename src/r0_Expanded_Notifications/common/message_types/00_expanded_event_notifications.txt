@@ -1,3 +1,14 @@
+######################################################################################################################################
+# auto_opens was removed from the entries below as it is no longer supported.
+# Stellaris 4.6 no longer accepts it ("Unexpected token: auto_opens").
+# The current options are listed at the top of the game's `common/message_types/00_message_types.txt`
+# default_notification, default_toast, default_popup and default_autopause (yes/no).
+# | Option     		|    	What it controls     	| 		Default
+# default_notification	  Notification is shown		|		  yes
+# default_toast			  Toast is shown	        |          no
+# default_popup	          Popup window opens	    |          no
+# default_autopause	      Game pauses	            |          no
+######################################################################################################################################
 message_type = {
 	key = "STATION_UNDER_ATTACK"
 	icon = "GFX_station_under_attack"
@@ -8,7 +19,6 @@ message_type = {
 	#sound_is_advisor = yes ##DryusFix
 	#ping = "ping_notification_red"
 	ping = "arrow_notification_red"
-	auto_opens = others # all = Popup Window EVERY notification | others = seemingly never | yes = Popup Window only once| none = Popup Either EVERY notification or nothinf at all
 }
 
 message_type = {
@@ -19,7 +29,6 @@ message_type = {
 	sound = "notification"
 	#ping = "ping_notification_red"
 	ping = "arrow_notification_red"
-	auto_opens = others # all = Popup Window EVERY notification | others = seemingly never | yes = Popup Window only once| none = Popup Either EVERY notification or nothinf at all
 }
 
 #########################################
@@ -27,7 +36,6 @@ message_type = {
 # SIGHTINGS
 #
 #########################################
-
 message_type = {
 	key = "ETHER_DRAKE_ENCOUNTERED"
 	icon = "GFX_ether_drake_encountered"
@@ -36,7 +44,6 @@ message_type = {
 	sound = "notification"
 	#ping = "ping_notification_red"
 	ping = "arrow_notification_red"
-	auto_opens = others # all = Popup Window EVERY notification | others = seemingly never | yes = Popup Window only once| none = Popup Either EVERY notification or nothinf at all
 }
 
 #########################################
@@ -44,7 +51,6 @@ message_type = {
 # GAME STAGES
 #
 #########################################
-
 message_type = {
 	key = "MID_GAME_REACHED_ALERT"
 	icon = "GFX_mid_game_alert"
@@ -52,7 +58,6 @@ message_type = {
 	name = "MID_GAME_ALERT_MESSAGE_TITLE"
 	sound = "discovery"
 	ping = "ping_notification_green"
-	auto_opens = others # all = Popup Window EVERY notification | others = seemingly never | yes = Popup Window only once| none = Popup Either EVERY notification or nothinf at all
 }
 
 message_type = {
@@ -62,7 +67,6 @@ message_type = {
 	name = "END_GAME_ALERT_MESSAGE_TITLE"
 	sound = "discovery"
 	ping = "ping_notification_green"
-	auto_opens = others # all = Popup Window EVERY notification | others = seemingly never | yes = Popup Window only once| none = Popup Either EVERY notification or nothinf at all
 }
 
 #########################################
@@ -70,7 +74,6 @@ message_type = {
 # MINOR ARTIFACTS
 #
 #########################################
-
 message_type = {
 	key = "MINOR_ARTIFACT_SELL_AVAILABLE"
 	icon = "GFX_alert_minor_artifact_sell"
@@ -78,7 +81,6 @@ message_type = {
 	name = "MINOR_ARTIFACT_SELL_ALERT_MESSAGE_TITLE"
 	sound = "notification"
 	ping = "ping_notification_green"
-	auto_opens = others # all = Popup Window EVERY notification | others = seemingly never | yes = Popup Window only once| none = Popup Either EVERY notification or nothinf at all
 }
 
 message_type = {
@@ -88,7 +90,6 @@ message_type = {
 	name = "MINOR_ARTIFACT_LGATE_ALERT_MESSAGE_TITLE"
 	sound = "notification"
 	ping = "ping_notification_green"
-	auto_opens = others # all = Popup Window EVERY notification | others = seemingly never | yes = Popup Window only once| none = Popup Either EVERY notification or nothinf at all
 }
 
 message_type = {
@@ -98,5 +99,4 @@ message_type = {
 	name = "MINOR_ARTIFACT_PRECURSOR_ALERT_MESSAGE_TITLE"
 	sound = "notification"
 	ping = "ping_notification_green"
-	auto_opens = others # all = Popup Window EVERY notification | others = seemingly never | yes = Popup Window only once| none = Popup Either EVERY notification or nothinf at all
 }

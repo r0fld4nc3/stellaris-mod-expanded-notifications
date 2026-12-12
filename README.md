@@ -4,7 +4,7 @@
 #### Compatible with [Dynamic Mod Menu](https://steamcommunity.com/sharedfiles/filedetails/?id=2458024521&searchtext=dynamic+mod+men) as of 1.0.4
 - [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2726184431)
 
-## 1.1.2
+## 1.1.3
 
 This mod **expands** on the gameplay notifications to add more context to scenarios where one would benefit greatly from having more clarity to ongoing developing situations. For example, when an owned station enters combat, you will receive a notification that you can click to quickly cycle to that system and know exactly what is being attacked and where, if the relative fleet power is superior to the defensive structure.
 
@@ -31,7 +31,7 @@ As I play and develop more, I wish to add more Quality of Life notifications.
 - Click to go to System.
 
 #### 3. Game Stages Notifications (Optional) 
-#### **(If DMM is installed, must manually navigate to mod settings to chose. Disabled by default.)**
+#### **(You choose at game start. If DMM is installed, you can also change this later in its menu.)**
 - Notification Icon with Highlighted Frame.
 - Select Wheter You Want To Be Notified At Game Start or Saves in Progress Before Mod (Now configurable with DMM)
     - Option to be notified for **both Mid and End Game Stages**.
