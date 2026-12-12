@@ -90,6 +90,11 @@ The mod is unfortunately [b]NOT[/b] Ironman compatible, however you [url=https:/
 
 To reduce notification spam, only when Enemy Fleet Power is [b]greater or equals[/b] to Station fleet power will it fire a notification
 
+[h1]Bug Reports & Suggestions[/h1]
+Found a bug or have an idea? Please [url=https://github.com/r0fld4nc3/stellaris-mod-expanded-notifications/issues]open an issue on GitHub[/url]. For crashes, include your game version, your mod list and the error.log file.
+
+The source code and previous versions are available in the [url=https://github.com/r0fld4nc3/stellaris-mod-expanded-notifications]GitHub repository[/url].
+
 Thank you so much! I hope this helps keep track of all the things happening during the game! :)
 
 _______________________________________________________________
