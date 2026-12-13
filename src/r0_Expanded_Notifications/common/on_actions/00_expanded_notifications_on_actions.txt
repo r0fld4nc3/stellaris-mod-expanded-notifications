@@ -50,14 +50,14 @@ on_space_battle_won = {
 # On Game Start, let user decide if they want mid and late game notifications
 on_game_start_country = {
 	events = {
-		expanded_notifs.12 # Open the options at game start
+		expanded_notifs.12		# Open the options at game start
 	}
 }
 
 on_game_start = {
 	events = {
-		expanded_notifs.0 # Register this mod
-		expanded_notifs_dmm.1 # Register DMM Support
+		expanded_notifs.0		# Register this mod
+		expanded_notifs_dmm.1		# Register DMM Support
 	}
 }
 
@@ -65,8 +65,8 @@ on_game_start = {
 # Does not run when loading MP saves due to OOS concerns
 on_single_player_save_game_load = {
 	events = {
-		expanded_notifs.0 # Register this mod
-		expanded_notifs_dmm.1 # Register DMM Support
+		expanded_notifs.0		# Register this mod
+		expanded_notifs_dmm.1		# Register DMM Support
 	}
 }
 
@@ -75,24 +75,24 @@ on_monthly_pulse_country = {
 	# Consider swapping to on_yearly_pulse_country if performance is really struggling
 	events = {
 		expanded_notifs.11
-		expanded_notifs.13 # Check can sell Minor Artifact every 6 months
-		expanded_notifs.14 # Check disable Minor Artifact notification flags
+		expanded_notifs.13		# Check can sell Minor Artifact every 6 months
+		expanded_notifs.14		# Check disable Minor Artifact notification flags
 		# expanded_notifs.15 # Check can sell Minor Artifact
-		expanded_notifs.16 # Check can obtain Precursor Insight by Minor Artifact
-		expanded_notifs.17 # Check can obtain L-Gate Insight by Minor Artifact
+		expanded_notifs.16		# Check can obtain Precursor Insight by Minor Artifact
+		expanded_notifs.17		# Check can obtain L-Gate Insight by Minor Artifact
 	}
 }
 
 # on_yearly_pulse_country = {
 on_five_year_pulse_country = {
 	events = {
-		expanded_notifs.7 # Check for Mid Game Year
-		expanded_notifs.8 # Check for End Game Year
+		expanded_notifs.7		# Check for Mid Game Year
+		expanded_notifs.8		# Check for End Game Year
 	}
 }
 
 dmm_mod_selected = {
 	events = {
-		expanded_notifs_dmm.2 # Open the options if our DMM button was pressed
+		expanded_notifs_dmm.2		# Open the options if DMM button was pressed
 	}
 }
